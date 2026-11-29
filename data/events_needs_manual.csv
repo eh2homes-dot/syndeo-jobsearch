@@ -94,7 +94,7 @@ Boom,https://www.boompay.app,no events page found,"if they have an events page, 
 Lineage,https://lineage.finance,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 Series Homes,https://www.serieshomes.com,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 PropertyManagement.com,https://www.propertymanagement.com,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
-Accolade,https://www.accoladehq.com,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
+Accolade,https://www.accoladehq.com,homepage blocked or unreachable,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 Peek,https://www.peek.us,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 Leap,https://www.leapeasy.com,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 HelloData,https://www.hellodata.ai,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
