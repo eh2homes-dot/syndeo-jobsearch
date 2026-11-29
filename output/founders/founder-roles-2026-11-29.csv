@@ -1,0 +1,5 @@
+company,title,url,location,first_seen,source,role_group,score,s_fresh,s_role,s_size,headcount,stage,founder_name,founder_linkedin,founder_x,eligible_because
+Geolava,"AI Researcher, World Models (United States)",https://www.linkedin.com/jobs/view/4494491374/,United States,2026-11-25,weekly,product_engineering,10,5,2,3,10,,Hantz Févry,,,founder_led = TRUE
+Orange Charger,Sales Executive,https://www.orangecharger.com/careers/sales-executive,Remote Options:,2026-11-29,weekly,gtm,9,5,2,2,31,,,,,headcount 31 ≤ 100
+Kwant.ai,Business Development Representative,https://www.linkedin.com/jobs/view/business-development-representative-at-kwant-4494381404,"New York, USA",2026-11-27,vc-board,gtm,9,5,2,2,50,seed,,,,headcount 50 ≤ 100
+Footprint,Customer Success Lead,https://jobs.ashbyhq.com/footprint/62261fc5-ef4a-465e-8032-c389356aaeb0,New York City,2026-11-23,weekly,gtm,9,5,2,2,39,series_a,Eli Wachs,https://www.linkedin.com/in/eliwachs/,,headcount 39 ≤ 100

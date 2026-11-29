@@ -1,0 +1,481 @@
+{
+  "run_date": "2026-11-29",
+  "settings": {
+    "enabled": true,
+    "window_days": 7,
+    "max_headcount": 100,
+    "max_items": 12,
+    "min_items": 6,
+    "roles_per_company": 1,
+    "cooldown_issues": 3,
+    "cooldown_exempt": [
+      "Second Nature"
+    ],
+    "us_only": true,
+    "note": "Founder-led hiring draft (jobsearch/founders.py). Separate from the Origins 'Now hiring' draft. A role posted at a company with headcount <= max_headcount (Evan 2026-10-20: 100, to include Series A) (or founder_led = TRUE) in leads/founders.csv counts as founder-led. enabled=false means `python -m jobsearch.founders` writes nothing unless --force; the Founder hiring workflow also checks the FOUNDER_HIRING repo variable. Cooldown ledger: data/founder_featured.json (separate from Origins')."
+  },
+  "items": [
+    {
+      "source": "weekly",
+      "company": "Geolava",
+      "title": "AI Researcher, World Models (United States)",
+      "url": "https://www.linkedin.com/jobs/view/4494491374/",
+      "location": "United States",
+      "first_seen": "2026-11-25",
+      "ats": "linkedin",
+      "key": "linkedin:geolava:4494491374",
+      "score": 10,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 3,
+      "days_open": 4,
+      "role_group": "product_engineering",
+      "eligible_because": "founder_led = TRUE",
+      "headcount": "10",
+      "stage": "",
+      "founder_name": "Hantz F\u00e9vry",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    },
+    {
+      "source": "weekly",
+      "company": "Orange Charger",
+      "title": "Sales Executive",
+      "url": "https://www.orangecharger.com/careers/sales-executive",
+      "location": "Remote Options:",
+      "first_seen": "2026-11-29",
+      "ats": "page",
+      "key": "page:orange-charger:/careers/sales-executive",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 0,
+      "role_group": "gtm",
+      "eligible_because": "headcount 31 \u2264 100",
+      "headcount": "31",
+      "stage": "",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    },
+    {
+      "source": "vc-board",
+      "company": "Kwant.ai",
+      "domain": "",
+      "title": "Business Development Representative",
+      "url": "https://www.linkedin.com/jobs/view/business-development-representative-at-kwant-4494381404",
+      "location": "New York, USA",
+      "first_seen": "2026-11-27",
+      "ats": "getro:FIRE (PropTech Talent)",
+      "key": "https://proptechtalent.org/companies/kwant-ai/jobs/100910228-100910228-business-development-representative",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 2,
+      "role_group": "gtm",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "seed",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    },
+    {
+      "source": "weekly",
+      "company": "Footprint",
+      "title": "Customer Success Lead",
+      "url": "https://jobs.ashbyhq.com/footprint/62261fc5-ef4a-465e-8032-c389356aaeb0",
+      "location": "New York City",
+      "first_seen": "2026-11-23",
+      "ats": "ashby",
+      "key": "ashby:footprint:62261fc5-ef4a-465e-8032-c389356aaeb0",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 6,
+      "role_group": "gtm",
+      "eligible_because": "headcount 39 \u2264 100",
+      "headcount": "39",
+      "stage": "series_a",
+      "founder_name": "Eli Wachs",
+      "founder_linkedin": "https://www.linkedin.com/in/eliwachs/",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    }
+  ],
+  "eligible_roles": [
+    {
+      "source": "weekly",
+      "company": "Geolava",
+      "title": "AI Researcher, World Models (United States)",
+      "url": "https://www.linkedin.com/jobs/view/4494491374/",
+      "location": "United States",
+      "first_seen": "2026-11-25",
+      "ats": "linkedin",
+      "key": "linkedin:geolava:4494491374",
+      "score": 10,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 3,
+      "days_open": 4,
+      "role_group": "product_engineering",
+      "eligible_because": "founder_led = TRUE",
+      "headcount": "10",
+      "stage": "",
+      "founder_name": "Hantz F\u00e9vry",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "weekly",
+      "company": "Orange Charger",
+      "title": "Sales Executive",
+      "url": "https://www.orangecharger.com/careers/sales-executive",
+      "location": "Remote Options:",
+      "first_seen": "2026-11-29",
+      "ats": "page",
+      "key": "page:orange-charger:/careers/sales-executive",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 0,
+      "role_group": "gtm",
+      "eligible_because": "headcount 31 \u2264 100",
+      "headcount": "31",
+      "stage": "",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Kwant.ai",
+      "domain": "",
+      "title": "Business Development Representative",
+      "url": "https://www.linkedin.com/jobs/view/business-development-representative-at-kwant-4494381404",
+      "location": "New York, USA",
+      "first_seen": "2026-11-27",
+      "ats": "getro:FIRE (PropTech Talent)",
+      "key": "https://proptechtalent.org/companies/kwant-ai/jobs/100910228-100910228-business-development-representative",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 2,
+      "role_group": "gtm",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "seed",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "weekly",
+      "company": "Footprint",
+      "title": "Customer Success Lead",
+      "url": "https://jobs.ashbyhq.com/footprint/62261fc5-ef4a-465e-8032-c389356aaeb0",
+      "location": "New York City",
+      "first_seen": "2026-11-23",
+      "ats": "ashby",
+      "key": "ashby:footprint:62261fc5-ef4a-465e-8032-c389356aaeb0",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 6,
+      "role_group": "gtm",
+      "eligible_because": "headcount 39 \u2264 100",
+      "headcount": "39",
+      "stage": "series_a",
+      "founder_name": "Eli Wachs",
+      "founder_linkedin": "https://www.linkedin.com/in/eliwachs/",
+      "founder_x": ""
+    }
+  ],
+  "needs_review": [
+    {
+      "company": "Sun King",
+      "new_roles": 37,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Phone Business Manager - West-Inland Zone",
+        "Liaisoning Officer",
+        "Area Phone Business Manager, Lokoja (Kogi State)"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "EquipmentShare",
+      "new_roles": 15,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Future Territory Account Manager",
+        "Future Territory Account Manager",
+        "Future Territory Account Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Mews",
+      "new_roles": 7,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Business Operations Leader",
+        "Customer Onboarding Manager - USA",
+        "Senior Programme Manager"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Verkada",
+      "new_roles": 7,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Regional Sales Director (Southern California - Education)",
+        "Sr. Manager Mid Market Field Enablement",
+        "Enterprise Account Executive, UK"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Habi",
+      "new_roles": 6,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Analista De Contabilidad Junior",
+        "Director Comercial De Cr\u00e9dito Hipotecario",
+        "Analista de Gesti\u00f3n Operativa Inmobiliaria"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Stegra (formerly H2 Green Steel)",
+      "new_roles": 6,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Group Financial Controller",
+        "Commercial Legal Counsel",
+        "Personaladministrat\u00f6r"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Evernest",
+      "new_roles": 5,
+      "reason": "no headcount on file",
+      "sample_titles": [
+        "Property Services Coordinator",
+        "Property Services Coordinator",
+        "ITM Turn Coordinator"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Flex",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Director, New Vertical Sales - Auto Loans (Remote)",
+        "Principal Product Manager, Bills",
+        "Principal Product Manager, Bills"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Clutter",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Customer Success Representative",
+        "Head of Customer Excellence",
+        "Senior Marketing Analytics Analyst"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Progress Residential",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Maintenance Manager - St. Louis MO",
+        "Maintenance Manager - Columbus OH",
+        "Property Operations Lead"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Arcadia",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Director, Customer Success",
+        "Team Lead \u2013 Customer Support",
+        "Applied AI Engineer"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Front Finance",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Director of Sales Ops",
+        "Software Development Engineer in Test",
+        "Staff Mobile Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Building Engines",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "North Asia FDD Engineer",
+        "SEA & AuNZ FDD Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Clairco",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Sales Roles",
+        "Software Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Maket",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "AI Engineer",
+        "Account Executive"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Path Robotics",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Welding Engineer, Robotics & Automation",
+        "Welding Solutions Sales Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "TOOLBX",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Manager (Remote Canada)",
+        "Account Manager (Remote US)"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Ampd Energy",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior QA Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Caribou",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Product Manager - Protection Products & Merchandising"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "HappyCo",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Sales Development Representative"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Jobber",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior AI Marketing Enablement Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Material Bank",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Technical Project Manager, Logistics"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Pacific Oak Residential (now Second Avenue)",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Leasing Agent"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Perchwell",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Product Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Qualia",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Engineering Manager 2, Cloud Security"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Re-Leased",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Customer Success Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Valon Technologies",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Product Manager, Product Infrastructure"
+      ],
+      "source": "vc-board"
+    }
+  ]
+}
