@@ -33,6 +33,7 @@ action,company,linkedin_found,what_to_check,found_on,in_list_now,website,list,ch
 "check, then add",Rent Manager (LCS),https://www.linkedin.com/company/rent-manager-property-management-software/,the site also links to https://www.linkedin.com/showcase/rentmanager/,homepage (the site describes itself),,https://www.rentmanager.com,Weekly,2026-11-15
 "check, then add",Renters Warehouse,https://www.linkedin.com/company/renosy-us/,"page name 'renosy-us' doesn't look like Renters Warehouse: check it isn't a parent, an old name or another company",homepage (the site describes itself),,https://www.renterswarehouse.com,Weekly + OpCo,2026-11-15
 "check, then add",ResiHome,https://www.linkedin.com/company/resihome/,"found in the page code, not a visible link; the site also links to https://www.linkedin.com/company/brian-properties-inc/","homepage (in the page code, not a visible link)",,https://resihome.com/,OpCo,2026-11-24
+"check, then add",SFR3,https://www.linkedin.com/company/sfr3/,"found in the page code, not a visible link","homepage (in the page code, not a visible link)",,https://www.sfr3.com/,OpCo,2026-11-29
 "check, then add",Side,https://www.linkedin.com/company/siderealestate/,same page found for Side Inc.: one of them is probably the parent's,homepage (the site describes itself),,https://www.side.com,Weekly,2026-11-15
 "check, then add",Side Inc.,https://www.linkedin.com/company/siderealestate/,same page found for Side: one of them is probably the parent's,homepage (the site describes itself),,https://www.side.com,Weekly,2026-11-15
 "check, then add",SmartRent,https://www.linkedin.com/company/smartrent.com/,the site also links to https://www.linkedin.com/company/smartrentdotcom/,homepage (the site describes itself),,https://smartrent.com,Weekly,2026-11-15
@@ -114,6 +115,7 @@ add to list,Lineage,https://www.linkedin.com/company/lineagehq/,,homepage (the s
 add to list,Livly,https://www.linkedin.com/company/morelivly/,,homepage (the site describes itself),,https://www.livly.io,Weekly,2026-11-15
 add to list,Luxury Presence,https://www.linkedin.com/company/luxurypresence/,,homepage (the site describes itself),,https://www.luxurypresence.com,Weekly,2026-11-15
 add to list,Main Street Renewal,https://www.linkedin.com/company/main-street-renewal/,,homepage (the site describes itself),,https://www.msrenewal.com,OpCo,2026-11-15
+add to list,Marketplace Homes,https://www.linkedin.com/company/marketplacehomes/,,homepage footer,,https://marketplacehomes.com/,OpCo,2026-11-29
 add to list,Mason,https://www.linkedin.com/company/this-is-mason/,,homepage header,,https://www.thisismason.com,Weekly,2026-11-15
 add to list,Material Bank,https://www.linkedin.com/company/materialbank/,,homepage (the site describes itself),,https://www.materialbank.com,Weekly,2026-11-15
 add to list,Maymont Homes,https://www.linkedin.com/company/maymonthomes/,,homepage (the site describes itself),,https://www.maymonthomes.com,OpCo,2026-11-15
@@ -142,6 +144,7 @@ add to list,Procore Technologies,https://www.linkedin.com/company/procore-techno
 add to list,Property Meld,https://www.linkedin.com/company/property-meld/,,homepage footer,,https://propertymeld.com,Weekly,2026-11-15
 add to list,PropertyManagement.com,https://www.linkedin.com/company/propertymanagement-com/,,homepage (the site describes itself),,https://www.propertymanagement.com,Weekly,2026-11-15
 add to list,Quinn Residences,https://www.linkedin.com/company/quinn-residences/,,homepage footer,,https://live-quinn.com/,OpCo,2026-11-22
+add to list,Real Property Management Express (Sioux Falls),https://www.linkedin.com/company/real-property-management-express/,,homepage footer,,https://expressrpm.com/,OpCo,2026-11-29
 add to list,Redstone,https://www.linkedin.com/company/redstone-commercial-group/,,homepage (the site describes itself),,https://www.redstonevt.com,OpCo,2026-11-15
 add to list,Rentec Direct,https://www.linkedin.com/company/rentec-direct/,,homepage (the site describes itself),,https://www.rentecdirect.com,Weekly,2026-11-15
 add to list,RentSpree,https://www.linkedin.com/company/rentspree/,,homepage (the site describes itself),,https://www.rentspree.com,Weekly,2026-11-15
@@ -168,14 +171,14 @@ add to list,Urban Moment Development,https://www.linkedin.com/company/urban-mome
 add to list,Veris Residential,https://www.linkedin.com/company/verisresidential/,,homepage footer,,https://www.verisresidential.com,OpCo,2026-11-15
 add to list,WeWork,https://www.linkedin.com/company/wework/,,homepage (the site describes itself),,https://www.wework.com,OpCo,2026-11-15
 add to list,Zoneomics,https://www.linkedin.com/company/zoneomics/,,homepage header,,https://www.zoneomics.com,Weekly,2026-11-15
-couldn't check,Accolade,,homepage: HTTP 429 rate limited (waited 10s); careers page: HTTP 429 rate limited (waited 10s),,,https://www.accoladehq.com,Weekly,2026-11-22
-couldn't check,Evergreen Live,,no website or careers page in the list,,,,OpCo,2026-11-22
-couldn't check,Key Renter Property Managment,,careers page: HTTP 520,,,,OpCo,2026-11-22
-couldn't check,NARPM (National Association of Residential Property Managers) Job Board,,no website or careers page in the list,,,,OpCo,2026-11-22
-couldn't check,Realtor.com (Move Inc.),,homepage: HTTP 429 rate limited (waited 10s); careers page: HTTP 403,,,https://www.realtor.com,Weekly,2026-11-22
-couldn't check,Redfin,,homepage: HTTP 405; careers page: HTTP 403,,,https://www.redfin.com,Weekly,2026-11-22
-couldn't check,Rocket Companies,,homepage: HTTP 403; careers page: HTTP 403,,,https://www.rocketcompanies.com,Weekly,2026-11-22
-couldn't check,VTS,,homepage: HTTP 403 bot protection (Cloudflare); careers page: HTTP 403 bot protection (Cloudflare),,,https://www.vts.com,Weekly,2026-11-22
+couldn't check,Accolade,,homepage: HTTP 429 rate limited (waited 10s); careers page: HTTP 429 rate limited (waited 10s),,,https://www.accoladehq.com,Weekly,2026-11-29
+couldn't check,Evergreen Live,,no website or careers page in the list,,,,OpCo,2026-11-29
+couldn't check,Key Renter Property Managment,,careers page: HTTP 520,,,,OpCo,2026-11-29
+couldn't check,NARPM (National Association of Residential Property Managers) Job Board,,no website or careers page in the list,,,,OpCo,2026-11-29
+couldn't check,Realtor.com (Move Inc.),,homepage: HTTP 429 rate limited (waited 10s); careers page: HTTP 403,,,https://www.realtor.com,Weekly,2026-11-29
+couldn't check,Redfin,,homepage: HTTP 405; careers page: HTTP 403,,,https://www.redfin.com,Weekly,2026-11-29
+couldn't check,Rocket Companies,,homepage: HTTP 403; careers page: HTTP 403,,,https://www.rocketcompanies.com,Weekly,2026-11-29
+couldn't check,VTS,,homepage: HTTP 403 bot protection (Cloudflare); careers page: HTTP 403 bot protection (Cloudflare),,,https://www.vts.com,Weekly,2026-11-29
 not found,Alexander & Baldwin,,,,,https://www.alexanderbaldwin.com,OpCo,2026-11-15
 not found,Atria Senior Living,,,,,https://www.atriaseniorliving.com,OpCo,2026-11-15
 not found,Cadre,,,,,https://www.cadre.com,Weekly,2026-11-15
@@ -196,6 +199,7 @@ not found,Oakbrook Corporation,,,,,https://www.oakbrookcorp.com,OpCo,2026-11-15
 not found,Obie,,,,,https://www.obieinsurance.com,Weekly,2026-11-15
 not found,One Stop Housing,,,,,https://onestophousing.com/,OpCo,2026-11-22
 not found,Pacific Oak Residential (now Second Avenue),,,,,https://www.secondavenue.com/,OpCo,2026-11-22
+not found,Park Glen Management,,,,,https://www.parkglenmanagement.com/,OpCo,2026-11-29
 not found,Picerne Real Estate Group,,,,,https://www.picerne.com,OpCo,2026-11-15
 not found,PURE HomeRiver Group,,,,,https://purehomeriver.com,Weekly + OpCo,2026-11-15
 not found,Reffie,,,,,https://reffie.com,Weekly,2026-11-15
