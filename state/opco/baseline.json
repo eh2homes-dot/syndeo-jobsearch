@@ -552,7 +552,7 @@
   },
   "Alexander & Baldwin": {
     "board": "dayforce:abhi:{\"board\": \"CANDIDATEPORTAL\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -567,8 +567,24 @@
   },
   "Atlas Real Estate": {
     "board": "page::{\"url\": \"https://realatlas.com/careers/#positions\"}",
-    "fetched_on": "2026-11-22",
+    "fetched_on": "2026-12-01",
     "roles": [
+      {
+        "department": "",
+        "id": "paylocity-5e5fc082-a90b-4d93-8b73-46f77d40e081-4699093",
+        "location": "Denver, CO",
+        "posted": "2026-11-30",
+        "title": "Assistant Portfolio Manager - Denver",
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699093"
+      },
+      {
+        "department": "",
+        "id": "paylocity-5e5fc082-a90b-4d93-8b73-46f77d40e081-4686170",
+        "location": "Denver",
+        "posted": "2026-11-23",
+        "title": "Portfolio Manager",
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4686170"
+      },
       {
         "department": "Property Management",
         "id": "paylocity-5e5fc082-a90b-4d93-8b73-46f77d40e081-4580384",
@@ -576,14 +592,6 @@
         "posted": "2026-11-20",
         "title": "Bilingual Leasing Specialist",
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4580384"
-      },
-      {
-        "department": "",
-        "id": "paylocity-5e5fc082-a90b-4d93-8b73-46f77d40e081-4356600",
-        "location": "Denver, CO",
-        "posted": "2026-11-17",
-        "title": "Assistant Portfolio Manager",
-        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4356600"
       },
       {
         "department": "",
@@ -1741,7 +1749,7 @@
   },
   "Belong": {
     "board": "workable:belong-6:{}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "Finance & Legal",
@@ -1780,7 +1788,7 @@
   },
   "Doorstead": {
     "board": "page::{\"url\": \"https://jobs.doorstead.com/?_gl=1*1eutnse*_gcl_au*MTI1MTQ3NTIzMC4xNzkxMzE1NzYx*_ga*NTAwNTE0ODI1LjE3OTEzMTU3NjE.*_ga_3D97ER7HGT*czE3OTEzMTU3NjEkbzEkZzAkdDE3OTEzMTU3NjEkajYwJGwwJGgw\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "Field Ops",
@@ -2371,7 +2379,7 @@
   },
   "EPR Properties": {
     "board": "bamboohr:eprproperties:{}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "Lease Operations",
@@ -2386,15 +2394,15 @@
   },
   "EastGroup Properties": {
     "board": "paycom::{\"host\": \"phx.us-west.paycomonline.net\", \"key\": \"FF95F1D079994D46C22FCB801D0A2C8F\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
-        "id": "op-/v4/ats/web.php/portal/FF95F1D079994D46C22FCB801D0A2C8F/jobs/35523",
-        "location": "Atlanta Office - Atlanta, GA 30305",
+        "id": "op-/v4/ats/web.php/portal/FF95F1D079994D46C22FCB801D0A2C8F/jobs/59364",
+        "location": "Dallas Office - Irving, TX 75039",
         "posted": "",
-        "title": "Property Manager",
-        "url": "https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/FF95F1D079994D46C22FCB801D0A2C8F/jobs/35523"
+        "title": "Property Administrator",
+        "url": "https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/FF95F1D079994D46C22FCB801D0A2C8F/jobs/59364"
       },
       {
         "department": "",
@@ -2409,7 +2417,7 @@
   },
   "Evergreen Residential": {
     "board": "page::{\"url\": \"https://evergreenresi.com/careers/openings/\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -2584,7 +2592,7 @@
   },
   "Evernest Property Management": {
     "board": "page::{\"url\": \"https://www.evernest.co/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "Property Managers",
@@ -2719,7 +2727,7 @@
   },
   "Flock Homes": {
     "board": "page::{\"url\": \"https://www.flockhomes.com/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -13389,7 +13397,7 @@
   },
   "Highwoods Properties": {
     "board": "page::{\"url\": \"https://www.highwoods.com/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -13428,7 +13436,7 @@
   },
   "Home365": {
     "board": "bamboohr:home365:{}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "Operations",
@@ -13515,7 +13523,7 @@
   },
   "Industrious": {
     "board": "page::{\"url\": \"https://www.industriousoffice.com/careers#open-positions\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "Unit Ops",
@@ -14062,6 +14070,14 @@
         "url": "https://jobs.ashbyhq.com/industrious/dfde070e-d2c9-4d0e-8da2-d4cf8641b906"
       },
       {
+        "department": "IT",
+        "id": "ab-1d484772-7932-4527-80af-5c7f9d574a7d",
+        "location": "Chicago",
+        "posted": "2026-11-04",
+        "title": "TechOps Project Manager",
+        "url": "https://jobs.ashbyhq.com/industrious/1d484772-7932-4527-80af-5c7f9d574a7d"
+      },
+      {
         "department": "Unit Ops",
         "id": "ab-9104c044-b6b8-4b2d-8389-4a61c601fb44",
         "location": "San Francisco",
@@ -14092,14 +14108,62 @@
         "posted": "2026-11-17",
         "title": "Member Experience Manager - San Francisco",
         "url": "https://jobs.ashbyhq.com/industrious/1b4dfbd8-1040-4bc1-80bf-4ed8c7eceac3"
+      },
+      {
+        "department": "Corporate",
+        "id": "ab-d9363831-be2b-424d-9192-702654a2c8ff",
+        "location": "NYC - 12 E 49th St (Tower 49)",
+        "posted": "2026-11-30",
+        "title": "VP, Chief of Staff to the President",
+        "url": "https://jobs.ashbyhq.com/industrious/d9363831-be2b-424d-9192-702654a2c8ff"
+      },
+      {
+        "department": "Unit Ops",
+        "id": "ab-bc5860f1-9158-44c2-8ccb-88c69dc2c74c",
+        "location": "Tampa - 1600 E 8th Ave (Centro Ybor)",
+        "posted": "2026-11-30",
+        "title": "Member Experience Associate -Tampa",
+        "url": "https://jobs.ashbyhq.com/industrious/bc5860f1-9158-44c2-8ccb-88c69dc2c74c"
       }
     ],
     "via": "ashby:industrious:{}"
   },
   "Invitation Homes": {
     "board": "page::{\"url\": \"https://careers.invitationhomes.com/jobs\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
+      {
+        "department": "",
+        "id": "op-/intern-software-engineering/job/P1-7722321-0",
+        "location": "",
+        "posted": "",
+        "title": "Intern. Software Engineering",
+        "url": "https://careers.invitationhomes.com/intern-software-engineering/job/P1-7722321-0"
+      },
+      {
+        "department": "",
+        "id": "op-/customer-service-representative-field-services/job/P1-7799978-0",
+        "location": "",
+        "posted": "",
+        "title": "Customer Service Representative - Field Services",
+        "url": "https://careers.invitationhomes.com/customer-service-representative-field-services/job/P1-7799978-0"
+      },
+      {
+        "department": "",
+        "id": "op-/intern-construction-lending/job/P1-7357603-0",
+        "location": "",
+        "posted": "",
+        "title": "Intern, Construction Lending",
+        "url": "https://careers.invitationhomes.com/intern-construction-lending/job/P1-7357603-0"
+      },
+      {
+        "department": "",
+        "id": "op-/superintendent/job/P1-7797221-0",
+        "location": "",
+        "posted": "",
+        "title": "Superintendent",
+        "url": "https://careers.invitationhomes.com/superintendent/job/P1-7797221-0"
+      },
       {
         "department": "",
         "id": "op-/maintenance-technician-preferred-in-cary-morrisville-apex-durham-or-chapel-hill-s-area/job/P1-7364185-0",
@@ -14139,14 +14203,6 @@
         "posted": "",
         "title": "Maintenance Technician II - Preferred in Land O Lake, Odessa, Lutz, or Wesley Chapel",
         "url": "https://careers.invitationhomes.com/maintenance-technician-ii-preferred-in-land-o-lake-odessa-lutz-or-wesley-chapel/job/P1-7748836-0"
-      },
-      {
-        "department": "",
-        "id": "op-/assistant-portfolio-manager/job/P1-7741425-0",
-        "location": "",
-        "posted": "",
-        "title": "Assistant Portfolio Manager",
-        "url": "https://careers.invitationhomes.com/assistant-portfolio-manager/job/P1-7741425-0"
       },
       {
         "department": "",
@@ -14366,14 +14422,6 @@
       },
       {
         "department": "",
-        "id": "op-/maintenance-technician-ii-troutman-or-mooresville-area-preferred/job/P1-6387218-0",
-        "location": "",
-        "posted": "",
-        "title": "Maintenance Technician II - Troutman or Mooresville Area Preferred",
-        "url": "https://careers.invitationhomes.com/maintenance-technician-ii-troutman-or-mooresville-area-preferred/job/P1-6387218-0"
-      },
-      {
-        "department": "",
         "id": "op-/analyst-asset-management/job/P1-7202091-0",
         "location": "",
         "posted": "",
@@ -14390,11 +14438,11 @@
       },
       {
         "department": "",
-        "id": "op-/customer-service-representative-pm/job/P1-7061399-0",
+        "id": "op-/customer-service-representative-property-management/job/P1-7061399-0",
         "location": "",
         "posted": "",
-        "title": "Customer Service Representative - PM",
-        "url": "https://careers.invitationhomes.com/customer-service-representative-pm/job/P1-7061399-0"
+        "title": "Customer Service Representative - Property Management",
+        "url": "https://careers.invitationhomes.com/customer-service-representative-property-management/job/P1-7061399-0"
       },
       {
         "department": "",
@@ -14481,7 +14529,7 @@
   },
   "Kasa Living": {
     "board": "page::{\"url\": \"https://kasa.com/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -14704,7 +14752,7 @@
   },
   "Kite Realty Group Trust": {
     "board": "paycom-classic::{\"host\": \"www.paycomonline.net\", \"key\": \"830A4F280E9131389F42C8C69858D6F6\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -14759,8 +14807,16 @@
   },
   "Lamar Advertising Company": {
     "board": "ukg:LAM1000LAC:{\"board\": \"82898216-ca7a-4621-b01b-bf3410c919b2\", \"host\": \"recruiting2.ultipro.com\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
+      {
+        "department": "",
+        "id": "uk-a00670cf-941d-49a8-82c6-c7fb560901d1",
+        "location": "PENSACOLA, FL",
+        "posted": "2026-11-30",
+        "title": "Construction - Billboard Installer",
+        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=a00670cf-941d-49a8-82c6-c7fb560901d1"
+      },
       {
         "department": "",
         "id": "uk-975ae7de-b191-48a5-bf80-c0af6542479d",
@@ -14976,14 +15032,6 @@
         "posted": "2026-11-10",
         "title": "Administrative Specialist",
         "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=c359b7e4-2370-4d72-8c8b-1efca5a78c75"
-      },
-      {
-        "department": "",
-        "id": "uk-00931f7b-103e-48c9-91eb-5d68cdce7681",
-        "location": "LEMOYNE, PA",
-        "posted": "2026-11-10",
-        "title": "Office Manager",
-        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=00931f7b-103e-48c9-91eb-5d68cdce7681"
       },
       {
         "department": "",
@@ -15208,14 +15256,6 @@
         "posted": "2026-10-05",
         "title": "Construction - Billboard Installer",
         "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=485c7349-239f-4755-b6db-1730222331b2"
-      },
-      {
-        "department": "",
-        "id": "uk-fd659fbd-0fd8-442f-825b-6bb978a75953",
-        "location": "LATHAM, NY",
-        "posted": "2026-10-01",
-        "title": "Sales Account Executive",
-        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=fd659fbd-0fd8-442f-825b-6bb978a75953"
       },
       {
         "department": "",
@@ -15773,7 +15813,7 @@
   },
   "Marketplace Homes": {
     "board": "page::{\"url\": \"https://marketplacehomes.com/about-us/careers/\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -15804,8 +15844,56 @@
   },
   "Maymont Homes": {
     "board": "workday:brookfield:{\"host\": \"brookfield.wd5.myworkdayjobs.com\", \"site\": \"maymonthomes\"}",
-    "fetched_on": "2026-11-17",
+    "fetched_on": "2026-12-01",
     "roles": [
+      {
+        "department": "",
+        "id": "wd-brookfield-/job/Charleston-South-Carolina/Senior-Data-Analyst_R2053924",
+        "location": "Charleston, South Carolina",
+        "posted": "",
+        "title": "Senior Data Analyst",
+        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charleston-South-Carolina/Senior-Data-Analyst_R2053924"
+      },
+      {
+        "department": "",
+        "id": "wd-brookfield-/job/Charleston-South-Carolina/Fund-Accounting-Supervisor_R2053923",
+        "location": "Charleston, South Carolina",
+        "posted": "",
+        "title": "Fund Accounting Supervisor",
+        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charleston-South-Carolina/Fund-Accounting-Supervisor_R2053923"
+      },
+      {
+        "department": "",
+        "id": "wd-brookfield-/job/Houston-Texas/Maintenance-Technician_R2053890",
+        "location": "Houston, Texas",
+        "posted": "",
+        "title": "Maintenance Technician",
+        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Houston-Texas/Maintenance-Technician_R2053890"
+      },
+      {
+        "department": "",
+        "id": "wd-brookfield-/job/Lakeland-Florida/Maintenance-Technician_R2053892",
+        "location": "Lakeland, Florida",
+        "posted": "",
+        "title": "Maintenance Technician",
+        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Lakeland-Florida/Maintenance-Technician_R2053892"
+      },
+      {
+        "department": "",
+        "id": "wd-brookfield-/job/Atlanta-Georgia/Residential-Support-Specialist_R2053875",
+        "location": "Atlanta, Georgia",
+        "posted": "",
+        "title": "Residential Support Specialist",
+        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Atlanta-Georgia/Residential-Support-Specialist_R2053875"
+      },
+      {
+        "department": "",
+        "id": "wd-brookfield-/job/Charleston-South-Carolina/Senior-Regional-Director_R2053874",
+        "location": "Charleston, South Carolina",
+        "posted": "",
+        "title": "Senior Regional Director",
+        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charleston-South-Carolina/Senior-Regional-Director_R2053874"
+      },
       {
         "department": "",
         "id": "wd-brookfield-/job/Charleston-South-Carolina/Analyst-Associate--Community-Investments_R2052342-1",
@@ -15813,14 +15901,6 @@
         "posted": "",
         "title": "Associate, Investments",
         "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charleston-South-Carolina/Analyst-Associate--Community-Investments_R2052342-1"
-      },
-      {
-        "department": "",
-        "id": "wd-brookfield-/job/Cleveland-Ohio/Residential-Market-Specialist_R2053507",
-        "location": "Cleveland, Ohio",
-        "posted": "",
-        "title": "Residential Support Specialist",
-        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Cleveland-Ohio/Residential-Market-Specialist_R2053507"
       },
       {
         "department": "",
@@ -15888,22 +15968,6 @@
       },
       {
         "department": "",
-        "id": "wd-brookfield-/job/BP---US-NC---Remote/Maintenance-Technician_R2053485-1",
-        "location": "2 Locations",
-        "posted": "",
-        "title": "Maintenance Technician",
-        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/BP---US-NC---Remote/Maintenance-Technician_R2053485-1"
-      },
-      {
-        "department": "",
-        "id": "wd-brookfield-/job/Charleston-South-Carolina/Regional-Director_R2053480",
-        "location": "4 Locations",
-        "posted": "",
-        "title": "Regional Director",
-        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charleston-South-Carolina/Regional-Director_R2053480"
-      },
-      {
-        "department": "",
         "id": "wd-brookfield-/job/Charleston-South-Carolina/Litigation-Paralegal_R2052908",
         "location": "Charleston, South Carolina",
         "posted": "",
@@ -15944,22 +16008,6 @@
       },
       {
         "department": "",
-        "id": "wd-brookfield-/job/Charleston-South-Carolina/Construction-Analyst_R2053201",
-        "location": "Charleston, South Carolina",
-        "posted": "",
-        "title": "Construction Analyst",
-        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charleston-South-Carolina/Construction-Analyst_R2053201"
-      },
-      {
-        "department": "",
-        "id": "wd-brookfield-/job/Nashville-Tennessee/Field-Maintenance-Manager_R2053112",
-        "location": "Nashville, Tennessee",
-        "posted": "",
-        "title": "Field Maintenance Manager",
-        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Nashville-Tennessee/Field-Maintenance-Manager_R2053112"
-      },
-      {
-        "department": "",
         "id": "wd-brookfield-/job/Cincinnati-Ohio/Field-Maintenance-Manager_R2053111",
         "location": "Cincinnati, Ohio",
         "posted": "",
@@ -15973,14 +16021,6 @@
         "posted": "",
         "title": "Make Ready Technician",
         "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Lakeland-Florida/Make-Ready-Technician_R2052628"
-      },
-      {
-        "department": "",
-        "id": "wd-brookfield-/job/Charleston-South-Carolina/Technical-Project-Manager_R2052577",
-        "location": "Charleston, South Carolina",
-        "posted": "",
-        "title": "Technical Project Manager",
-        "url": "https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charleston-South-Carolina/Technical-Project-Manager_R2052577"
       },
       {
         "department": "",
@@ -16035,7 +16075,7 @@
   },
   "Medical Properties Trust": {
     "board": "page::{\"url\": \"https://www.medicalpropertiestrust.com/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -16066,7 +16106,7 @@
   },
   "Mynd": {
     "board": "page::{\"url\": \"https://www.mynd.co/talent-and-culture\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -16086,22 +16126,6 @@
       },
       {
         "department": "",
-        "id": "gh-8936265002",
-        "location": "Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Dallas, Texas, United States; Houston, Texas, United States; Las Vegas, Nevada, United States; Phoenix, Arizona, United States; Tampa, Florida, United States",
-        "posted": "2026-11-10",
-        "title": "Construction Specialist",
-        "url": "https://job-boards.greenhouse.io/roofstock/jobs/8936265002"
-      },
-      {
-        "department": "",
-        "id": "gh-8944939002",
-        "location": "Atlanta, Georgia, United States",
-        "posted": "2026-11-16",
-        "title": "Maintenance Technician",
-        "url": "https://job-boards.greenhouse.io/roofstock/jobs/8944939002"
-      },
-      {
-        "department": "",
         "id": "gh-8925106002",
         "location": "Columbus, Ohio, United States",
         "posted": "2026-11-02",
@@ -16110,11 +16134,27 @@
       },
       {
         "department": "",
+        "id": "gh-8965462002",
+        "location": "Oklahoma City, Oklahoma, United States",
+        "posted": "2026-11-30",
+        "title": "Maintenance Technician",
+        "url": "https://job-boards.greenhouse.io/roofstock/jobs/8965462002"
+      },
+      {
+        "department": "",
         "id": "gh-8872718002",
         "location": "Birmingham, Alabama, United States",
         "posted": "2026-10-06",
         "title": "Maintenance Technician",
         "url": "https://job-boards.greenhouse.io/roofstock/jobs/8872718002"
+      },
+      {
+        "department": "",
+        "id": "gh-8944939002",
+        "location": "Atlanta, Georgia, United States",
+        "posted": "2026-11-16",
+        "title": "Maintenance Technician",
+        "url": "https://job-boards.greenhouse.io/roofstock/jobs/8944939002"
       },
       {
         "department": "",
@@ -16153,7 +16193,7 @@
   },
   "Northpoint Asset Manamgement": {
     "board": "rippling:northpoint-asset-management:{}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "Property Management",
@@ -16176,7 +16216,7 @@
   },
   "Oakbrook Corporation": {
     "board": "isolved:oakbrookcorp:{}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -16196,35 +16236,11 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/1864647",
-        "location": "",
-        "posted": "",
-        "title": "Commercial Building Maintenance",
-        "url": "https://oakbrookcorp.isolvedhire.com/jobs/1864647"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/1893118",
-        "location": "",
-        "posted": "",
-        "title": "Lease-Up Manager",
-        "url": "https://oakbrookcorp.isolvedhire.com/jobs/1893118"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/1899028",
         "location": "",
         "posted": "",
         "title": "Maintenance Technician",
         "url": "https://oakbrookcorp.isolvedhire.com/jobs/1899028"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/1877532",
-        "location": "",
-        "posted": "",
-        "title": "Maintenance Technician",
-        "url": "https://oakbrookcorp.isolvedhire.com/jobs/1877532"
       },
       {
         "department": "",
@@ -16295,8 +16311,16 @@
   },
   "PMI": {
     "board": "page::{\"url\": \"https://www.propertymanagementinc.com/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
+      {
+        "department": "",
+        "id": "op-/jobs/3714618",
+        "location": "Hybrid - US",
+        "posted": "",
+        "title": "Community Association Manager",
+        "url": "https://property-mangement-inc-careers.careerplug.com/jobs/3714618?embed=1"
+      },
       {
         "department": "",
         "id": "op-/jobs/3705216",
@@ -16528,21 +16552,13 @@
         "posted": "",
         "title": "Onsite Maintenance Groundskeeper/Porter",
         "url": "https://property-mangement-inc-careers.careerplug.com/jobs/3161768?embed=1"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/1777212",
-        "location": "",
-        "posted": "",
-        "title": "Maintenance Tech",
-        "url": "https://property-mangement-inc-careers.careerplug.com/jobs/1777212?embed=1"
       }
     ],
     "via": ""
   },
   "PURE Homeriver Group": {
     "board": "page::{\"url\": \"https://purehomeriver.com/company/careers/\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -16570,14 +16586,6 @@
       },
       {
         "department": "",
-        "id": "adp-9202006327216_146",
-        "location": "Santa Rosa, CA",
-        "posted": "2026-11-13",
-        "title": "Field Support Specialist - Santa Rosa, CA",
-        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eea42ed6-3dcf-47f3-b99b-29a304948b2b&ccId=9200441095595_2&jobId=9202006327216_146&lang=en_US"
-      },
-      {
-        "department": "",
         "id": "adp-9202006327216_72",
         "location": "Summerville, SC",
         "posted": "2026-11-12",
@@ -16594,14 +16602,6 @@
       },
       {
         "department": "",
-        "id": "adp-9202001715076_32",
-        "location": "Nashville, TN",
-        "posted": "2026-11-04",
-        "title": "Operations Manager - Nashville, TN",
-        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eea42ed6-3dcf-47f3-b99b-29a304948b2b&ccId=9200441095595_2&jobId=9202001715076_32&lang=en_US"
-      },
-      {
-        "department": "",
         "id": "adp-9201968794377_1",
         "location": "Los Gatos, CA",
         "posted": "2026-09-15",
@@ -16613,7 +16613,7 @@
   },
   "Pacific Oak Residential (now Second Avenue)": {
     "board": "page::{\"url\": \"https://www.secondavenue.com/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -16955,7 +16955,7 @@
   },
   "Pretium Partners": {
     "board": "page::{\"url\": \"https://pretium.com/careers/\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -16964,21 +16964,13 @@
         "posted": "2026-09-30",
         "title": "New Origination Trader - Analyst",
         "url": "https://job-boards.greenhouse.io/pretiumpartnersllc/jobs/8858269002"
-      },
-      {
-        "department": "",
-        "id": "gh-8885923002",
-        "location": "New York, New York",
-        "posted": "2026-10-14",
-        "title": "Real Estate Equity - Associate",
-        "url": "https://job-boards.greenhouse.io/pretiumpartnersllc/jobs/8885923002"
       }
     ],
     "via": "greenhouse:pretiumpartnersllc:{}"
   },
   "Progress Residential": {
     "board": "page::{\"url\": \"https://jobs.rentprogress.com/jobs\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -17294,14 +17286,6 @@
       },
       {
         "department": "",
-        "id": "op-/regional-safety-security-partner/job/87941CFDA089769A826AC5B10266AE26",
-        "location": "",
-        "posted": "",
-        "title": "Regional Safety & Security Partner",
-        "url": "https://jobs.rentprogress.com/regional-safety-security-partner/job/87941CFDA089769A826AC5B10266AE26"
-      },
-      {
-        "department": "",
         "id": "op-/service-technician-iii-hvac/job/8806A03B4504BD34BFB2AB49AE1BB1F7",
         "location": "",
         "posted": "",
@@ -17545,7 +17529,7 @@
   },
   "Quinn Residences": {
     "board": "page::{\"url\": \"https://live-quinn.com/job/\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -17592,7 +17576,7 @@
   },
   "Real Property Management": {
     "board": "page::{\"url\": \"https://jobs.realpropertymgt.com/jobs\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -17823,7 +17807,7 @@
   },
   "Real Property Management Express (Sioux Falls)": {
     "board": "page::{\"url\": \"https://expressrpm.com/careers-2/\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -17910,7 +17894,7 @@
   },
   "Redstone": {
     "board": "page::{\"url\": \"https://www.redstonevt.com/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -17933,7 +17917,7 @@
   },
   "Renters Warehouse": {
     "board": "page::{\"url\": \"https://www.renterswarehouse.com/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -18004,7 +17988,7 @@
   },
   "Starwood Property Trust": {
     "board": "page::{\"url\": \"https://www.starwoodcapital.com/careers\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
       {
         "department": "",
@@ -18051,16 +18035,8 @@
   },
   "The Lund Company": {
     "board": "page::{\"url\": \"https://lundco.com/join-our-team/\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
-      {
-        "department": "",
-        "id": "op-/v4/ats/web.php/portal/22F3B8E345D605A83B73F0801EFA9CED/jobs/165285",
-        "location": "Omaha, NE 68114",
-        "posted": "",
-        "title": "Commercial Asset Manager",
-        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/22F3B8E345D605A83B73F0801EFA9CED/jobs/165285"
-      },
       {
         "department": "",
         "id": "op-/v4/ats/web.php/portal/22F3B8E345D605A83B73F0801EFA9CED/jobs/171337",
@@ -18209,16 +18185,8 @@
   },
   "Uniti Group": {
     "board": "page::{\"url\": \"https://careers.uniti.com/\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
-      {
-        "department": "",
-        "id": "op-/jobs/35509-ridgway-pa",
-        "location": "Uniti | Ridgway, PA, US (Onsite) | Req # 7993 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Technician",
-        "url": "https://careers.uniti.com/jobs/35509-ridgway-pa"
-      },
       {
         "department": "",
         "id": "op-/jobs/35816-ma",
@@ -18573,30 +18541,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/35569-tx",
-        "location": "Uniti | TX, US (Onsite) | Req # 8017 | Full-Time",
-        "posted": "",
-        "title": "Senior Customer Success Mgr",
-        "url": "https://careers.uniti.com/jobs/35569-tx"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35569-ca",
-        "location": "Uniti | CA, US (Onsite) | Req # 8017 | Full-Time",
-        "posted": "",
-        "title": "Senior Customer Success Mgr",
-        "url": "https://careers.uniti.com/jobs/35569-ca"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35569-az",
-        "location": "Uniti | AZ, US (Onsite) | Req # 8017 | Full-Time",
-        "posted": "",
-        "title": "Senior Customer Success Mgr",
-        "url": "https://careers.uniti.com/jobs/35569-az"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/35573-lincoln-ne",
         "location": "Uniti | Lincoln, NE, US (Onsite) | Req # 7925 | Full-Time",
         "posted": "",
@@ -18626,22 +18570,6 @@
         "posted": "",
         "title": "Buried Drop Technician",
         "url": "https://careers.uniti.com/jobs/35593-glennville-ga"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35599-marshville-nc",
-        "location": "Uniti | Marshville, NC, US (Onsite) | Req # 8019 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Tech I",
-        "url": "https://careers.uniti.com/jobs/35599-marshville-nc"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35605-matthews-nc",
-        "location": "Uniti | Matthews, NC, US (Onsite) | Req # 8020 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Tech I",
-        "url": "https://careers.uniti.com/jobs/35605-matthews-nc"
       },
       {
         "department": "",
@@ -18797,22 +18725,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/35413-mobile-al",
-        "location": "Uniti | Mobile, AL, US (Onsite) | Req # 8005 | Full-Time",
-        "posted": "",
-        "title": "Sr Analyst-Customer Experience",
-        "url": "https://careers.uniti.com/jobs/35413-mobile-al"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35413-little-rock-ar",
-        "location": "",
-        "posted": "",
-        "title": "Sr Analyst-Customer Experience",
-        "url": "https://careers.uniti.com/jobs/35413-little-rock-ar"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/35415-ridgway-pa",
         "location": "Uniti | Ridgway, PA, US (Onsite) | Req # 7440 | Full-Time",
         "posted": "",
@@ -18842,14 +18754,6 @@
         "posted": "",
         "title": "Buried Drop Tech",
         "url": "https://careers.uniti.com/jobs/35298-emmetsburg-ia"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35277-perry-ga",
-        "location": "Uniti | Perry, GA, US (Onsite) | Req # 7969 | Full-Time",
-        "posted": "",
-        "title": "Outside Plant Construction Inspector",
-        "url": "https://careers.uniti.com/jobs/35277-perry-ga"
       },
       {
         "department": "",
@@ -18885,14 +18789,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/35004-paulding-oh",
-        "location": "Uniti | Paulding, OH, US (Onsite) | Req # 7926 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Technician",
-        "url": "https://careers.uniti.com/jobs/35004-paulding-oh"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/35229-emmetsburg-ia",
         "location": "Uniti | Emmetsburg, IA, US (Onsite) | Req # 7547 | Full-Time",
         "posted": "",
@@ -18914,14 +18810,6 @@
         "posted": "",
         "title": "Buried Drop Tech",
         "url": "https://careers.uniti.com/jobs/35248-interlachen-fl"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35194-omaha-ne",
-        "location": "Uniti | Omaha, NE, US (Onsite) | Req # 7960 | Full-Time",
-        "posted": "",
-        "title": "Account Executive I",
-        "url": "https://careers.uniti.com/jobs/35194-omaha-ne"
       },
       {
         "department": "",
@@ -18973,14 +18861,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/35180-china-grove-nc",
-        "location": "",
-        "posted": "",
-        "title": "Buried Drop Technician",
-        "url": "https://careers.uniti.com/jobs/35180-china-grove-nc"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/35055-ashtabula-oh",
         "location": "Uniti | Ashtabula, OH, US (Onsite) | Req # 7939 | Full-Time",
         "posted": "",
@@ -18989,51 +18869,11 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/35124-ephrata-pa",
-        "location": "Uniti | Ephrata, PA, US (Onsite) | Req # 7948 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Tech",
-        "url": "https://careers.uniti.com/jobs/35124-ephrata-pa"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/34881-kittanning-pa",
         "location": "Uniti | Kittanning, PA, US (Onsite) | Req # 7886 | Full-Time",
         "posted": "",
         "title": "Buried Drop Tech",
         "url": "https://careers.uniti.com/jobs/34881-kittanning-pa"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35076-lewisburg-pa",
-        "location": "Uniti | Lewisburg, PA, US (Onsite) | Req # 7943 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Tech",
-        "url": "https://careers.uniti.com/jobs/35076-lewisburg-pa"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35126-williamsport-pa",
-        "location": "",
-        "posted": "",
-        "title": "Regional Sales Manager",
-        "url": "https://careers.uniti.com/jobs/35126-williamsport-pa"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35126-muncy-pa",
-        "location": "Uniti | Muncy, PA, US (Onsite) | Req # 7951 | Full-Time",
-        "posted": "",
-        "title": "Regional Sales Manager",
-        "url": "https://careers.uniti.com/jobs/35126-muncy-pa"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35126-state-college-pa",
-        "location": "",
-        "posted": "",
-        "title": "Regional Sales Manager",
-        "url": "https://careers.uniti.com/jobs/35126-state-college-pa"
       },
       {
         "department": "",
@@ -19098,22 +18938,6 @@
         "posted": "",
         "title": "Principal-Product Mgmt",
         "url": "https://careers.uniti.com/jobs/34960-new-york-ny"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/34952-jamestown-ny",
-        "location": "Uniti | Jamestown, NY, US (Onsite) | Req # 7928 | Full-Time",
-        "posted": "",
-        "title": "Field Account Executive I (Hybrid)",
-        "url": "https://careers.uniti.com/jobs/34952-jamestown-ny"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/34952-syracuse-ny",
-        "location": "Uniti | Syracuse, NY, US (Onsite) | Req # 7928 | Full-Time",
-        "posted": "",
-        "title": "Field Account Executive I (Hybrid)",
-        "url": "https://careers.uniti.com/jobs/34952-syracuse-ny"
       },
       {
         "department": "",
@@ -19541,14 +19365,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/34522-chardon-oh",
-        "location": "Uniti | Chardon, OH, US (Onsite) | Req # 7791 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Technician",
-        "url": "https://careers.uniti.com/jobs/34522-chardon-oh"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/34679-valdosta-ga",
         "location": "Uniti | Valdosta, GA, US (Onsite) | Req # 7845 | Full-Time",
         "posted": "",
@@ -19597,22 +19413,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/34493-meadville-pa",
-        "location": "Uniti | Meadville, PA, US (Onsite) | Req # 7797 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Technician",
-        "url": "https://careers.uniti.com/jobs/34493-meadville-pa"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/34497-hudson-oh",
-        "location": "Uniti | Hudson, OH, US (Onsite) | Req # 7800 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Technician",
-        "url": "https://careers.uniti.com/jobs/34497-hudson-oh"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/34554-jacksonville-fl",
         "location": "",
         "posted": "",
@@ -19626,14 +19426,6 @@
         "posted": "",
         "title": "Sales Support Analyst",
         "url": "https://careers.uniti.com/jobs/34434-mobile-al"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/34474-birdsboro-pa",
-        "location": "Uniti | Birdsboro, PA, US (Onsite) | Req # 7795 | Full-Time",
-        "posted": "",
-        "title": "Customer Service Technician",
-        "url": "https://careers.uniti.com/jobs/34474-birdsboro-pa"
       },
       {
         "department": "",
@@ -19832,8 +19624,24 @@
   },
   "Veris Residential": {
     "board": "page::{\"url\": \"https://www.rhoresidential.com/careers/#careers-positions\"}",
-    "fetched_on": "2026-11-29",
+    "fetched_on": "2026-12-01",
     "roles": [
+      {
+        "department": "",
+        "id": "adp-9201531875983_1",
+        "location": "West New York, NJ",
+        "posted": "2026-12-01",
+        "title": "Director Operations",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=28860e2c-1615-47c9-9444-c35ba9f7d7d1&ccId=19000101_000003&jobId=9201531875983_1&lang=en_US"
+      },
+      {
+        "department": "",
+        "id": "adp-9201531871328_1",
+        "location": "Roseland, NJ",
+        "posted": "2026-12-01",
+        "title": "Floating Director of Operations",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=28860e2c-1615-47c9-9444-c35ba9f7d7d1&ccId=19000101_000003&jobId=9201531871328_1&lang=en_US"
+      },
       {
         "department": "",
         "id": "adp-9201527081096_78",
@@ -19853,7 +19661,7 @@
       {
         "department": "",
         "id": "adp-9201527081098_4",
-        "location": "Roseland, NJ",
+        "location": "Jersey City, NJ",
         "posted": "2026-11-21",
         "title": "Maintenance Manager",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=28860e2c-1615-47c9-9444-c35ba9f7d7d1&ccId=19000101_000003&jobId=9201527081098_4&lang=en_US"
@@ -19953,14 +19761,6 @@
         "posted": "2026-11-16",
         "title": "Maintenance Technician",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=28860e2c-1615-47c9-9444-c35ba9f7d7d1&ccId=19000101_000003&jobId=9201523488421_1&lang=en_US"
-      },
-      {
-        "department": "",
-        "id": "adp-9201517055739_1",
-        "location": "West New York, NJ",
-        "posted": "2026-11-04",
-        "title": "Director Operations",
-        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=28860e2c-1615-47c9-9444-c35ba9f7d7d1&ccId=19000101_000003&jobId=9201517055739_1&lang=en_US"
       },
       {
         "department": "",
