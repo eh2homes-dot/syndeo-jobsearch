@@ -1,98 +1,91 @@
-# People Moves — week of 2026-11-30
+# People Moves — week of 2026-12-01
 
-44 items across 44 companies.
+38 items across 35 companies.
 
 > Every item below needs its link opened and checked before it goes in the newsletter. Nothing here is publication-ready as written.
 
-## Inferred (44)
+## Probable (4)
+
+*A team page changed or a headline implies it. Verify on LinkedIn before naming anyone.*
+
+- ↗ **Patrick Mee** — Chief Technology Officer at **Snapdocs** (previously VP, Engineering)
+  Title change at Snapdocs. — [Leadership page](https://www.snapdocs.com/meet-our-leadership-team)
+- ↗ **Melissa Cohen** — Head of Product at **Snapdocs**
+  New name on Snapdocs's team page. — [Leadership page](https://www.snapdocs.com/meet-our-leadership-team)
+- ↘ **Kat Benenati** — VP, Product at **Snapdocs**
+  Name removed from Snapdocs's team page. — [Leadership page](https://www.snapdocs.com/meet-our-leadership-team)
+- ↗ Efinix Appoints Former Matterport CFO JD Fay to Board of Directors - citybiz
+  [Google News, 2026-11-30](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOTZjendwRm5IYVlxNVd2NTRFNm1GXzJJUG9OQlEydFRzRTQ5NkRqTzRtUzdFZFdUSlhDU2g1RkpnT0lybXdBX3VOSjd2dWM1T3UtSjZjYVotRVFRNjExeTVtVHFwSWV1TXRvTzkxVWFuTzZ1ZVZYc21ZdHpLa2lwTDZSMmI2cDl1aGI1NWRWZmdxcDlpUmpRZTBYZUdWaGR6Zk1BdUVrRVE?oc=5)
+
+## Inferred (34)
 
 *Derived from job board activity. Describe the company, name nobody.*
 
-- ↗ CoStar Group closed 16 roles while still hiring (371 open): Account Executive (Inside Sales) - CoStar Data & Analytics - Arlington, VA, Data operations Associate, STR - APAC, Director of Business Development, Listings/Digital Solutions - Zonda - Houston, TX…. Likely filled.
+- ↗ CoStar Group closed 16 roles while still hiring (368 open): Account Executive, CoStar Data & Analytics - Miami, FL, Inside Sales Associate, Apartments.com - Richmond, VA, Principal Product Manager, Underwriting Specialist, CoStar Debt Solutions…. Likely filled.
   [Job board (req closed)](https://careers.costargroup.com/careers)
-- ↗ MRI Software closed 5 roles while still hiring (69 open): Senior Lease Administrator - Financial Operations & Payments (Partial US Hours)…. Likely filled.
+- ↗ MRI Software closed 6 roles while still hiring (65 open): SaaS Sales Opportunities | New Business & Account Management…. Likely filled.
   [Job board (req closed)](https://www.mrisoftware.com/careers)
-- ↗ Procore Technologies closed 10 roles while still hiring (117 open): Customer Success Engineer I, French Speaking (Remote), Principal Product Manager, Enterprise AI, Sales Development Representative, Enterprise Spain…. Likely filled.
+- ↗ Procore Technologies closed 13 roles while still hiring (106 open): Associate Operations Manager - DroneDeploy, Senior Director, Customer Success and Solutions Engineering, Software Engineering Manager…. Likely filled.
   [Job board (req closed)](https://careers.procore.com/jobs/search)
-- ↗ Sun King closed 14 roles while still hiring (181 open): Human Resource Business Partner - Field Operations, Senior Marketing Associate – PAYG Phones, Senior Product Manager…. Likely filled.
-  [Job board (req closed)](https://sunking.pinpointhq.com/)
-- ↗ Verkada closed 8 roles while still hiring (317 open): (Sr) Associate / Manager, Strategic Finance & Business Operations, Field Marketing Content Manager, Sales Strategy and Operations Manager…. Likely filled.
+- ↗ Verkada closed 8 roles while still hiring (310 open): Director of Mid-Market Sales, UK, Marketing (Sales) Development Manager…. Likely filled.
   [Job board (req closed)](https://job-boards.greenhouse.io/verkada)
-- ↗ Zillow Group closed 13 roles while still hiring (22 open): Principal Product Manager, Workflow Automation, Sales Consultant, SMB, Dotloop, Sales Manager, Major Market, Rentals…. Likely filled.
-  [Job board (req closed)](https://www.zillow.com/careers)
-- ↗ RealPage closed 4 roles while still hiring (35 open): Demand Marketing Driver…. Likely filled.
-  [Job board (req closed)](https://www.realpage.com/careers)
-- ↗ Alarm.com closed 3 roles while still hiring (76 open): Product Manager II (Technical). Likely filled.
-  [Job board (req closed)](https://www.alarm.com/careers)
-- ↗ Habi closed 3 roles while still hiring (6 open): Abogado Jr., Analista De Tesoreria, Líder De Ventas. Likely filled.
-  [Job board (req closed)](https://habicareers.tuhabi.mx/vacantes)
-- ↗ Loft closed 3 roles while still hiring (20 open): Analista de Backoffice | Assessorias de Cobrança, Banco de Talentos | PCD, Senior AI Engineer. Likely filled.
-  [Job board (req closed)](https://loft.teamtailor.com/)
-- ↗ Luxury Presence closed 3 roles while still hiring (22 open): Engineering Manager, Maps & Search - CANADA (Remote), Engineering Manager, Maps & Search - US (Remote). Likely filled.
-  [Job board (req closed)](https://www.luxurypresence.com/careers)
-- ↗ Mews closed 3 roles while still hiring (30 open): Field Marketing Representative - DACH (mf/d). Likely filled.
-  [Job board (req closed)](https://www.mews.com/en/careers)
-- ↗ Place closed 3 roles while still hiring (15 open): SaaS Sales Account Executive (Brivity). Likely filled.
-  [Job board (req closed)](https://place.com/corporate-careers/)
-- ↗ AppFolio closed 2 roles while still hiring (38 open): Data Analyst, Sales Commissions Analyst. Likely filled.
-  [Job board (req closed)](https://www.appfolio.com/company/careers)
-- ↗ Arcadia closed 2 roles while still hiring (21 open): Director, Business Operations. Likely filled.
-  [Job board (req closed)](https://ats.rippling.com/arcadiacareers/jobs)
-- ↗ Compass closed 2 roles while still hiring (64 open): Associate Sales Manager, Marketing Coordinator (San Gabriel Valley). Likely filled.
-  [Job board (req closed)](https://www.compass.com/careers)
-- ↗ Convene closed 2 roles while still hiring (40 open): Business Development Manager, Senior Sales Executive, Corporate Meetings & Events. Likely filled.
-  [Job board (req closed)](https://convene.com/careers)
-- ↗ Entrata closed 2 roles while still hiring (27 open): Software Engineer ( AI, Python & AWS ), Sr. Software Engineer ( AI, Python & AWS ). Likely filled.
-  [Job board (req closed)](https://www.entrata.com/careers)
-- ↗ Evergreen Residential closed 2 roles while still hiring (18 open): Community Maintenance Tech - Kansas City, Missouri, Project Manager (Construction) - Little Rock, Arkansas. Likely filled.
-  [Job board (req closed)](https://evergreenresi.com/careers/openings/)
-- ↗ Notarize (Proof) closed 2 roles while still hiring (3 open): Senior Manager of Marketing Operations. Likely filled.
-  [Job board (req closed)](https://www.proof.com/careers)
-- ↗ Orange Charger closed 2 roles while still hiring (3 open): Sr. Software Engineer - IoT Firmware, Sr. Software Engineer - Mobile & Web. Likely filled.
-  [Job board (req closed)](https://www.orangecharger.com/careers)
-- ↗ Qualia closed 2 roles while still hiring (2 open): Engineering Manager II, Cloud Security. Likely filled.
-  [Job board (req closed)](https://www.qualia.com/jobs)
-- ↗ Renters Warehouse closed 2 roles while still hiring (7 open): Assistant Property Manager, Leasing Agent. Likely filled.
-  [Job board (req closed)](https://www.renterswarehouse.com/careers)
-- ↗ RentSpree closed 2 roles while still hiring (15 open): Principal Product Manager. Likely filled.
-  [Job board (req closed)](https://www.rentspree.com/careers)
-- ↗ Stegra (formerly H2 Green Steel) closed 2 roles while still hiring (20 open): Fire and Rescue Lead, Show 1 more. Likely filled.
-  [Job board (req closed)](https://career.stegra.com/jobs)
-- ↗ TheGuarantors closed 2 roles while still hiring (18 open): Customer Success Analyst (Mandarin Speaking). Likely filled.
-  [Job board (req closed)](https://www.theguarantors.com/careers)
-- ↗ Aurora Solar closed 1 role while still hiring (3 open): Staff Analytics Engineer. Likely filled.
-  [Job board (req closed)](https://jobs.ashbyhq.com/aurorasolar)
-- ↗ Boom closed 1 role while still hiring (8 open): GTM - Senior Business Development Representative. Likely filled.
-  [Job board (req closed)](https://wellfound.com/company/boom-app/jobs)
-- ↗ Built Technologies closed 1 role while still hiring (11 open): Senior Software Engineer. Likely filled.
-  [Job board (req closed)](https://job-boards.greenhouse.io/getbuilt)
-- ↗ Envoy closed 1 role while still hiring (18 open): SMB Account Executive. Likely filled.
-  [Job board (req closed)](https://envoy.com/careers)
-- ↗ Evernest closed 1 role while still hiring (10 open): Property Management Technician. Likely filled.
-  [Job board (req closed)](https://www.evernest.co/careers)
-- ↗ Flexe closed 1 role while still hiring (1 open): Software Development Engineer II. Likely filled.
-  [Job board (req closed)](https://job-boards.greenhouse.io/flexe)
-- ↗ Flock Homes closed 1 role while still hiring (6 open): Full Stack Software Engineer. Likely filled.
-  [Job board (req closed)](https://www.flockhomes.com/careers)
-- ↗ HomeLight closed 1 role while still hiring (5 open): Full Stack Engineer (D2C), San Francisco, CA. Likely filled.
-  [Job board (req closed)](https://www.homelight.com/careers)
-- ↗ Homeward closed 1 role while still hiring (3 open): Agent Success Manager (BDR). Likely filled.
-  [Job board (req closed)](https://www.homeward.com/careers)
-- ↗ ICON closed 1 role while still hiring (62 open): Instrumentation and Electrical Technician. Likely filled.
+- ↗ Bright MLS closed 2 roles while still hiring (1 open): Predictive & Agentic AI Engineer, Sr. Mobile Developer. Likely filled.
+  [Job board (req closed)](https://www.brightmls.com/careers)
+- ↗ CompStak closed 2 roles while still hiring (3 open): Account Executive, Member Experience Associate. Likely filled.
+  [Job board (req closed)](https://www.compstak.com/careers)
+- ↗ ICON closed 2 roles while still hiring (60 open): Senior Operations Manager I, ICON Prime. Likely filled.
   [Job board (req closed)](https://job-boards.greenhouse.io/iconcareers)
-- ↗ Invitation Homes closed 1 role while still hiring (8 open): Software Engineer IV - Yardi - On-Site. Likely filled.
-  [Job board (req closed)](https://careers.invitationhomes.com/jobs)
-- ↗ Lessen closed 1 role while still hiring (17 open): Regional Relationship Manager. Likely filled.
-  [Job board (req closed)](https://jobs.lever.co/lessen)
-- ↗ NetVendor closed 1 role while still hiring (6 open): Document Processing Lead. Likely filled.
-  [Job board (req closed)](https://www.netvendor.com/careers)
-- ↗ PURE HomeRiver Group closed 1 role while still hiring (8 open): Assistant Property Manager - Nashville, TN. Likely filled.
+- ↗ Loft closed 2 roles while still hiring (20 open): HEAD Data Plataform. Likely filled.
+  [Job board (req closed)](https://loft.teamtailor.com/)
+- ↗ Mews closed 2 roles while still hiring (29 open): Customer Onboarding Manager - USA, Senior Technical Application and Onboarding Specialist. Likely filled.
+  [Job board (req closed)](https://www.mews.com/en/careers)
+- ↗ Placer.ai closed 2 roles while still hiring (18 open): Backend Engineer - Mobile Platform, Strategic Account Director, Finance. Likely filled.
+  [Job board (req closed)](https://www.placer.ai/careers)
+- ↗ PURE HomeRiver Group closed 2 roles while still hiring (6 open): Operations Manager - Nashville, TN. Likely filled.
   [Job board (req closed)](https://purehomeriver.com/company/careers/)
-- ↗ SmartRent closed 1 role while still hiring (8 open): Data Engineer. Likely filled.
+- ↗ RealPage closed 2 roles while still hiring (34 open): Data Science Project Manager, Senior Data Analyst, Lumina Data Platform. Likely filled.
+  [Job board (req closed)](https://www.realpage.com/careers)
+- ↗ RentSpree closed 2 roles while still hiring (14 open): Partnerships Lead. Likely filled.
+  [Job board (req closed)](https://www.rentspree.com/careers)
+- ↗ Sun King closed 2 roles while still hiring (192 open): Area Collections Executive, Nametil & Monapo (Nampula), SEO Specialist. Likely filled.
+  [Job board (req closed)](https://sunking.pinpointhq.com/)
+- ↗ Alarm.com closed 1 role while still hiring (75 open): HR Generalist (fixed-term). Likely filled.
+  [Job board (req closed)](https://www.alarm.com/careers)
+- ↗ Arcadia closed 1 role while still hiring (20 open): Software Engineer, AI Developer Tooling. Likely filled.
+  [Job board (req closed)](https://ats.rippling.com/arcadiacareers/jobs)
+- ↗ Atlas Real Estate closed 1 role while still hiring (11 open): Assistant Portfolio Manager. Likely filled.
+  [Job board (req closed)](https://realatlas.com/careers/#positions)
+- ↗ Convene closed 1 role while still hiring (41 open): Sr. Audio Visual Technician, Live Events. Likely filled.
+  [Job board (req closed)](https://convene.com/careers)
+- ↗ Entrata closed 1 role while still hiring (27 open): Senior Director of Cyber Defense. Likely filled.
+  [Job board (req closed)](https://www.entrata.com/careers)
+- ↗ Homeward closed 1 role while still hiring (2 open): Business Development Representative. Likely filled.
+  [Job board (req closed)](https://www.homeward.com/careers)
+- ↗ Luxury Presence closed 1 role while still hiring (23 open): Director, Client Success - Austin, TX (Hybrid). Likely filled.
+  [Job board (req closed)](https://www.luxurypresence.com/careers)
+- ↗ Material Bank closed 1 role while still hiring (13 open): Field Marketing Associate. Likely filled.
+  [Job board (req closed)](https://careers.materialbank.com/careers)
+- ↗ Maymont Homes closed 1 role while still hiring (8 open): Regional Director. Likely filled.
+  [Job board (req closed)](https://brookfield.wd5.myworkdayjobs.com/maymonthomes)
+- ↗ NetVendor closed 1 role while still hiring (5 open): Customer Service Lead. Likely filled.
+  [Job board (req closed)](https://www.netvendor.com/careers)
+- ↗ Opendoor closed 1 role while still hiring (37 open): Enterprise IAM Security Engineer. Likely filled.
+  [Job board (req closed)](https://www.opendoor.com/careers)
+- ↗ Orchard closed 1 role while still hiring (5 open): Escrow Officer - Florida. Likely filled.
+  [Job board (req closed)](https://www.orchard.com/careers)
+- ↗ Progress Residential closed 1 role while still hiring (13 open): Regional Safety & Security Partner. Likely filled.
+  [Job board (req closed)](https://jobs.rentprogress.com/jobs)
+- ↗ PURE HomeRiver Group closed 1 role while still hiring (4 open): Operations Manager - Nashville, TN. Likely filled.
+  [Job board (req closed)](https://purehomeriver.com/company/careers/)
+- ↗ Redaptive closed 1 role while still hiring (6 open): Technical Asset Manager, Mechanical & Solar Systems. Likely filled.
+  [Job board (req closed)](https://redaptive.wd12.myworkdayjobs.com/Redaptive-Careers)
+- ↗ Roofstock closed 1 role while still hiring (6 open): Construction Specialist. Likely filled.
+  [Job board (req closed)](https://www.roofstock.com/careers)
+- ↗ SmartRent closed 1 role while still hiring (7 open): DevOps Engineer. Likely filled.
   [Job board (req closed)](https://smartrent.com/careers)
-- ↗ Snapdocs closed 1 role while still hiring (3 open): Manager of Accounting. Likely filled.
-  [Job board (req closed)](https://www.snapdocs.com/careers)
-- ↗ Tricon Residential closed 1 role while still hiring (5 open): Senior Director, Home Services Business Development. Likely filled.
-  [Job board (req closed)](https://tricon.wd3.myworkdayjobs.com/tricon)
-- ↗ Willow Wealth (formerly Yieldstreet) closed 1 role while still hiring (5 open): BackEnd Engineering Lead. Likely filled.
-  [Job board (req closed)](https://ats.rippling.com/yieldstreet/jobs)
+- ↗ Stegra (formerly H2 Green Steel) closed 1 role while still hiring (19 open): Project Manager - Slag Handling Area. Likely filled.
+  [Job board (req closed)](https://career.stegra.com/jobs)
+- ↗ TheGuarantors closed 1 role while still hiring (17 open): Controller. Likely filled.
+  [Job board (req closed)](https://www.theguarantors.com/careers)
+- ↗ TurboTenant closed 1 role while still hiring (9 open): Real Estate Photographer - Pasco, WA. Likely filled.
+  [Job board (req closed)](https://www.turbotenant.com/careers)

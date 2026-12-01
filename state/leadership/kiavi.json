@@ -1,50 +1,30 @@
 {
-  "captured_at": "2026-11-24T10:26:16+00:00",
-  "page_hash": "613878659ca1d66f",
+  "captured_at": "2026-12-01T10:30:47+00:00",
+  "page_hash": "b8a5d590360545e3",
   "people": [
     {
-      "name": "Arvind Mohan",
-      "title": "Chief Executive Officer & Board Member"
+      "name": "Brian Crist",
+      "title": "Chief Legal Officer and Corporate Secretary"
     },
     {
-      "name": "Cathey Lowe",
-      "title": "Independent Director"
+      "name": "Clare Hove",
+      "title": "Chief Operating Officer"
     },
     {
-      "name": "Charles Goodwin",
-      "title": "Head of Bridge and DSCR Lending"
-    },
-    {
-      "name": "James Herbert",
-      "title": "Co-Founder"
-    },
-    {
-      "name": "Jonathan Muller",
-      "title": "SVP of Product and Technology"
-    },
-    {
-      "name": "Matt Humphrey",
-      "title": "Co-Founder"
-    },
-    {
-      "name": "Nora Gibson",
-      "title": "General Counsel"
-    },
-    {
-      "name": "Rebecca Simanek",
-      "title": "Head of Marketing"
-    },
-    {
-      "name": "Tim Lawlor",
+      "name": "Macrina Kgil",
       "title": "Chief Financial Officer"
     },
     {
-      "name": "Tom Hallock",
-      "title": "Head of Construction Lending"
+      "name": "Matt Hellwinkel",
+      "title": "Chief Technology Officer"
     },
     {
-      "name": "Vicente Medrano",
-      "title": "Chief Risk Officer"
+      "name": "Michael Tannenbaum",
+      "title": "Chief Executive Officer and Director"
+    },
+    {
+      "name": "Todd Stevens",
+      "title": "Chief Capital Officer"
     }
   ],
   "url": "https://www.kiavi.com/leadership"
