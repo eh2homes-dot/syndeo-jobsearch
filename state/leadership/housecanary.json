@@ -1,14 +1,18 @@
 {
-  "captured_at": "2026-11-24T10:26:34+00:00",
-  "page_hash": "e78d16a1b3e19315",
+  "captured_at": "2026-12-05T03:57:37+00:00",
+  "page_hash": "047e39f93fdbb474",
   "people": [
+    {
+      "name": "Chris Rediger",
+      "title": "Chief Executive Officer"
+    },
     {
       "name": "Chris Stroud",
       "title": "Chief Research Officer & Co-Founder"
     },
     {
       "name": "Jeremy Sicklick",
-      "title": "Chief Executive Officer & Co-Founder"
+      "title": "Co-Founder"
     }
   ],
   "url": "https://www.housecanary.com/resources/about-us"
