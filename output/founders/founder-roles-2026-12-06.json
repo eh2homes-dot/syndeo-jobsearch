@@ -1,0 +1,605 @@
+{
+  "run_date": "2026-12-06",
+  "settings": {
+    "enabled": true,
+    "window_days": 7,
+    "max_headcount": 100,
+    "max_items": 12,
+    "min_items": 6,
+    "roles_per_company": 1,
+    "cooldown_issues": 3,
+    "cooldown_exempt": [
+      "Second Nature"
+    ],
+    "us_only": true,
+    "note": "Founder-led hiring draft (jobsearch/founders.py). Separate from the Origins 'Now hiring' draft. A role posted at a company with headcount <= max_headcount (Evan 2026-10-20: 100, to include Series A) (or founder_led = TRUE) in leads/founders.csv counts as founder-led. enabled=false means `python -m jobsearch.founders` writes nothing unless --force; the Founder hiring workflow also checks the FOUNDER_HIRING repo variable. Cooldown ledger: data/founder_featured.json (separate from Origins')."
+  },
+  "items": [
+    {
+      "source": "vc-board",
+      "company": "Handoff",
+      "domain": "",
+      "title": "Head of Product",
+      "url": "https://jobs.lever.co/handoff/9d359b78-a94d-47d6-b21b-8a9c0d1940f1",
+      "location": "Austin, TX, USA",
+      "first_seen": "2026-12-03",
+      "ats": "getro:FIRE (PropTech Talent)",
+      "key": "https://proptechtalent.org/companies/handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121/jobs/101875303-101875303-head-of-product",
+      "score": 12,
+      "s_fresh": 5,
+      "s_role": 5,
+      "s_size": 2,
+      "days_open": 3,
+      "role_group": "executive",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "series_unknown",
+      "founder_name": "Dmitry Alexin",
+      "founder_linkedin": "https://www.linkedin.com/in/dzalexin/",
+      "founder_x": "",
+      "more_roles": [
+        {
+          "title": "Product Manager",
+          "url": "https://jobs.lever.co/handoff/5f9572d8-c815-42f4-8c6c-ecdc1410ae64"
+        },
+        {
+          "title": "Account Executive, SMB",
+          "url": "https://jobs.lever.co/handoff/acc56758-4692-4708-b660-b772bc9a7b91"
+        }
+      ],
+      "more_count": 2
+    },
+    {
+      "source": "weekly",
+      "company": "HouseCanary",
+      "title": "A.I. Customer Success & Partnerships Associate, Product (Remote)",
+      "url": "https://proptechtalent.org/companies/housecanary/jobs/101674534-101674534-a-i-customer-success-partnerships-associate-product-remote",
+      "location": "",
+      "first_seen": "2026-12-02",
+      "ats": "vc:FIRE (PropTech Talent)",
+      "key": "getro:FIRE (PropTech Talent):101674534",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 4,
+      "role_group": "gtm",
+      "eligible_because": "headcount 59 \u2264 100",
+      "headcount": "59",
+      "stage": "",
+      "founder_name": "Chris Rediger",
+      "founder_linkedin": "https://www.linkedin.com/in/chris-rediger/",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    }
+  ],
+  "eligible_roles": [
+    {
+      "source": "vc-board",
+      "company": "Handoff",
+      "domain": "",
+      "title": "Head of Product",
+      "url": "https://jobs.lever.co/handoff/9d359b78-a94d-47d6-b21b-8a9c0d1940f1",
+      "location": "Austin, TX, USA",
+      "first_seen": "2026-12-03",
+      "ats": "getro:FIRE (PropTech Talent)",
+      "key": "https://proptechtalent.org/companies/handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121/jobs/101875303-101875303-head-of-product",
+      "score": 12,
+      "s_fresh": 5,
+      "s_role": 5,
+      "s_size": 2,
+      "days_open": 3,
+      "role_group": "executive",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "series_unknown",
+      "founder_name": "Dmitry Alexin",
+      "founder_linkedin": "https://www.linkedin.com/in/dzalexin/",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Handoff",
+      "domain": "",
+      "title": "Product Manager",
+      "url": "https://jobs.lever.co/handoff/5f9572d8-c815-42f4-8c6c-ecdc1410ae64",
+      "location": "Austin, TX, USA",
+      "first_seen": "2026-12-02",
+      "ats": "getro:FIRE (PropTech Talent)",
+      "key": "https://proptechtalent.org/companies/handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121/jobs/101715169-101715169-product-manager",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 4,
+      "role_group": "product_engineering",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "series_unknown",
+      "founder_name": "Dmitry Alexin",
+      "founder_linkedin": "https://www.linkedin.com/in/dzalexin/",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Handoff",
+      "domain": "",
+      "title": "Account Executive, SMB",
+      "url": "https://jobs.lever.co/handoff/acc56758-4692-4708-b660-b772bc9a7b91",
+      "location": "Austin, TX, USA",
+      "first_seen": "2026-12-01",
+      "ats": "getro:FIRE (PropTech Talent)",
+      "key": "https://proptechtalent.org/companies/handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121/jobs/101485696-101485696-account-executive-smb",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 5,
+      "role_group": "gtm",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "series_unknown",
+      "founder_name": "Dmitry Alexin",
+      "founder_linkedin": "https://www.linkedin.com/in/dzalexin/",
+      "founder_x": ""
+    },
+    {
+      "source": "weekly",
+      "company": "HouseCanary",
+      "title": "A.I. Customer Success & Partnerships Associate, Product (Remote)",
+      "url": "https://proptechtalent.org/companies/housecanary/jobs/101674534-101674534-a-i-customer-success-partnerships-associate-product-remote",
+      "location": "",
+      "first_seen": "2026-12-02",
+      "ats": "vc:FIRE (PropTech Talent)",
+      "key": "getro:FIRE (PropTech Talent):101674534",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 4,
+      "role_group": "gtm",
+      "eligible_because": "headcount 59 \u2264 100",
+      "headcount": "59",
+      "stage": "",
+      "founder_name": "Chris Rediger",
+      "founder_linkedin": "https://www.linkedin.com/in/chris-rediger/",
+      "founder_x": ""
+    }
+  ],
+  "needs_review": [
+    {
+      "company": "Sun King",
+      "new_roles": 31,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Liaisoning Officer",
+        "Area Trade Developer, Across Kenya",
+        "Human Resources Business Partner \u2013 EasyBuy Direct Sales"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "EquipmentShare",
+      "new_roles": 27,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Assistant General Manager (Bolting Solutions)",
+        "Assistant General Manager - Sanitation",
+        "District Sales Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Verkada",
+      "new_roles": 24,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Channel Sales Manager - Osaka, Japan",
+        "Channel Development Manager, State Government - East",
+        "Embedded Software Engineer - University Graduate 2027"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Mews",
+      "new_roles": 10,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Customer Onboarding Manager - USA",
+        "Platform Builder",
+        "Customer Success Manager - DACH"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Flex",
+      "new_roles": 9,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Lead Product Manager, Risk",
+        "Lead Product Manager, Risk",
+        "Mid-Market Account Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Path Robotics",
+      "new_roles": 7,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Associate Account Executive",
+        "Data Engineer, ML Ops (Perception)",
+        "Director of Revenue Operations"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Jobber",
+      "new_roles": 6,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Manager - Future Opportunities",
+        "Manager, Customer Analytics (Sales & Marketing)",
+        "Principal Software Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Metropolis",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Associate Account Executive (Seattle)",
+        "Staff Machine Learning Engineer, Growth",
+        "Staff Machine Learning Engineer, Growth"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Stegra (formerly H2 Green Steel)",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Group Financial Controller",
+        "Supplier Quality Engineer",
+        "Rescue Officer"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "AMH (American Homes 4 Rent)",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Tax Accountant II, Sales & Use",
+        "Resident Maintenance Manager",
+        "Senior Data Engineer"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Arcadia",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Software Engineer II",
+        "Manager, Infrastructure and Site Reliability",
+        "Applied AI Engineer"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "EliseAI",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Enterprise Account Executive, Owners | Housing",
+        "Senior Solution Engineer (Product Expert) | Housing",
+        "Senior Solutions Engineer (Product Expert) | Housing"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Front Finance",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Backend Engineer",
+        "Senior Director of Sales",
+        "Staff Backend Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Habi",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Analista de Gesti\u00f3n Operativa Inmobiliaria",
+        "Coordinador de agentes inmobiliarios - Cali",
+        "Coordinador de agentes inmobiliarios - Medellin"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Parspec",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Machine Learning Engineer - 2",
+        "Senior Machine Learning Engineer - 1",
+        "Staff Machine Learning Engineer - Search, Agents & Applied Post-Training"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Buildots",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "*Senior Full-Stack Engineer- Mobile Team",
+        "Performance Marketing Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Clutter",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Customer Success Manager",
+        "Inside Sales Representative (Public Sector)"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Kin Insurance",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Growth Strategy Manager, Emerging Products",
+        "Product Marketing Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Main Street Renewal",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Leasing Specialist",
+        "Leasing Agent"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Maymont Homes",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Field Maintenance Manager",
+        "Leasing Ambassador (Build to Rent)"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Nesto",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Product and Offensive Security Engineer",
+        "Senior Cyber Defense Analyst, SIEM and Detection Engineering"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Progress Residential",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Demand Generation Production Supervisor",
+        "Data Engineer"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "BombBomb",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Director of Marketing"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Caribou",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Social Media & Creator Marketing Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Cove",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Dealpath",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Product Manager, Commercial Real Estate"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Evernest",
+      "new_roles": 1,
+      "reason": "no headcount on file",
+      "sample_titles": [
+        "Sales Development Representative"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Fifth Dimension AI",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Head of Marketing, London"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Invitation Homes",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Leasing Specialist"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Juniper Square",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Product Manager, GPX"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "OfficeRnD",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Platform Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "OpenSpace",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Sr. Account Executive I"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "PMI",
+      "new_roles": 1,
+      "reason": "no headcount on file",
+      "sample_titles": [
+        "Business Development Manager"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Perchwell",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Customer Success Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "PermitFlow",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Enablement Manager, Customer Success"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "PetScreening",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Vice President of Growth Marketing & Adoption"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Pigello",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Executive, nykundsf\u00f6rs\u00e4ljning"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Place",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Director of Growth Marketing, BRANDco. & Inked"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Qualia",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Engineering Manager 2, Cloud Security"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "ServiceTitan",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Manager, Customer Success Enterprise"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Showroom",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Head of Logistics and Delivery"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Snappt",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Engineering Manager, Outreach Team"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "TaskEasy",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "VP, Growth Programs Marketing"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "V7",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Product Marketing Manager"
+      ],
+      "source": "vc-board"
+    }
+  ]
+}
