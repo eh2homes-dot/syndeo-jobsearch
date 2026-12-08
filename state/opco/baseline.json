@@ -1,13 +1,53 @@
 {
   "AMH (American Homes 4 Rent)": {
     "board": "page::{\"url\": \"https://www.amh.com/careersearch\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
+      {
+        "department": "",
+        "id": "wd-amh-JR102232",
+        "location": "Murray, UT",
+        "posted": "Posted Yesterday",
+        "title": "Director, Land Development",
+        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Murray-UT/Director--Land-Development_JR102232"
+      },
+      {
+        "department": "",
+        "id": "wd-amh-JR102486",
+        "location": "Irving, TX",
+        "posted": "Posted Yesterday",
+        "title": "Senior Resident Manager",
+        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Irving-TX/Senior-Resident-Manager_JR102486"
+      },
+      {
+        "department": "",
+        "id": "wd-amh-JR102482",
+        "location": "Las Vegas, NV",
+        "posted": "Posted Yesterday",
+        "title": "Vendor Coordinator",
+        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Vendor-Coordinator_JR102482"
+      },
+      {
+        "department": "",
+        "id": "wd-amh-JR102481",
+        "location": "Las Vegas, NV",
+        "posted": "Posted Yesterday",
+        "title": "HR Operations Analyst",
+        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/HR-Operations-Analyst_JR102481"
+      },
+      {
+        "department": "",
+        "id": "wd-amh-JR102372",
+        "location": "Seattle, WA",
+        "posted": "Posted Yesterday",
+        "title": "Field Technician Turn",
+        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Seattle-WA/Field-Technician-Turn_JR102372"
+      },
       {
         "department": "",
         "id": "wd-amh-JR102479",
         "location": "Calabasas, CA",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Tax Accountant II, Sales & Use",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Calabasas-CA/Tax-Accountant-II--Sales---Use_JR102479"
       },
@@ -15,7 +55,7 @@
         "department": "",
         "id": "wd-amh-JR102453",
         "location": "Atlanta, GA",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Senior Resident Manager",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Atlanta-GA/Senior-Resident-Manager_JR102453"
       },
@@ -23,7 +63,7 @@
         "department": "",
         "id": "wd-amh-JR102417",
         "location": "Las Vegas, NV",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Leasing Specialist",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Leasing-Specialist_JR102417"
       },
@@ -31,7 +71,7 @@
         "department": "",
         "id": "wd-amh-JR102474",
         "location": "Atlanta, GA",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Resident Maintenance Specialist",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Atlanta-GA/Resident-Maintenance-Specialist_JR102474"
       },
@@ -39,7 +79,7 @@
         "department": "",
         "id": "wd-amh-JR102186",
         "location": "Tampa, FL",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Market HOA Coordinator",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Tampa-FL/Market-HOA-Coordinator_JR102186"
       },
@@ -47,23 +87,15 @@
         "department": "",
         "id": "wd-amh-JR102450",
         "location": "2 Locations",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Leasing Agent",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Mason-OH/Leasing-Agent_JR102450"
       },
       {
         "department": "",
-        "id": "wd-amh-JR102384",
-        "location": "Las Vegas, NV",
-        "posted": "Posted 3 Days Ago",
-        "title": "Yardi Systems Engineer",
-        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Applications-Manager-II_JR102384-1"
-      },
-      {
-        "department": "",
         "id": "wd-amh-JR102374",
         "location": "Schaumburg, IL",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "District Maintenance Manager",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Schaumburg-IL/District-Maintenance-Manager_JR102374"
       },
@@ -71,7 +103,7 @@
         "department": "",
         "id": "wd-amh-JR102336",
         "location": "Irving, TX",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "District Maintenance Manager",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Irving-TX/District-Maintenance-Manager_JR102336"
       },
@@ -79,7 +111,7 @@
         "department": "",
         "id": "wd-amh-JR102454",
         "location": "Schaumburg, IL",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Resident Maintenance Manager",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Schaumburg-IL/Resident-Maintenance-Manager_JR102454"
       },
@@ -87,23 +119,15 @@
         "department": "",
         "id": "wd-amh-JR102469",
         "location": "Irving, TX",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Resident Manager",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Irving-TX/Resident-Manager_JR102469"
       },
       {
         "department": "",
-        "id": "wd-amh-JR102342",
-        "location": "Savannah, GA",
-        "posted": "Posted 3 Days Ago",
-        "title": "Field Technician Maintenance",
-        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Savannah-GA/Field-Technician-Maintenance_JR102342"
-      },
-      {
-        "department": "",
         "id": "wd-amh-JR102472",
         "location": "Houston, TX",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Field Technician Turn",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Houston-TX/Field-Technician-Turn_JR102472"
       },
@@ -111,7 +135,7 @@
         "department": "",
         "id": "wd-amh-JR102471",
         "location": "Jacksonville, FL",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Field Technician Turn",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Jacksonville-FL/Field-Technician-Turn_JR102471"
       },
@@ -119,23 +143,15 @@
         "department": "",
         "id": "wd-amh-JR102467",
         "location": "Charlotte, NC",
-        "posted": "Posted 3 Days Ago",
+        "posted": "Posted 5 Days Ago",
         "title": "Field Technician Turn",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Charlotte-NC/Field-Technician-Turn_JR102467"
       },
       {
         "department": "",
-        "id": "wd-amh-JR102466",
-        "location": "Charlotte, NC",
-        "posted": "Posted 3 Days Ago",
-        "title": "Field Technician Turn",
-        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Charlotte-NC/Field-Technician-Turn_JR102466"
-      },
-      {
-        "department": "",
         "id": "wd-amh-JR102290",
         "location": "Las Vegas, NV",
-        "posted": "Posted 4 Days Ago",
+        "posted": "Posted 6 Days Ago",
         "title": "Corporate Instructional Designer - Onsite in Las Vegas",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Learning-Solutions-Designer_JR102290"
       },
@@ -143,7 +159,7 @@
         "department": "",
         "id": "wd-amh-JR102456",
         "location": "Power Springs GA",
-        "posted": "Posted 4 Days Ago",
+        "posted": "Posted 6 Days Ago",
         "title": "Field Technician Turn",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Power-Springs-GA/Field-Technician-Turn_JR102456"
       },
@@ -151,7 +167,7 @@
         "department": "",
         "id": "wd-amh-JR101602",
         "location": "Phoenix, AZ",
-        "posted": "Posted 4 Days Ago",
+        "posted": "Posted 6 Days Ago",
         "title": "Resident Maintenance Manager - Occupied Operations",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Phoenix-AZ/Resident-Maintenance-Manager_JR101602"
       },
@@ -159,7 +175,7 @@
         "department": "",
         "id": "wd-amh-JR102473",
         "location": "6 Locations",
-        "posted": "Posted 5 Days Ago",
+        "posted": "Posted 7 Days Ago",
         "title": "Senior Data Engineer",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Senior-Data-Engineer_JR102473"
       },
@@ -167,7 +183,7 @@
         "department": "",
         "id": "wd-amh-JR102266",
         "location": "Morrisville, NC",
-        "posted": "Posted 5 Days Ago",
+        "posted": "Posted 7 Days Ago",
         "title": "Resident Manager",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Morrisville-NC/Resident-Manager_JR102266"
       },
@@ -175,7 +191,7 @@
         "department": "",
         "id": "wd-amh-JR102465",
         "location": "Murray, UT",
-        "posted": "Posted 5 Days Ago",
+        "posted": "Posted 7 Days Ago",
         "title": "Permit/Starts Coordinator",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Murray-UT/Permit-Starts-Coordinator_JR102465"
       },
@@ -183,7 +199,7 @@
         "department": "",
         "id": "wd-amh-JR102113",
         "location": "Las Vegas, NV",
-        "posted": "Posted 6 Days Ago",
+        "posted": "Posted 8 Days Ago",
         "title": "VP - National Leasing",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/VP---National-Leasing_JR102113"
       },
@@ -191,7 +207,7 @@
         "department": "",
         "id": "wd-amh-JR102398",
         "location": "Las Vegas, NV",
-        "posted": "Posted 6 Days Ago",
+        "posted": "Posted 8 Days Ago",
         "title": "Utility Coordinator",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Utility-Coordinator_JR102398"
       },
@@ -199,7 +215,7 @@
         "department": "",
         "id": "wd-amh-JR102332",
         "location": "Charleston, SC",
-        "posted": "Posted 6 Days Ago",
+        "posted": "Posted 8 Days Ago",
         "title": "Resident Maintenance Specialist",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Charleston-SC/Resident-Maintenance-Specialist_JR102332"
       },
@@ -207,7 +223,7 @@
         "department": "",
         "id": "wd-amh-JR102458",
         "location": "Las Vegas, NV",
-        "posted": "Posted 11 Days Ago",
+        "posted": "Posted 13 Days Ago",
         "title": "Recruiting Coordinator",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Recruiting-Coordinator_JR102458"
       },
@@ -215,7 +231,7 @@
         "department": "",
         "id": "wd-amh-JR102455",
         "location": "Phoenix, AZ",
-        "posted": "Posted 13 Days Ago",
+        "posted": "Posted 15 Days Ago",
         "title": "Market HOA Coordinator",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Phoenix-AZ/Market-HOA-Coordinator_JR102455"
       },
@@ -223,7 +239,7 @@
         "department": "",
         "id": "wd-amh-JR102433",
         "location": "Irving, TX",
-        "posted": "Posted 16 Days Ago",
+        "posted": "Posted 18 Days Ago",
         "title": "Regional Field Operations Manager",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Irving-TX/Property-Operations-Manager_JR102433"
       },
@@ -231,7 +247,7 @@
         "department": "",
         "id": "wd-amh-JR102338",
         "location": "Las Vegas, NV",
-        "posted": "Posted 16 Days Ago",
+        "posted": "Posted 18 Days Ago",
         "title": "Regional Field Operations Manager",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Property-Operations-Manager_JR102338-1"
       },
@@ -239,7 +255,7 @@
         "department": "",
         "id": "wd-amh-JR102378",
         "location": "Las Vegas, NV",
-        "posted": "Posted 16 Days Ago",
+        "posted": "Posted 18 Days Ago",
         "title": "Leasing Supervisor",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Leasing-Supervisor_JR102378-1"
       },
@@ -247,7 +263,7 @@
         "department": "",
         "id": "wd-amh-JR102451",
         "location": "Reno, NV",
-        "posted": "Posted 16 Days Ago",
+        "posted": "Posted 18 Days Ago",
         "title": "Construction Project Manager I",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Reno-NV/Construction-Project-Manager-I_JR102451"
       },
@@ -255,23 +271,15 @@
         "department": "",
         "id": "wd-amh-JR102441",
         "location": "Irving, TX",
-        "posted": "Posted 17 Days Ago",
+        "posted": "Posted 19 Days Ago",
         "title": "Resident Maintenance Specialist",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Irving-TX/Resident-Maintenance-Specialist_JR102441-1"
       },
       {
         "department": "",
-        "id": "wd-amh-JR102419",
-        "location": "Nashville, TN",
-        "posted": "Posted 17 Days Ago",
-        "title": "Field Technician Turn",
-        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Nashville-TN/Field-Technician-Turn_JR102419"
-      },
-      {
-        "department": "",
         "id": "wd-amh-JR102445",
         "location": "Las Vegas, NV",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Acquisitions and Dispositions Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Acquisitions-and-Dispositions-Intern_JR102445-1"
       },
@@ -279,7 +287,7 @@
         "department": "",
         "id": "wd-amh-JR102407",
         "location": "Atlanta, GA",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Resident Management Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Atlanta-GA/Resident-Manager-Intern_JR102407-1"
       },
@@ -287,7 +295,7 @@
         "department": "",
         "id": "wd-amh-JR102430",
         "location": "Irving, TX",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Resident Management Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Irving-TX/Resident-Management-Intern_JR102430"
       },
@@ -295,7 +303,7 @@
         "department": "",
         "id": "wd-amh-JR102411",
         "location": "Houston, TX",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Resident Management Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Houston-TX/Resident-Management-Intern_JR102411"
       },
@@ -303,7 +311,7 @@
         "department": "",
         "id": "wd-amh-JR102418",
         "location": "Schaumburg, IL",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Resident Management Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Schaumburg-IL/Resident-Management-Intern_JR102418"
       },
@@ -311,7 +319,7 @@
         "department": "",
         "id": "wd-amh-JR102409",
         "location": "Atlanta, GA",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Resident Management Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Atlanta-GA/Resident-Management-Intern_JR102409"
       },
@@ -319,7 +327,7 @@
         "department": "",
         "id": "wd-amh-JR102410",
         "location": "Orlando, FL",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Resident Management Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Orlando-FL/Resident-Management-Intern_JR102410"
       },
@@ -327,7 +335,7 @@
         "department": "",
         "id": "wd-amh-JR102413",
         "location": "Nashville, TN",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Resident Management Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Nashville-TN/Resident-Management-Intern_JR102413"
       },
@@ -335,7 +343,7 @@
         "department": "",
         "id": "wd-amh-JR102422",
         "location": "Indianapolis, IN",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Resident Management Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Indianapolis-IN/Resident-Management-Intern_JR102422"
       },
@@ -343,7 +351,7 @@
         "department": "",
         "id": "wd-amh-JR102447",
         "location": "Draper, UT",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Software Engineer II",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Draper-UT/Software-Engineer-II_JR102447"
       },
@@ -351,7 +359,7 @@
         "department": "",
         "id": "wd-amh-JR102446",
         "location": "Draper, UT",
-        "posted": "Posted 18 Days Ago",
+        "posted": "Posted 20 Days Ago",
         "title": "Product Engineering Architect",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Draper-UT/Product-Engineering-Architect_JR102446"
       },
@@ -359,7 +367,7 @@
         "department": "",
         "id": "wd-amh-JR102432",
         "location": "Las Vegas, NV",
-        "posted": "Posted 19 Days Ago",
+        "posted": "Posted 21 Days Ago",
         "title": "Asset Management Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Asset-Management-Intern_JR102432"
       },
@@ -367,7 +375,7 @@
         "department": "",
         "id": "wd-amh-JR102443",
         "location": "Westerville, OH",
-        "posted": "Posted 19 Days Ago",
+        "posted": "Posted 21 Days Ago",
         "title": "Field Technician Turn",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Westerville-OH/Field-Technician-Turn_JR102443"
       },
@@ -375,7 +383,7 @@
         "department": "",
         "id": "wd-amh-JR102331",
         "location": "Nashville, TN",
-        "posted": "Posted 20 Days Ago",
+        "posted": "Posted 22 Days Ago",
         "title": "Resident Maintenance Specialist",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Nashville-TN/Resident-Maintenance-Specialist_JR102331"
       },
@@ -383,7 +391,7 @@
         "department": "",
         "id": "wd-amh-JR102439",
         "location": "Mason, OH",
-        "posted": "Posted 20 Days Ago",
+        "posted": "Posted 22 Days Ago",
         "title": "Resident Maintenance Specialist",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Mason-OH/Resident-Maintenance-Specialist_JR102439"
       },
@@ -391,7 +399,7 @@
         "department": "",
         "id": "wd-amh-JR102104",
         "location": "Phoenix, AZ",
-        "posted": "Posted 20 Days Ago",
+        "posted": "Posted 22 Days Ago",
         "title": "Leasing Agent",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Phoenix-AZ/Leasing-Agent_JR102104"
       },
@@ -399,7 +407,7 @@
         "department": "",
         "id": "wd-amh-JR102402",
         "location": "3 Locations",
-        "posted": "Posted 20 Days Ago",
+        "posted": "Posted 22 Days Ago",
         "title": "Leasing Agent",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Orlando-FL/Leasing-Agent_JR102402"
       },
@@ -407,7 +415,7 @@
         "department": "",
         "id": "wd-amh-JR102442",
         "location": "Tampa, FL",
-        "posted": "Posted 20 Days Ago",
+        "posted": "Posted 22 Days Ago",
         "title": "Director, Property Management",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Tampa-FL/Director--Property-Management_JR102442"
       },
@@ -415,7 +423,7 @@
         "department": "",
         "id": "wd-amh-JR101497",
         "location": "Las Vegas, NV",
-        "posted": "Posted 23 Days Ago",
+        "posted": "Posted 25 Days Ago",
         "title": "Pricing Manager",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Revenue-Manager_JR101497-1"
       },
@@ -423,7 +431,7 @@
         "department": "",
         "id": "wd-amh-JR102082",
         "location": "2 Locations",
-        "posted": "Posted 23 Days Ago",
+        "posted": "Posted 25 Days Ago",
         "title": "Senior Cloud Engineer",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Senior-Cloud-Engineer_JR102082"
       },
@@ -431,7 +439,7 @@
         "department": "",
         "id": "wd-amh-JR102307",
         "location": "Las Vegas, NV",
-        "posted": "Posted 23 Days Ago",
+        "posted": "Posted 25 Days Ago",
         "title": "Senior Security Engineer",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Senior-Security-Engineer_JR102307"
       },
@@ -439,7 +447,7 @@
         "department": "",
         "id": "wd-amh-JR102168",
         "location": "Calabasas, CA",
-        "posted": "Posted 23 Days Ago",
+        "posted": "Posted 25 Days Ago",
         "title": "Senior Financial Analyst",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Calabasas-CA/Senior-Financial-Analyst_JR102168"
       },
@@ -447,7 +455,7 @@
         "department": "",
         "id": "wd-amh-JR102309",
         "location": "Las Vegas, NV",
-        "posted": "Posted 24 Days Ago",
+        "posted": "Posted 26 Days Ago",
         "title": "Security Engineer",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Security-Engineer_JR102309"
       },
@@ -455,7 +463,7 @@
         "department": "",
         "id": "wd-amh-JR102423",
         "location": "Las Vegas, NV",
-        "posted": "Posted 25 Days Ago",
+        "posted": "Posted 27 Days Ago",
         "title": "HR Administration Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/HR-Administration-Intern_JR102423-1"
       },
@@ -463,7 +471,7 @@
         "department": "",
         "id": "wd-amh-JR102429",
         "location": "Las Vegas, NV",
-        "posted": "Posted 25 Days Ago",
+        "posted": "Posted 27 Days Ago",
         "title": "Recruiting Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Recruiting-Intern_JR102429"
       },
@@ -471,7 +479,7 @@
         "department": "",
         "id": "wd-amh-JR102408",
         "location": "Calabasas, CA",
-        "posted": "Posted 25 Days Ago",
+        "posted": "Posted 27 Days Ago",
         "title": "Accounts Payable Intern",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Calabasas-CA/Accounts-Payable-Intern_JR102408"
       },
@@ -479,7 +487,7 @@
         "department": "",
         "id": "wd-amh-JR102428",
         "location": "Las Vegas, NV",
-        "posted": "Posted 27 Days Ago",
+        "posted": "Posted 29 Days Ago",
         "title": "Internal Collections Representative",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Internal-Collections-Representative_JR102428"
       },
@@ -487,7 +495,7 @@
         "department": "",
         "id": "wd-amh-JR102406",
         "location": "Las Vegas, NV",
-        "posted": "Posted 30 Days Ago",
+        "posted": "Posted 30+ Days Ago",
         "title": "Acquisitions and Dispositions Analyst",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Acquisitions-and-Dispositions-Analyst_JR102406"
       },
@@ -495,17 +503,9 @@
         "department": "",
         "id": "wd-amh-JR102396",
         "location": "Tampa, FL",
-        "posted": "Posted 30 Days Ago",
+        "posted": "Posted 30+ Days Ago",
         "title": "Administrative Assistant",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Tampa-FL/Administrative-Assistant_JR102396"
-      },
-      {
-        "department": "",
-        "id": "wd-amh-JR102412",
-        "location": "Charlotte, NC",
-        "posted": "Posted 30 Days Ago",
-        "title": "District Manager",
-        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Charlotte-NC/District-Manager_JR102412"
       },
       {
         "department": "",
@@ -522,14 +522,6 @@
         "posted": "Posted 30+ Days Ago",
         "title": "Senior Manager, Cloud Engineering",
         "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Senior-Manager--Cloud-Engineering_JR102360"
-      },
-      {
-        "department": "",
-        "id": "wd-amh-JR102232",
-        "location": "Murray, UT",
-        "posted": "Posted 30+ Days Ago",
-        "title": "Director, Land Development",
-        "url": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Murray-UT/Director--Land-Development_JR102232"
       },
       {
         "department": "",
@@ -584,7 +576,7 @@
   },
   "Alexander & Baldwin": {
     "board": "dayforce:abhi:{\"board\": \"CANDIDATEPORTAL\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -607,7 +599,7 @@
   },
   "Atlas Real Estate": {
     "board": "page::{\"url\": \"https://realatlas.com/careers/#positions\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "Property Management",
@@ -1789,7 +1781,7 @@
   },
   "Belong": {
     "board": "workable:belong-6:{}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "Finance & Legal",
@@ -1834,80 +1826,9 @@
     ],
     "via": ""
   },
-  "Bridge Investment Group (Bridge Homes)": {
-    "board": "page::{\"url\": \"https://www.bridgeig.com/careers/\"}",
-    "fetched_on": "2026-12-06",
-    "roles": [
-      {
-        "department": "",
-        "id": "wd-bridgeigp-JR104949",
-        "location": "Salt Lake City Office, Sandy, Utah",
-        "posted": "Posted 19 Days Ago",
-        "title": "Legal Operations Manager",
-        "url": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC/job/Salt-Lake-City-Office-Sandy-Utah/Analyst---Paralegal_JR104949"
-      },
-      {
-        "department": "",
-        "id": "wd-bridgeigp-JR104978",
-        "location": "Salt Lake City Office, Sandy, Utah",
-        "posted": "Posted 20 Days Ago",
-        "title": "Analyst - Fund Accountant",
-        "url": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC/job/Salt-Lake-City-Office-Sandy-Utah/Analyst---Fund-Accountant_JR104978"
-      },
-      {
-        "department": "",
-        "id": "wd-bridgeigp-JR104973",
-        "location": "Salt Lake City Office, Sandy, Utah",
-        "posted": "Posted 24 Days Ago",
-        "title": "Director - Asset Management",
-        "url": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC/job/Salt-Lake-City-Office-Sandy-Utah/Director---Asset-Management_JR104973"
-      },
-      {
-        "department": "",
-        "id": "wd-bridgeigp-JR104972",
-        "location": "Atlanta, Georgia",
-        "posted": "Posted 30 Days Ago",
-        "title": "Senior Accountant",
-        "url": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC/job/Atlanta-Georgia/Senior-Accountant_JR104972"
-      },
-      {
-        "department": "",
-        "id": "wd-bridgeigp-JR104970",
-        "location": "Salt Lake City Office, Sandy, Utah",
-        "posted": "Posted 30+ Days Ago",
-        "title": "Associate - Investment Management",
-        "url": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC/job/Salt-Lake-City-Office-Sandy-Utah/Associate---Asset-Management_JR104970"
-      },
-      {
-        "department": "",
-        "id": "wd-bridgeigp-JR104956",
-        "location": "Salt Lake City, Utah",
-        "posted": "Posted 30+ Days Ago",
-        "title": "Tax Counsel, Real Estate",
-        "url": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC/job/Salt-Lake-City-Utah/Tax-Counsel--Real-Estate_JR104956"
-      },
-      {
-        "department": "",
-        "id": "wd-bridgeigp-JR104958",
-        "location": "Salt Lake City Office, Sandy, Utah",
-        "posted": "Posted 30+ Days Ago",
-        "title": "Impact Manager of Workforce & Affordable Housing",
-        "url": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC/job/Salt-Lake-City-Office-Sandy-Utah/Impact-Manager-of-Workforce---Affordable-Housing_JR104958"
-      },
-      {
-        "department": "",
-        "id": "wd-bridgeigp-JR104853",
-        "location": "Salt Lake City Office, Sandy, Utah",
-        "posted": "Posted 30+ Days Ago",
-        "title": "Asset Manager",
-        "url": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC/job/Salt-Lake-City-Office-Sandy-Utah/Asset-Manager_JR104853"
-      }
-    ],
-    "via": "workday:bridgeigp:{\"host\": \"bridgeigp.wd1.myworkdayjobs.com\", \"site\": \"BIGC\"}"
-  },
   "Doorstead": {
     "board": "page::{\"url\": \"https://jobs.doorstead.com/?_gl=1*1eutnse*_gcl_au*MTI1MTQ3NTIzMC4xNzkxMzE1NzYx*_ga*NTAwNTE0ODI1LjE3OTEzMTU3NjE.*_ga_3D97ER7HGT*czE3OTEzMTU3NjEkbzEkZzAkdDE3OTEzMTU3NjEkajYwJGwwJGgw\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "Field Ops",
@@ -2498,7 +2419,7 @@
   },
   "EPR Properties": {
     "board": "bamboohr:eprproperties:{}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "Lease Operations",
@@ -2513,7 +2434,7 @@
   },
   "EastGroup Properties": {
     "board": "paycom::{\"host\": \"phx.us-west.paycomonline.net\", \"key\": \"FF95F1D079994D46C22FCB801D0A2C8F\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -2536,7 +2457,7 @@
   },
   "Evergreen Residential": {
     "board": "page::{\"url\": \"https://evergreenresi.com/careers/openings/\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -2572,6 +2493,14 @@
       },
       {
         "department": "",
+        "id": "gh-4743039005",
+        "location": "Kansas City, Missouri",
+        "posted": "2026-10-12",
+        "title": "Community Manager, BTR",
+        "url": "https://evergreenresi.com/careers/openings/?gh_jid=4743039005"
+      },
+      {
+        "department": "",
         "id": "gh-4743036005",
         "location": "Raleigh, North Carolina",
         "posted": "2026-10-12",
@@ -2580,11 +2509,11 @@
       },
       {
         "department": "",
-        "id": "gh-4743039005",
-        "location": "Kansas City, Missouri",
-        "posted": "2026-10-12",
-        "title": "Community Manager, BTR",
-        "url": "https://evergreenresi.com/careers/openings/?gh_jid=4743039005"
+        "id": "gh-4742848005",
+        "location": "Raleigh North Carolina",
+        "posted": "2026-10-09",
+        "title": "Community Specialist",
+        "url": "https://evergreenresi.com/careers/openings/?gh_jid=4742848005"
       },
       {
         "department": "",
@@ -2601,14 +2530,6 @@
         "posted": "2026-10-09",
         "title": "Community Specialist",
         "url": "https://evergreenresi.com/careers/openings/?gh_jid=4742846005"
-      },
-      {
-        "department": "",
-        "id": "gh-4742848005",
-        "location": "Raleigh North Carolina",
-        "posted": "2026-10-09",
-        "title": "Community Specialist",
-        "url": "https://evergreenresi.com/careers/openings/?gh_jid=4742848005"
       },
       {
         "department": "",
@@ -2719,7 +2640,7 @@
   },
   "Evernest Property Management": {
     "board": "page::{\"url\": \"https://www.evernest.co/careers\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "Property Managers",
@@ -2768,14 +2689,6 @@
         "posted": "2026-11-23",
         "title": "Institutional Property Services Coordinator",
         "url": "https://jobs.lever.co/evernest/4f1c33ae-3b70-43c3-9c7f-480a80d7f085"
-      },
-      {
-        "department": "Brokerage",
-        "id": "lv-b855eda4-96a0-4604-92f7-cce9ccd87efc",
-        "location": "Little Rock, AR",
-        "posted": "2026-08-26",
-        "title": "Investor Real Estate Specialist",
-        "url": "https://jobs.lever.co/evernest/b855eda4-96a0-4604-92f7-cce9ccd87efc"
       },
       {
         "department": "Resident Services",
@@ -2846,7 +2759,7 @@
   },
   "Flock Homes": {
     "board": "page::{\"url\": \"https://www.flockhomes.com/careers\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -13516,7 +13429,7 @@
   },
   "Highwoods Properties": {
     "board": "page::{\"url\": \"https://www.highwoods.com/careers\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -13555,7 +13468,7 @@
   },
   "Home365": {
     "board": "bamboohr:home365:{}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "Operations",
@@ -13650,7 +13563,7 @@
   },
   "Industrious": {
     "board": "page::{\"url\": \"https://www.industriousoffice.com/careers#open-positions\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "Unit Ops",
@@ -14118,6 +14031,14 @@
       },
       {
         "department": "Unit Ops",
+        "id": "ab-3e234c9b-4533-4faa-a0f9-6a59cea89f7d",
+        "location": "Bellevue - 500 108th Ave NE",
+        "posted": "2026-12-07",
+        "title": "Member Experience Manager - Bellevue",
+        "url": "https://jobs.ashbyhq.com/industrious/3e234c9b-4533-4faa-a0f9-6a59cea89f7d"
+      },
+      {
+        "department": "Unit Ops",
         "id": "ab-88f12b67-4272-453c-a285-0bafb836040d",
         "location": "Carmel - 880 West Monon Green Blvd (Carmel City Center)",
         "posted": "2026-11-06",
@@ -14261,6 +14182,14 @@
         "url": "https://jobs.ashbyhq.com/industrious/4c9ccf29-1de3-4d60-8553-9d485a52ae8c"
       },
       {
+        "department": "Sales",
+        "id": "ab-b77cc8d7-c071-4de2-b64d-f51f54da68f9",
+        "location": "Dallas - 910 S Pearl (Farmers Market)",
+        "posted": "2026-12-07",
+        "title": "Area Sales Lead -",
+        "url": "https://jobs.ashbyhq.com/industrious/b77cc8d7-c071-4de2-b64d-f51f54da68f9"
+      },
+      {
         "department": "Unit Ops",
         "id": "ab-542daaca-3f4a-4173-a0d9-0265c0e98b40",
         "location": "Tampa",
@@ -14273,8 +14202,56 @@
   },
   "Invitation Homes": {
     "board": "page::{\"url\": \"https://careers.invitationhomes.com/jobs\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
+      {
+        "department": "",
+        "id": "op-/project-manager-rehab-turn/job/P1-7886447-0",
+        "location": "",
+        "posted": "",
+        "title": "Project Manager Rehab & Turn",
+        "url": "https://careers.invitationhomes.com/project-manager-rehab-turn/job/P1-7886447-0"
+      },
+      {
+        "department": "",
+        "id": "op-/analyst-ii-regional-desktop-support/job/P1-7886448-0",
+        "location": "",
+        "posted": "",
+        "title": "Analyst II, Regional Desktop Support",
+        "url": "https://careers.invitationhomes.com/analyst-ii-regional-desktop-support/job/P1-7886448-0"
+      },
+      {
+        "department": "",
+        "id": "op-/customer-service-representative-field-services/job/P1-7883797-0",
+        "location": "",
+        "posted": "",
+        "title": "Customer Service Representative \u2013 Field Services",
+        "url": "https://careers.invitationhomes.com/customer-service-representative-field-services/job/P1-7883797-0"
+      },
+      {
+        "department": "",
+        "id": "op-/maintenance-technician-ii-preferred-in-north-west-houston/job/P1-7883795-0",
+        "location": "",
+        "posted": "",
+        "title": "Maintenance Technician II - Preferred in North West Houston",
+        "url": "https://careers.invitationhomes.com/maintenance-technician-ii-preferred-in-north-west-houston/job/P1-7883795-0"
+      },
+      {
+        "department": "",
+        "id": "op-/superintendent/job/P1-7883796-0",
+        "location": "",
+        "posted": "",
+        "title": "Superintendent",
+        "url": "https://careers.invitationhomes.com/superintendent/job/P1-7883796-0"
+      },
+      {
+        "department": "",
+        "id": "op-/maintenance-technician-ii/job/P1-7883798-0",
+        "location": "",
+        "posted": "",
+        "title": "Maintenance Technician II",
+        "url": "https://careers.invitationhomes.com/maintenance-technician-ii/job/P1-7883798-0"
+      },
       {
         "department": "",
         "id": "op-/customer-service-representative-property-management/job/P1-7840160-0",
@@ -14341,19 +14318,19 @@
       },
       {
         "department": "",
-        "id": "op-/maintenance-technician-ii-preferred-in-east-charlotte-area/job/P1-6284386-0",
-        "location": "",
-        "posted": "",
-        "title": "Maintenance Technician II - Preferred in East Charlotte Area",
-        "url": "https://careers.invitationhomes.com/maintenance-technician-ii-preferred-in-east-charlotte-area/job/P1-6284386-0"
-      },
-      {
-        "department": "",
         "id": "op-/principal-product-manager/job/P1-7632705-0",
         "location": "",
         "posted": "",
         "title": "Principal Product Manager",
         "url": "https://careers.invitationhomes.com/principal-product-manager/job/P1-7632705-0"
+      },
+      {
+        "department": "",
+        "id": "op-/maintenance-technician-ii-preferred-in-harrisburg-or-east-charlotte-area/job/P1-6284386-0",
+        "location": "",
+        "posted": "",
+        "title": "Maintenance Technician II - Preferred in Harrisburg, or East Charlotte Area",
+        "url": "https://careers.invitationhomes.com/maintenance-technician-ii-preferred-in-harrisburg-or-east-charlotte-area/job/P1-6284386-0"
       },
       {
         "department": "",
@@ -14373,35 +14350,11 @@
       },
       {
         "department": "",
-        "id": "op-/intern-field-asset-management/job/P1-7741424-0",
-        "location": "",
-        "posted": "",
-        "title": "Intern, Field Asset Management",
-        "url": "https://careers.invitationhomes.com/intern-field-asset-management/job/P1-7741424-0"
-      },
-      {
-        "department": "",
-        "id": "op-/sr-director-data-products/job/P1-7732770-0",
-        "location": "",
-        "posted": "",
-        "title": "Sr. Director, Data Products",
-        "url": "https://careers.invitationhomes.com/sr-director-data-products/job/P1-7732770-0"
-      },
-      {
-        "department": "",
         "id": "op-/maintenance-technician-ii-preferred-in-katy-tx-area/job/P1-7704866-0",
         "location": "",
         "posted": "",
         "title": "Maintenance Technician II - Preferred in Katy TX Area",
         "url": "https://careers.invitationhomes.com/maintenance-technician-ii-preferred-in-katy-tx-area/job/P1-7704866-0"
-      },
-      {
-        "department": "",
-        "id": "op-/maintenance-technician-ii-preferred-in-cypress-klein-or-woodlands-area/job/P1-7704865-0",
-        "location": "",
-        "posted": "",
-        "title": "Maintenance Technician II - Preferred in Cypress, Klein or Woodlands Area",
-        "url": "https://careers.invitationhomes.com/maintenance-technician-ii-preferred-in-cypress-klein-or-woodlands-area/job/P1-7704865-0"
       },
       {
         "department": "",
@@ -14490,14 +14443,6 @@
         "posted": "",
         "title": "Manager, Rehab & Turn",
         "url": "https://careers.invitationhomes.com/manager-rehab-turn/job/P1-7605360-0"
-      },
-      {
-        "department": "",
-        "id": "op-/leasing-specialist/job/P1-7391174-0",
-        "location": "",
-        "posted": "",
-        "title": "Leasing Specialist",
-        "url": "https://careers.invitationhomes.com/leasing-specialist/job/P1-7391174-0"
       },
       {
         "department": "",
@@ -14624,7 +14569,7 @@
   },
   "Kasa Living": {
     "board": "page::{\"url\": \"https://kasa.com/careers\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -14676,19 +14621,19 @@
       },
       {
         "department": "",
-        "id": "gh-8015660003",
-        "location": "Nashville, Tennessee",
-        "posted": "2026-10-07",
-        "title": "Hospitality Associate",
-        "url": "https://job-boards.greenhouse.io/kasa/jobs/8015660003"
-      },
-      {
-        "department": "",
         "id": "gh-8016954003",
         "location": "Chicago, Illinois",
         "posted": "2026-10-12",
         "title": "Hospitality Associate",
         "url": "https://job-boards.greenhouse.io/kasa/jobs/8016954003"
+      },
+      {
+        "department": "",
+        "id": "gh-8015660003",
+        "location": "Nashville, Tennessee",
+        "posted": "2026-10-07",
+        "title": "Hospitality Associate",
+        "url": "https://job-boards.greenhouse.io/kasa/jobs/8015660003"
       },
       {
         "department": "",
@@ -14772,14 +14717,6 @@
       },
       {
         "department": "",
-        "id": "gh-8033978003",
-        "location": "Austin, Texas",
-        "posted": "2026-10-15",
-        "title": "Property Operations Associate",
-        "url": "https://job-boards.greenhouse.io/kasa/jobs/8033978003"
-      },
-      {
-        "department": "",
         "id": "gh-8209728003",
         "location": "New York City, New York",
         "posted": "2026-11-23",
@@ -14788,11 +14725,11 @@
       },
       {
         "department": "",
-        "id": "gh-7793147003",
+        "id": "gh-8033978003",
         "location": "Austin, Texas",
-        "posted": "2026-07-07",
-        "title": "Property Operations Lead",
-        "url": "https://job-boards.greenhouse.io/kasa/jobs/7793147003"
+        "posted": "2026-10-15",
+        "title": "Property Operations Associate",
+        "url": "https://job-boards.greenhouse.io/kasa/jobs/8033978003"
       },
       {
         "department": "",
@@ -14801,6 +14738,14 @@
         "posted": "2026-11-17",
         "title": "Property Operations Lead",
         "url": "https://job-boards.greenhouse.io/kasa/jobs/8205897003"
+      },
+      {
+        "department": "",
+        "id": "gh-7793147003",
+        "location": "Austin, Texas",
+        "posted": "2026-07-07",
+        "title": "Property Operations Lead",
+        "url": "https://job-boards.greenhouse.io/kasa/jobs/7793147003"
       },
       {
         "department": "",
@@ -14836,19 +14781,19 @@
       },
       {
         "department": "",
-        "id": "gh-8200325003",
-        "location": "St.Petersburg, Florida",
-        "posted": "2026-11-11",
-        "title": "Senior Operations Manager",
-        "url": "https://job-boards.greenhouse.io/kasa/jobs/8200325003"
-      },
-      {
-        "department": "",
         "id": "gh-8035562003",
         "location": "Denver, Colorado",
         "posted": "2026-10-16",
         "title": "Senior Operations Manager",
         "url": "https://job-boards.greenhouse.io/kasa/jobs/8035562003"
+      },
+      {
+        "department": "",
+        "id": "gh-8200325003",
+        "location": "St.Petersburg, Florida",
+        "posted": "2026-11-11",
+        "title": "Senior Operations Manager",
+        "url": "https://job-boards.greenhouse.io/kasa/jobs/8200325003"
       },
       {
         "department": "",
@@ -14863,7 +14808,7 @@
   },
   "Kite Realty Group Trust": {
     "board": "paycom-classic::{\"host\": \"www.paycomonline.net\", \"key\": \"830A4F280E9131389F42C8C69858D6F6\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -14902,8 +14847,64 @@
   },
   "Lamar Advertising Company": {
     "board": "ukg:LAM1000LAC:{\"board\": \"82898216-ca7a-4621-b01b-bf3410c919b2\", \"host\": \"recruiting2.ultipro.com\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
+      {
+        "department": "",
+        "id": "uk-5ae49825-b790-4c43-8671-3e3085d59f81",
+        "location": "Eugene, OR",
+        "posted": "2026-12-07",
+        "title": "Transit Vinyl Installer",
+        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=5ae49825-b790-4c43-8671-3e3085d59f81"
+      },
+      {
+        "department": "",
+        "id": "uk-d9f610b2-2a40-4ced-b0ad-a93b8cd90a6b",
+        "location": "Eugene, OR",
+        "posted": "2026-12-07",
+        "title": "Transit Assistant Operations Manager",
+        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=d9f610b2-2a40-4ced-b0ad-a93b8cd90a6b"
+      },
+      {
+        "department": "",
+        "id": "uk-9a81ae82-1031-497a-b3c9-eef01c4b751a",
+        "location": "Phoenix, AZ",
+        "posted": "2026-12-07",
+        "title": "Transit Vinyl Installer",
+        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=9a81ae82-1031-497a-b3c9-eef01c4b751a"
+      },
+      {
+        "department": "",
+        "id": "uk-e99d7077-9898-46bd-a71d-e4f39298c952",
+        "location": "Fargo, ND",
+        "posted": "2026-12-07",
+        "title": "Construction - Billboard Installer",
+        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=e99d7077-9898-46bd-a71d-e4f39298c952"
+      },
+      {
+        "department": "",
+        "id": "uk-81e04b6d-0ad7-49ad-87f5-e339014905fd",
+        "location": "Rocky Mount, NC",
+        "posted": "2026-12-07",
+        "title": "Sales and Campaign Coordinator",
+        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=81e04b6d-0ad7-49ad-87f5-e339014905fd"
+      },
+      {
+        "department": "",
+        "id": "uk-f7eb9bec-3921-4d41-b4dd-d218879a948c",
+        "location": "ABILENE, TX",
+        "posted": "2026-12-07",
+        "title": "Construction - Billboard Installer",
+        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=f7eb9bec-3921-4d41-b4dd-d218879a948c"
+      },
+      {
+        "department": "",
+        "id": "uk-70bf7e15-86e7-496b-a71e-fa08692a18e0",
+        "location": "Fargo, ND",
+        "posted": "2026-12-07",
+        "title": "Office Manager",
+        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=70bf7e15-86e7-496b-a71e-fa08692a18e0"
+      },
       {
         "department": "",
         "id": "uk-6efbf785-c3f5-4927-adb8-2a38314ca3a3",
@@ -15090,14 +15091,6 @@
       },
       {
         "department": "",
-        "id": "uk-2ed22d83-51a0-4048-8679-ae85cb7a051c",
-        "location": "San Bernardino, CA",
-        "posted": "2026-11-13",
-        "title": "Construction - Billboard Installer",
-        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=2ed22d83-51a0-4048-8679-ae85cb7a051c"
-      },
-      {
-        "department": "",
         "id": "uk-43534afd-ddbd-471e-9aef-d1593226502e",
         "location": "NASHVILLE, TN",
         "posted": "2026-11-13",
@@ -15143,14 +15136,6 @@
         "posted": "2026-11-10",
         "title": "Sales Manager",
         "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=f1bc7565-f54e-4c39-9f02-8124f513ab39"
-      },
-      {
-        "department": "",
-        "id": "uk-42476120-f622-49ec-9251-ef13287fcf6b",
-        "location": "Fairmont, WV",
-        "posted": "2026-11-10",
-        "title": "Sales Account Executive",
-        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=42476120-f622-49ec-9251-ef13287fcf6b"
       },
       {
         "department": "",
@@ -15266,14 +15251,6 @@
       },
       {
         "department": "",
-        "id": "uk-cd608fd3-63b3-47f5-936f-0a8c6bda036a",
-        "location": "READING, PA",
-        "posted": "2026-10-29",
-        "title": "Sales Account Executive",
-        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=cd608fd3-63b3-47f5-936f-0a8c6bda036a"
-      },
-      {
-        "department": "",
         "id": "uk-a3873783-ba91-4850-97d9-26431a67c008",
         "location": "Cheyenne, WY",
         "posted": "2026-10-29",
@@ -15298,27 +15275,11 @@
       },
       {
         "department": "",
-        "id": "uk-3d74da43-6375-4d54-842b-7dbe9112b03e",
-        "location": "EAST PROVIDENCE, RI",
-        "posted": "2026-10-20",
-        "title": "Sales and Campaign Coordinator",
-        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=3d74da43-6375-4d54-842b-7dbe9112b03e"
-      },
-      {
-        "department": "",
         "id": "uk-5312e4d5-ddbb-4b16-b146-eb3847b5bedb",
         "location": "LATHAM, NY",
         "posted": "2026-10-20",
         "title": "Operations Manager",
         "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=5312e4d5-ddbb-4b16-b146-eb3847b5bedb"
-      },
-      {
-        "department": "",
-        "id": "uk-aa885d6a-c19b-474e-acd3-e9e6a11bf9d6",
-        "location": "LINCOLN, NE",
-        "posted": "2026-10-09",
-        "title": "Office Manager",
-        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=aa885d6a-c19b-474e-acd3-e9e6a11bf9d6"
       },
       {
         "department": "",
@@ -15455,14 +15416,6 @@
         "posted": "2026-09-09",
         "title": "Construction - Billboard Installer",
         "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=5b151d2e-2bd9-4697-b634-0cf191e4b922"
-      },
-      {
-        "department": "",
-        "id": "uk-0c168697-c617-4a69-9085-a391972c964d",
-        "location": "AUSTIN, TX",
-        "posted": "2026-09-06",
-        "title": "Construction - Billboard Installer (Installation Crew Member I)",
-        "url": "https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/OpportunityDetail?opportunityId=0c168697-c617-4a69-9085-a391972c964d"
       },
       {
         "department": "",
@@ -15908,7 +15861,7 @@
   },
   "Marketplace Homes": {
     "board": "page::{\"url\": \"https://marketplacehomes.com/about-us/careers/\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -16186,7 +16139,7 @@
   },
   "Mynd": {
     "board": "page::{\"url\": \"https://www.mynd.co/talent-and-culture\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -16289,30 +16242,13 @@
   },
   "Northpoint Asset Manamgement": {
     "board": "rippling:northpoint-asset-management:{}",
-    "fetched_on": "2026-12-06",
-    "roles": [
-      {
-        "department": "Property Management",
-        "id": "rippling-northpoint-asset-management-4268ddc0-eae6-4626-9753-835a4f704ab0",
-        "location": "Remote (Dallas, Texas, US)",
-        "posted": "",
-        "title": "Property Manager - Dallas",
-        "url": "https://ats.rippling.com/northpoint-asset-management/jobs/4268ddc0-eae6-4626-9753-835a4f704ab0"
-      },
-      {
-        "department": "Property Management",
-        "id": "rippling-northpoint-asset-management-516bb2bf-37ca-47db-938b-f460833ce166",
-        "location": "Remote (Tyler, Texas, US)",
-        "posted": "",
-        "title": "Property Manager - Tyler",
-        "url": "https://ats.rippling.com/northpoint-asset-management/jobs/516bb2bf-37ca-47db-938b-f460833ce166"
-      }
-    ],
+    "fetched_on": "2026-12-08",
+    "roles": [],
     "via": ""
   },
   "Oakbrook Corporation": {
     "board": "isolved:oakbrookcorp:{}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -16431,8 +16367,16 @@
   },
   "PMI": {
     "board": "page::{\"url\": \"https://www.propertymanagementinc.com/careers\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
+      {
+        "department": "",
+        "id": "op-/jobs/3724074",
+        "location": "",
+        "posted": "",
+        "title": "Part Time Property Manager",
+        "url": "https://property-mangement-inc-careers.careerplug.com/jobs/3724074?embed=1"
+      },
       {
         "department": "",
         "id": "op-/jobs/3379404",
@@ -16480,22 +16424,6 @@
         "posted": "",
         "title": "President of Multi Family Property Management",
         "url": "https://property-mangement-inc-careers.careerplug.com/jobs/3487621?embed=1"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/3694539",
-        "location": "Hybrid - US",
-        "posted": "",
-        "title": "Property Manager",
-        "url": "https://property-mangement-inc-careers.careerplug.com/jobs/3694539?embed=1"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/3688836",
-        "location": "Hybrid - US",
-        "posted": "",
-        "title": "Property Management Field Assistant",
-        "url": "https://property-mangement-inc-careers.careerplug.com/jobs/3688836?embed=1"
       },
       {
         "department": "",
@@ -16672,14 +16600,30 @@
         "posted": "",
         "title": "Maintenance Technician",
         "url": "https://property-mangement-inc-careers.careerplug.com/jobs/1212696?embed=1"
+      },
+      {
+        "department": "",
+        "id": "op-/jobs/3161768",
+        "location": "",
+        "posted": "",
+        "title": "Onsite Maintenance Groundskeeper/Porter",
+        "url": "https://property-mangement-inc-careers.careerplug.com/jobs/3161768?embed=1"
       }
     ],
     "via": ""
   },
   "PURE Homeriver Group": {
     "board": "page::{\"url\": \"https://purehomeriver.com/company/careers/\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
+      {
+        "department": "",
+        "id": "adp-9202038391941_8",
+        "location": "New Braunfels, TX",
+        "posted": "2026-12-08",
+        "title": "Onsite Property Manager - New Braunfels, TX",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eea42ed6-3dcf-47f3-b99b-29a304948b2b&ccId=9200441095595_2&jobId=9202038391941_8&lang=en_US"
+      },
       {
         "department": "",
         "id": "adp-9202014062917_65",
@@ -16687,14 +16631,6 @@
         "posted": "2026-11-17",
         "title": "Multifamily Leasing Specialist - Memphis, TN",
         "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eea42ed6-3dcf-47f3-b99b-29a304948b2b&ccId=9200441095595_2&jobId=9202014062917_65&lang=en_US"
-      },
-      {
-        "department": "",
-        "id": "adp-9202014059963_36",
-        "location": "Portland, OR",
-        "posted": "2026-11-17",
-        "title": "Onsite Maintenance Technician - Portland, OR",
-        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eea42ed6-3dcf-47f3-b99b-29a304948b2b&ccId=9200441095595_2&jobId=9202014059963_36&lang=en_US"
       },
       {
         "department": "",
@@ -16709,7 +16645,7 @@
   },
   "Pacific Oak Residential (now Second Avenue)": {
     "board": "page::{\"url\": \"https://www.secondavenue.com/careers\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -17051,7 +16987,7 @@
   },
   "Pretium Partners": {
     "board": "page::{\"url\": \"https://pretium.com/careers/\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -17066,16 +17002,8 @@
   },
   "Progress Residential": {
     "board": "page::{\"url\": \"https://jobs.rentprogress.com/jobs\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
-      {
-        "department": "",
-        "id": "op-/sr-software-engineer/job/00A0C89BC8F1729C1C31BC79134BCC2A",
-        "location": "",
-        "posted": "",
-        "title": "Sr. Software Engineer",
-        "url": "https://jobs.rentprogress.com/sr-software-engineer/job/00A0C89BC8F1729C1C31BC79134BCC2A"
-      },
       {
         "department": "",
         "id": "op-/maintenance-manager-st-louis-mo/job/00A4EBEE41920DF43DA4D61ED8FAF032",
@@ -17094,19 +17022,27 @@
       },
       {
         "department": "",
+        "id": "op-/senior-property-accountant/job/0EFBBF81A4F742B4B8EAF6B5208B0663",
+        "location": "",
+        "posted": "",
+        "title": "Senior Property Accountant",
+        "url": "https://jobs.rentprogress.com/senior-property-accountant/job/0EFBBF81A4F742B4B8EAF6B5208B0663"
+      },
+      {
+        "department": "",
+        "id": "op-/construction-superintendent-lc/job/158A7C0A082A04975625D7940C233907",
+        "location": "",
+        "posted": "",
+        "title": "Construction Superintendent - LC",
+        "url": "https://jobs.rentprogress.com/construction-superintendent-lc/job/158A7C0A082A04975625D7940C233907"
+      },
+      {
+        "department": "",
         "id": "op-/field-operations-specialist/job/163F527452FCF87341386C27943D4978",
         "location": "",
         "posted": "",
         "title": "Field Operations Specialist",
         "url": "https://jobs.rentprogress.com/field-operations-specialist/job/163F527452FCF87341386C27943D4978"
-      },
-      {
-        "department": "",
-        "id": "op-/acquisitions-associate-btr/job/1BD4EAB557DA47BA19C881EDEC513F9E",
-        "location": "",
-        "posted": "",
-        "title": "Acquisitions Associate - BTR",
-        "url": "https://jobs.rentprogress.com/acquisitions-associate-btr/job/1BD4EAB557DA47BA19C881EDEC513F9E"
       },
       {
         "department": "",
@@ -17126,11 +17062,27 @@
       },
       {
         "department": "",
+        "id": "op-/construction-superintendent-make-ready/job/255A64FD9A38B388DF6B5E1011E0AE05",
+        "location": "",
+        "posted": "",
+        "title": "Construction Superintendent (Make Ready)",
+        "url": "https://jobs.rentprogress.com/construction-superintendent-make-ready/job/255A64FD9A38B388DF6B5E1011E0AE05"
+      },
+      {
+        "department": "",
         "id": "op-/service-technician-iii-hvac-sarasota-fl/job/2A210CEB426616156B647B4854C67438",
         "location": "",
         "posted": "",
         "title": "Service Technician III - HVAC (Sarasota, FL)",
         "url": "https://jobs.rentprogress.com/service-technician-iii-hvac-sarasota-fl/job/2A210CEB426616156B647B4854C67438"
+      },
+      {
+        "department": "",
+        "id": "op-/senior-property-compliance-specialist/job/2AC3520B539BEDC002A71546F6BD7963",
+        "location": "",
+        "posted": "",
+        "title": "Senior Property Compliance Specialist",
+        "url": "https://jobs.rentprogress.com/senior-property-compliance-specialist/job/2AC3520B539BEDC002A71546F6BD7963"
       },
       {
         "department": "",
@@ -17166,6 +17118,14 @@
       },
       {
         "department": "",
+        "id": "op-/service-technician-iii/job/5DEA6DEBB08039B5D6D494EB96FB2FAE",
+        "location": "",
+        "posted": "",
+        "title": "Service Technician III",
+        "url": "https://jobs.rentprogress.com/service-technician-iii/job/5DEA6DEBB08039B5D6D494EB96FB2FAE"
+      },
+      {
+        "department": "",
         "id": "op-/director-property-tax/job/63987B58F7D23284A12BD635A4C43316",
         "location": "",
         "posted": "",
@@ -17187,6 +17147,14 @@
         "posted": "",
         "title": "Service Technician III - HVAC (Bartow, Cobb, Douglas, or Paulding Counties)",
         "url": "https://jobs.rentprogress.com/service-technician-iii-hvac-bartow-cobb-douglas-or-paulding-counties/job/6BB6EA89063338351D031377BBCAF035"
+      },
+      {
+        "department": "",
+        "id": "op-/service-technician-iii-hvac/job/6D9E1E714490A3FA059EBD4AFCC81B41",
+        "location": "",
+        "posted": "",
+        "title": "Service Technician III - HVAC",
+        "url": "https://jobs.rentprogress.com/service-technician-iii-hvac/job/6D9E1E714490A3FA059EBD4AFCC81B41"
       },
       {
         "department": "",
@@ -17230,11 +17198,19 @@
       },
       {
         "department": "",
-        "id": "op-/service-technician-iii-hvac-phoenix-az/job/83D0F1DB845D11BB3E7DF950D862B3E6",
+        "id": "op-/service-technician-iii-hvac-epa/job/8159B8DD4B2561C75E69D2CFC75A057E",
         "location": "",
         "posted": "",
-        "title": "Service Technician III - HVAC- Phoenix, AZ",
-        "url": "https://jobs.rentprogress.com/service-technician-iii-hvac-phoenix-az/job/83D0F1DB845D11BB3E7DF950D862B3E6"
+        "title": "Service Technician III - HVAC (EPA)",
+        "url": "https://jobs.rentprogress.com/service-technician-iii-hvac-epa/job/8159B8DD4B2561C75E69D2CFC75A057E"
+      },
+      {
+        "department": "",
+        "id": "op-/service-technician-iii-hvac/job/8806A03B4504BD34BFB2AB49AE1BB1F7",
+        "location": "",
+        "posted": "",
+        "title": "Service Technician III - HVAC",
+        "url": "https://jobs.rentprogress.com/service-technician-iii-hvac/job/8806A03B4504BD34BFB2AB49AE1BB1F7"
       },
       {
         "department": "",
@@ -17246,11 +17222,11 @@
       },
       {
         "department": "",
-        "id": "op-/maintenance-manager-columbus-oh/job/9197914DB640BE6A93047D7E08DAD940",
+        "id": "op-/service-manager/job/898869797F5C62B9D91765A3ECBC1638",
         "location": "",
         "posted": "",
-        "title": "Maintenance Manager - Columbus OH",
-        "url": "https://jobs.rentprogress.com/maintenance-manager-columbus-oh/job/9197914DB640BE6A93047D7E08DAD940"
+        "title": "Service Manager",
+        "url": "https://jobs.rentprogress.com/service-manager/job/898869797F5C62B9D91765A3ECBC1638"
       },
       {
         "department": "",
@@ -17278,6 +17254,14 @@
       },
       {
         "department": "",
+        "id": "op-/service-technician-iii-hvac-las-vegas/job/C89F04B88FB9A82CCB2272EF8F648B99",
+        "location": "",
+        "posted": "",
+        "title": "Service Technician III - HVAC (Las Vegas)",
+        "url": "https://jobs.rentprogress.com/service-technician-iii-hvac-las-vegas/job/C89F04B88FB9A82CCB2272EF8F648B99"
+      },
+      {
+        "department": "",
         "id": "op-/service-manager/job/CC999E410AA9BA7A66489989758FD904",
         "location": "",
         "posted": "",
@@ -17302,14 +17286,6 @@
       },
       {
         "department": "",
-        "id": "op-/service-technician-iii-hvac/job/D8F8AE34515595F2010EB6910F394EA9",
-        "location": "",
-        "posted": "",
-        "title": "Service Technician III - HVAC",
-        "url": "https://jobs.rentprogress.com/service-technician-iii-hvac/job/D8F8AE34515595F2010EB6910F394EA9"
-      },
-      {
-        "department": "",
         "id": "op-/service-manager/job/DAA0AB9F760845947466F9413AA598A7",
         "location": "",
         "posted": "",
@@ -17331,6 +17307,14 @@
         "posted": "",
         "title": "Service Manager (Phoenix)",
         "url": "https://jobs.rentprogress.com/service-manager-phoenix/job/DD8D63A27BA5252A90DA87E94DFBC934"
+      },
+      {
+        "department": "",
+        "id": "op-/leasing-director/job/DF41269A0F33AEADDEA82D77F5C31334",
+        "location": "",
+        "posted": "",
+        "title": "Leasing Director",
+        "url": "https://jobs.rentprogress.com/leasing-director/job/DF41269A0F33AEADDEA82D77F5C31334"
       },
       {
         "department": "",
@@ -17387,29 +17371,13 @@
         "posted": "",
         "title": "Field Operations Specialist",
         "url": "https://jobs.rentprogress.com/field-operations-specialist/job/F11CC972BD245CD9EE9764578EAEA7C6"
-      },
-      {
-        "department": "",
-        "id": "op-/lease-administrator/job/F4371AD2510B44F39F37D8DF2E51F2D9",
-        "location": "",
-        "posted": "",
-        "title": "Lease Administrator",
-        "url": "https://jobs.rentprogress.com/lease-administrator/job/F4371AD2510B44F39F37D8DF2E51F2D9"
-      },
-      {
-        "department": "",
-        "id": "op-/mobile-app-developer/job/F9124FAF86BCF7647B16BA92C15B2D3D",
-        "location": "",
-        "posted": "",
-        "title": "Mobile App Developer",
-        "url": "https://jobs.rentprogress.com/mobile-app-developer/job/F9124FAF86BCF7647B16BA92C15B2D3D"
       }
     ],
     "via": ""
   },
   "Quinn Residences": {
     "board": "page::{\"url\": \"https://live-quinn.com/job/\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -17456,7 +17424,7 @@
   },
   "Real Property Management": {
     "board": "page::{\"url\": \"https://jobs.realpropertymgt.com/jobs\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -17473,38 +17441,6 @@
         "posted": "",
         "title": "Account Receivable & Eviction Specialist",
         "url": "https://jobs.realpropertymgt.com/account-receivable-eviction-specialist/job/D3937BDAD98EB721260D243DD3DE9C80"
-      },
-      {
-        "department": "",
-        "id": "op-/es/copia-t\u00e9cnico-de-mantenimiento/job/EDCAAB8EA7858FBA17BE6D3B9B26B7F8",
-        "location": "",
-        "posted": "",
-        "title": "Copia - T\u00e9cnico de mantenimiento",
-        "url": "https://jobs.realpropertymgt.com/es/copia-t\u00e9cnico-de-mantenimiento/job/EDCAAB8EA7858FBA17BE6D3B9B26B7F8"
-      },
-      {
-        "department": "",
-        "id": "op-/maintenance-technician/job/7C22AE21504E3B8CC5A4F27CCC52E2FE",
-        "location": "",
-        "posted": "",
-        "title": "Maintenance Technician",
-        "url": "https://jobs.realpropertymgt.com/maintenance-technician/job/7C22AE21504E3B8CC5A4F27CCC52E2FE"
-      },
-      {
-        "department": "",
-        "id": "op-/es/copia-t\u00e9cnico-de-mantenimiento/job/4259051FA755F5603E687C0D4AE5FAC6",
-        "location": "",
-        "posted": "",
-        "title": "Copia - T\u00e9cnico de mantenimiento",
-        "url": "https://jobs.realpropertymgt.com/es/copia-t\u00e9cnico-de-mantenimiento/job/4259051FA755F5603E687C0D4AE5FAC6"
-      },
-      {
-        "department": "",
-        "id": "op-/maintenance-technician/job/CFE3F0118413A9697350117067498DBC",
-        "location": "",
-        "posted": "",
-        "title": "Maintenance Technician",
-        "url": "https://jobs.realpropertymgt.com/maintenance-technician/job/CFE3F0118413A9697350117067498DBC"
       },
       {
         "department": "",
@@ -17735,7 +17671,7 @@
   },
   "Real Property Management Express (Sioux Falls)": {
     "board": "page::{\"url\": \"https://expressrpm.com/careers-2/\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -17822,7 +17758,7 @@
   },
   "Redstone": {
     "board": "page::{\"url\": \"https://www.redstonevt.com/careers\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -17845,7 +17781,7 @@
   },
   "Renters Warehouse": {
     "board": "page::{\"url\": \"https://www.renterswarehouse.com/careers\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -17916,7 +17852,7 @@
   },
   "Starwood Property Trust": {
     "board": "page::{\"url\": \"https://www.starwoodcapital.com/careers\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -17963,7 +17899,7 @@
   },
   "The Lund Company": {
     "board": "page::{\"url\": \"https://lundco.com/join-our-team/\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
@@ -18129,8 +18065,32 @@
   },
   "Uniti Group": {
     "board": "page::{\"url\": \"https://careers.uniti.com/\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
+      {
+        "department": "",
+        "id": "op-/jobs/35900-fl",
+        "location": "Uniti | FL, US (Onsite) | Req # 8073 | Full-Time",
+        "posted": "",
+        "title": "OSP Engineer",
+        "url": "https://careers.uniti.com/jobs/35900-fl"
+      },
+      {
+        "department": "",
+        "id": "op-/jobs/35908-hiawassee-ga",
+        "location": "Uniti | Hiawassee, GA, US (Onsite) | Req # 8084 | Full-Time",
+        "posted": "",
+        "title": "Buried Drop Technician",
+        "url": "https://careers.uniti.com/jobs/35908-hiawassee-ga"
+      },
+      {
+        "department": "",
+        "id": "op-/jobs/35910-dallas-tx",
+        "location": "Uniti | Dallas, TX, US (Onsite) | Req # 8089 | Full-Time",
+        "posted": "",
+        "title": "Field Account Manager I/II (Hybrid)",
+        "url": "https://careers.uniti.com/jobs/35910-dallas-tx"
+      },
       {
         "department": "",
         "id": "op-/jobs/35894-metairie-la",
@@ -18309,14 +18269,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/35807-lancaster-ky",
-        "location": "Uniti | Lancaster, KY, US (Onsite) | Req # 7743 | Full-Time",
-        "posted": "",
-        "title": "Buried Drop Tech",
-        "url": "https://careers.uniti.com/jobs/35807-lancaster-ky"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/35811-waynesburg-pa",
         "location": "Uniti | Waynesburg, PA, US (Onsite) | Req # 8068 | Full-Time",
         "posted": "",
@@ -18421,27 +18373,11 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/35719-nebraska-city-ne",
-        "location": "",
-        "posted": "",
-        "title": "Buried Drop Tech",
-        "url": "https://careers.uniti.com/jobs/35719-nebraska-city-ne"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/35738-fl",
         "location": "Uniti | FL, US (Onsite) | Req # 8057 | Full-Time",
         "posted": "",
         "title": "Uniti Fiber - Field Marketing Manager",
         "url": "https://careers.uniti.com/jobs/35738-fl"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35664",
-        "location": "Uniti | United States (Virtual) | Req # 8036 | Full-Time",
-        "posted": "",
-        "title": "Network Analyst NOC",
-        "url": "https://careers.uniti.com/jobs/35664"
       },
       {
         "department": "",
@@ -18565,43 +18501,11 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/35562-ar",
-        "location": "Uniti | AR, US (Onsite) | Req # 8028 | Full-Time",
-        "posted": "",
-        "title": "Broadband Engineer I/II",
-        "url": "https://careers.uniti.com/jobs/35562-ar"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35562",
-        "location": "Uniti | United States (Onsite) | Req # 8028 | Full-Time",
-        "posted": "",
-        "title": "Broadband Engineer I/II",
-        "url": "https://careers.uniti.com/jobs/35562"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/35573-lincoln-ne",
         "location": "Uniti | Lincoln, NE, US (Onsite) | Req # 7925 | Full-Time",
         "posted": "",
         "title": "Buried Drop Tech",
         "url": "https://careers.uniti.com/jobs/35573-lincoln-ne"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35584-ar",
-        "location": "Uniti | AR, US (Onsite) | Req # 8029 | Full-Time",
-        "posted": "",
-        "title": "Network Analyst I/II-NOC",
-        "url": "https://careers.uniti.com/jobs/35584-ar"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35584",
-        "location": "Uniti | United States (Onsite) | Req # 8029 | Full-Time",
-        "posted": "",
-        "title": "Network Analyst I/II-NOC",
-        "url": "https://careers.uniti.com/jobs/35584"
       },
       {
         "department": "",
@@ -18781,14 +18685,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/35409-lexington-ky",
-        "location": "Uniti | Lexington, KY, US (Onsite) | Req # 7996 | Full-Time",
-        "posted": "",
-        "title": "Outside Plant Engineer",
-        "url": "https://careers.uniti.com/jobs/35409-lexington-ky"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/35415-ridgway-pa",
         "location": "Uniti | Ridgway, PA, US (Onsite) | Req # 7440 | Full-Time",
         "posted": "",
@@ -18858,14 +18754,6 @@
         "posted": "",
         "title": "Construction-Splicer",
         "url": "https://careers.uniti.com/jobs/35234-perry-ga"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/35248-interlachen-fl",
-        "location": "",
-        "posted": "",
-        "title": "Buried Drop Tech",
-        "url": "https://careers.uniti.com/jobs/35248-interlachen-fl"
       },
       {
         "department": "",
@@ -19373,14 +19261,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/34558-trinity-tx",
-        "location": "Uniti | Trinity, TX, US (Onsite) | Req # 7806 | Full-Time",
-        "posted": "",
-        "title": "Buried Drop Tech",
-        "url": "https://careers.uniti.com/jobs/34558-trinity-tx"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/34607",
         "location": "Uniti | United States (Virtual) | Req # 7765 | Full-Time",
         "posted": "",
@@ -19402,14 +19282,6 @@
         "posted": "",
         "title": "Uniti Wholesale - Assoc Principal Dark Fiber",
         "url": "https://careers.uniti.com/jobs/34398-fl"
-      },
-      {
-        "department": "",
-        "id": "op-/jobs/34422-matthews-nc",
-        "location": "Uniti | Matthews, NC, US (Onsite) | Req # 7783 | Full-Time",
-        "posted": "",
-        "title": "Buried Drop Technician",
-        "url": "https://careers.uniti.com/jobs/34422-matthews-nc"
       },
       {
         "department": "",
@@ -19533,14 +19405,6 @@
       },
       {
         "department": "",
-        "id": "op-/jobs/33059-hudson-oh",
-        "location": "Uniti | Hudson, OH, US (Onsite) | Req # 7466 | Full-Time",
-        "posted": "",
-        "title": "Buried Drop Tech",
-        "url": "https://careers.uniti.com/jobs/33059-hudson-oh"
-      },
-      {
-        "department": "",
         "id": "op-/jobs/32164-fl",
         "location": "Uniti | FL, US (Onsite) | Req # 7265 | Full-Time",
         "posted": "",
@@ -19576,7 +19440,7 @@
   },
   "Veris Residential": {
     "board": "page::{\"url\": \"https://www.rhoresidential.com/careers/#careers-positions\"}",
-    "fetched_on": "2026-12-06",
+    "fetched_on": "2026-12-08",
     "roles": [
       {
         "department": "",
