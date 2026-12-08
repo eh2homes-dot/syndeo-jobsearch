@@ -1,10 +1,10 @@
 {
-  "closed": 100,
+  "closed": 22,
   "companies": 160,
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "feed_decides": true,
-  "new": 121,
-  "ok": 113,
-  "open_all": 2562,
-  "open_in_scope": 1361
+  "new": 33,
+  "ok": 110,
+  "open_all": 2578,
+  "open_in_scope": 1367
 }
