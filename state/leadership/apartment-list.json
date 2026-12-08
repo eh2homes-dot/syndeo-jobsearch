@@ -1,22 +1,14 @@
 {
-  "captured_at": "2026-11-19T14:55:10+00:00",
-  "page_hash": "5ae25b2e19186a3f",
+  "captured_at": "2026-12-08T10:26:54+00:00",
+  "page_hash": "ad5031f74a2b2b70",
   "people": [
     {
       "name": "Andrew Robertson",
-      "title": "VP, Finance"
+      "title": "Chief Financial Officer"
     },
     {
       "name": "Bella Shirin",
       "title": "VP, Legal"
-    },
-    {
-      "name": "Didi Bahir",
-      "title": "Co-Founder and CEO (Diffe.rent"
-    },
-    {
-      "name": "Greg Moore",
-      "title": "Head of Design"
     },
     {
       "name": "Ian Medlock",
@@ -27,28 +19,48 @@
       "title": "VP, Marketing"
     },
     {
+      "name": "Jon Armitage",
+      "title": "Chief Operating Officer"
+    },
+    {
+      "name": "Jonathan Akhavan",
+      "title": "VP, People"
+    },
+    {
+      "name": "Josh Elter",
+      "title": "Chief of Staff"
+    },
+    {
       "name": "Lawrence Kennedy",
       "title": "Head of Product"
     },
     {
-      "name": "Lev Finkelstein",
-      "title": "Chief Financial Officer"
-    },
-    {
       "name": "Matthew Woods",
-      "title": "CEO"
+      "title": "Chief Executive Officer"
     },
     {
       "name": "Mike Wolber",
       "title": "Chief Sales Officer"
     },
     {
-      "name": "Ryan Hawkins",
-      "title": "VP, Revenue Operations"
+      "name": "Paige Willard",
+      "title": "VP, GTM"
     },
     {
-      "name": "Shawn Stewart",
-      "title": "VP, Engineering"
+      "name": "Perry Shmukler",
+      "title": "Head of AI Nurture"
+    },
+    {
+      "name": "Ryan Hawkins",
+      "title": "VP, Strategy"
+    },
+    {
+      "name": "Sierra Hahn-Ventrell",
+      "title": "Director of Product Management, Supply"
+    },
+    {
+      "name": "Vivianne Barzu",
+      "title": "Head of Engineering"
     }
   ],
   "url": "https://www.apartmentlist.com/about/us"
