@@ -1,85 +1,56 @@
-# People Moves — week of 2026-12-08
+# People Moves — week of 2026-12-11
 
-35 items across 31 companies.
+18 items across 9 companies.
 
 > Every item below needs its link opened and checked before it goes in the newsletter. Nothing here is publication-ready as written.
 
-## Probable (5)
+## Confirmed (3)
+
+*Filed or announced by the company. Safe to name the person.*
+
+- ↗ **David Call** — Chief Financial Officer at **RealPage**
+  Realpage Appoints David Call as Chief Financial Officer - citybiz — [Google News, 2026-12-09](https://news.google.com/rss/articles/CBMimgFBVV95cUxNMDhOZUFIY3BINlRlM3lqdWhGcHhmZG1id29VNmZzZEV0bzdSbmZSOUVPTnhUZ00yXzdfVzFYLW1RU0ZVZDdzWXZLN056TzZkbjItYjFKcWxvd18tLXNOS3B0UWVHcUVyUlRxNEtBYmRld1gxQmwtdFEzb0FOT1JkTkZ6OXFoZDBOVFM4YlVZVW1HYkR1MlZxV0ZB?oc=5)
+- ↗ **Tim Lawlor** — CFO at **Kiavi**
+  Easy Street Capital Appoints Former Kiavi CFO Tim Lawlor to Drive Strategic Growth - FF News — [Google News, 2026-12-10](https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVN1VVRoQ05YUHV5cDM0TWI2MGZybVJ3dm9OUW1tMS1rRnEtdHpncko5T1JEbVZhOVZmeHVPUS1vSWlCbGV5OWVzMW52ZnRTOUx2VU03bzhtb1c2Ql9ZMC1RWU0yekU4MWpodnhNRWRvTWZzLXdKV2U4VGN1QjlDWERGSUtEVG85am5OWHFQRkVJNFg4M0FfbC02UXM?oc=5)
+- ↗ **First Anchor** — Partner at **Sun King**
+  SEforALL Welcomes Sun King as First Anchor Partner of Partners EmPower - Energetica India Magazine — [Google News, 2026-12-09](https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDdBSEtNNm9iSzBWZjl5aE16N1phSUwwWnhkd2llRWVKYV9kT0duanlJcEpUMllENW5qRW10SjJ5MElSRzVrRUp2TE1qRHRJRjZWSllXeGJxcDZlLWRYNmhZbEZnWU9HVHpSMFNtNHRfMWh5Q2laUl9CR1Vwb3hmZUV6R3FkY3lNRUh3Yk5fWl8zcnpjQ29LMlZlOEU5MmlSU2c5ZTRxT1Y0NVM2?oc=5)
+
+## Probable (14)
 
 *A team page changed or a headline implies it. Verify on LinkedIn before naming anyone.*
 
-- ↗ **David Call** — Chief Financial Officer at **RealPage**
-  New name on RealPage's team page. — [Leadership page](https://www.realpage.com/company/management-team/)
-- ↗ **Ziv Ben Barouch** — Chief Executive Officer at **Home365** (previously CEO)
-  Title change at Home365. — [Leadership page](https://www.home365.co/about/)
-- ↘ **Shai Alfandary** — Chief Executive Officer at **Home365**
-  Name removed from Home365's team page. — [Leadership page](https://www.home365.co/about/)
-- ↘ **Evan Lorch** — Chief Financial Officer (Interim at **RealPage**
-  Name removed from RealPage's team page. — [Leadership page](https://www.realpage.com/company/management-team/)
-- ↗ Lamar Advertising promotes sales leaders - Digital Signage Today
-  [Google News, 2026-12-07](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZWUwYjg4RlpEM1VncmNSN1JPZmtCTV83VF9xcmV0WDdpWlhjVDUxaTVZbnRiV2ExdEsxR1g3bE9qdHA5MXI3UmdLSmFfeFA4QWwzRW1xNFVick9QY0FBY24wZXBKT1lSTjVxbTNCNkNxTTl6czZWOGVNTnlIWGZlSTllSzdfOGs5Mmc?oc=5)
+- ↗ **Jen Lucas** — Chief Human Resources Officer at **Procore Technologies**
+  New name on Procore Technologies's team page. — [Leadership page](https://www.procore.com/company)
+- ↘ **Inna Landman** — Chief People Officer at **Procore Technologies**
+  Name removed from Procore Technologies's team page. — [Leadership page](https://www.procore.com/company)
+- ↗ **Hailey Rice** — VP, Enterprise Sales at **Apartment List**
+  New name on Apartment List's team page. — [Leadership page](https://www.apartmentlist.com/about/us)
+- ↗ **Ian Medlock** — Head of Sunny at **Apartment List** (previously VP, Growth)
+  Title change at Apartment List. — [Leadership page](https://www.apartmentlist.com/about/us)
+- ↗ Cincinnati Zoo honors Dolly Parton, names its new baby giraffe after legendary singer - LiveNOW from FOX
+  [Google News, 2026-12-10](https://news.google.com/rss/articles/CBMidEFVX3lxTE50a2dEU3dNdENaOHhGa0dwS2t5Vzl0bG9wTTR1S0dJSnE5N1lubHBOcGh5WVFZR0RJX2dNZjAxLXU0VzVDNGNXalNqV3BYLVZKYTA1dkVMeWpYRk5HTW5VS3FsaXdqMTNQbVlNMms5SmdYYl9l0gF6QVVfeXFMT2wxRTJvaXAxR1Myam1kc0RCeDhkdTVYdXp6M1QtTFdUSzRlMHRXWEluQjhtNl9ITnI3VlZpbDFTdDlZSU41V3M2a0dOZ2NwbVNyRW9YZ0R4Z0xHV3ExQVppRUhMQUs2dTN3RjlZdldQT2ZPZkNNODRDYXc?oc=5)
+- ↗ Cincinnati Zoo names baby giraffe after Dolly Parton - Knoxville News Sentinel
+  [Google News, 2026-12-08](https://news.google.com/rss/articles/CBMitgFBVV95cUxOX1NLSGFzT0pUckREcGhTU09teHdRT3ZmMWRiUmszVmVKUjhYS3pHUTRMNkl0UW5xSzNINUU1WjItLVR2QkVybGMzY3c2TUhDNW1BVkdzVm1sZHBPSWU4TlhUcHRiYjNHT2c5Uml4OEUycFRSMGd4V3B6cnNHSkZSMjRJaGUtS3Z0WVJrbUNEb05MeGkweE5xQnI3WXZ5dFkxTndTaHpEb3ZKOXp3VFFxNF9LVHNoUQ?oc=5)
+- ↗ Cincy Zoo names baby giraffe after country music legend - WDTN.com
+  [Google News, 2026-12-08](https://news.google.com/rss/articles/CBMijgFBVV95cUxNM0t1cEtETlVHdWFIN25tWFRSMy1hTmYweDZ1SEhCdjEtRnNOWl9NbU9XZkdJekczWllWcHZXeWVfV3JOcEl6MWsxT09Oa0oyZWxUTlA3cXp1ZERBb3hidEZXRnF3cndIRUVld0NCa0tEMEJieGp5ZDFzOG1KM3dOZDVvZFdLRUtxd2FLUGd30gGTAUFVX3lxTFB4SnBEZU9vdExDcXc3WXg2eTVQNmtsYUc0eFhwRXh1c3hGX1BFZkNDdmV0Um9jUmNYOEh2TUNqdjlEa25kdXZ2bUE0SlJMUW0yTXRyeWt0eFpQWnQxcjhPQnItWUxBbWt5VXZwN1NKT3ZWdDFWb1Q4dlByNUh1QmQtSG9RM3hYdlYtVTI0Tjg4Q0otdw?oc=5)
+- ↗ Cincinnati Zoo reveals baby giraffe's name, inspired by a music legend - Cincinnati Enquirer
+  [Google News, 2026-12-08](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNkVQcFJTNEZlWmlCckVlYTUwd0RXdEFaVzFxMDRrOWQwclI2eTd2OWtBbFNrT1J6aHpweFFXWEpkTm5MTWMzV0Q1eTNHTTItaWl2SWNraGpOdUhhX0pGbmkyWDZhR2hLQzlkYjRhbTUzclNIU2p5TmtsUGZLcTRlUHBDc2ZDRC1SS0p6WGNaN2ZqWEdTU3kwemozb0hoZ3BSWkc3Zm1oMFdPUndScE9CcXVvWUQxcml0b0VXNjdKU0ZqSmFJTjc1T3J4LVNKTWNkbk9fVjlZR2E?oc=5)
+- ↗ Apache Capital hires ex-JPMorgan and Greystar executive - Property Week
+  [Google News, 2026-12-09](https://news.google.com/rss/articles/CBMikwFBVV95cUxNU1U5WkFSeWl1OEI0WXNGVTJMLXhuNmE2R2F3UFlXWTJpZXkxclgwT2c1UHRxVlZIMlNvX1FYTjBTVXRURHZtSXhRc2l5MjdzdWQwc19oR19DZksxT1k3R1VETlo1Z3pneDNLZ0x5Ty0xcDdrbnBvUnRlWHc4SVdJLURvZlRnQnYzT1dReU1PUDJxVzg?oc=5)
+- ↗ Realpage appoints CFO; GHAR names 2027 president - RealEstateNews.com
+  [Google News, 2026-12-10](https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXIySEZ4NlVvTUNjS0lsOFppbFVoNkhmV3RIcDlaQ0ctcWpEakE2d2J4UV9ncVlFa3ZaWVl6NGdETGM5YXZsTENVOENiQjQ5RFZDVEY5c1E3cDZuSHU3d0pUMFVJcTdvQ0JmM2paNVVzOVFGeGVBcXBoeEVnMWVhY1ppWkY0RWhBaGFIVW5zejBUYms?oc=5)
+- ↗ **Eleanor Laurente** — Principal Consultant at **Giraffe**
+  New name on Giraffe's team page. — [Leadership page](https://www.giraffe.build/team)
+- ↗ **Sarah Conde** — VP, Project Delivery at **Aspen Power** (previously Executive Director, Procurement)
+  Title change at Aspen Power. — [Leadership page](https://aspenpower.com/team)
+- ↗ **Eric Aubrey** — VP, CONSTRUCTION at **Aspen Power** (previously VP, EXECUTION)
+  Title change at Aspen Power. — [Leadership page](https://aspenpower.com/team)
+- ↘ **Eleanor Laurante** — Principal Consultant at **Giraffe**
+  Name removed from Giraffe's team page. — [Leadership page](https://www.giraffe.build/team)
 
-## Inferred (30)
+## Inferred (1)
 
 *Derived from job board activity. Describe the company, name nobody.*
 
-- ↗ CoStar Group closed 6 roles while still hiring (365 open): Account Executive, CoStar Data & Analytics- Austin, TX, Product Intern - Richmond, VA (Summer 2027), Senior Manager, National Corporate & Strategic Partnerships…. Likely filled.
-  [Job board (req closed)](https://careers.costargroup.com/careers)
-- ↗ ICON closed 6 roles while still hiring (55 open): Manager, Payroll Operations…. Likely filled.
-  [Job board (req closed)](https://job-boards.greenhouse.io/iconcareers)
-- ↗ Procore Technologies closed 7 roles while still hiring (107 open): AI Sales Engineer, Customer Success Engineer, Director, Global Integrated Campaign Strategy & Operations…. Likely filled.
-  [Job board (req closed)](https://careers.procore.com/jobs/search)
-- ↗ Sun King closed 18 roles while still hiring (201 open): Area Business Manager, Dokolo, Area Business Manager, Kamuli, Area Business Manager, Kumi…. Likely filled.
-  [Job board (req closed)](https://sunking.pinpointhq.com/)
-- ↗ Alarm.com closed 4 roles while still hiring (72 open): Sales Analyst & Business Coordinator…. Likely filled.
-  [Job board (req closed)](https://www.alarm.com/careers)
-- ↗ Progress Residential closed 4 roles while still hiring (8 open): Acquisitions Associate - BTR, Maintenance Manager - Columbus OH, Mobile App Developer…. Likely filled.
-  [Job board (req closed)](https://jobs.rentprogress.com/jobs)
-- ↗ Stegra (formerly H2 Green Steel) closed 4 roles while still hiring (19 open): People Business Partner - 1 year fixed-term con..., Shift Manager – Planning & Shipping, Show 1 more…. Likely filled.
-  [Job board (req closed)](https://career.stegra.com/jobs)
-- ↗ Compass closed 3 roles while still hiring (65 open): Associate Sales Development Representative. Likely filled.
-  [Job board (req closed)](https://www.compass.com/careers)
-- ↗ Sun King opened 4 new technology roles this week. A new technology leader has often already started when this happens — worth a look.
-  [Job board (req cluster)](https://sunking.pinpointhq.com/)
-- ↗ Verkada closed 3 roles while still hiring (314 open): Associate Solutions Engineering Program Manager, Regional Sales Manager, LATAM, Sales Development Representative (AAE), New York City. Likely filled.
-  [Job board (req closed)](https://job-boards.greenhouse.io/verkada)
-- ↗ AMH (American Homes 4 Rent) closed 2 roles while still hiring (24 open): District Manager, Yardi Systems Engineer. Likely filled.
-  [Job board (req closed)](https://www.amh.com/careersearch)
-- ↗ Funnel Leasing closed 2 roles while still hiring (2 open): Sales Development Representative. Likely filled.
-  [Job board (req closed)](https://www.funnelleasing.com/careers)
-- ↗ Habi closed 2 roles while still hiring (5 open): Líder De Ventas - Cali, Líder De Ventas Inmobiliario - Medellin. Likely filled.
-  [Job board (req closed)](https://habicareers.tuhabi.mx/vacantes)
-- ↗ Acres closed 1 role while still hiring (3 open): Client Success Manager. Likely filled.
-  [Job board (req closed)](https://ats.rippling.com/acres/jobs)
-- ↗ Bilt Rewards closed 1 role while still hiring (31 open): GTM Recruiter. Likely filled.
-  [Job board (req closed)](https://www.biltrewards.com/careers)
-- ↗ Entrata closed 1 role while still hiring (36 open): Regional Vice President of Sales, West Region (IC-Enterprise). Likely filled.
-  [Job board (req closed)](https://www.entrata.com/careers)
-- ↗ Evernest closed 1 role while still hiring (10 open): Investor Real Estate Specialist. Likely filled.
-  [Job board (req closed)](https://www.evernest.co/careers)
-- ↗ Flyhomes closed 1 role while still hiring (4 open): Head of Builder Partnerships. Likely filled.
-  [Job board (req closed)](https://flyhomes.com/jobs)
-- ↗ GetCovered closed 1 role while still hiring (6 open): Director of Claims. Likely filled.
-  [Job board (req closed)](https://getcovered.io/careers)
-- ↗ Homeward closed 1 role while still hiring (1 open): Senior Software Engineer, Back-end (LatAm). Likely filled.
-  [Job board (req closed)](https://www.homeward.com/careers)
-- ↗ Material Bank closed 1 role while still hiring (11 open): Lead Front End Engineer. Likely filled.
-  [Job board (req closed)](https://careers.materialbank.com/careers)
-- ↗ MRI Software closed 1 role while still hiring (12 open): Application Support Analyst. Likely filled.
-  [Job board (req closed)](https://www.mrisoftware.com/careers)
-- ↗ Ojo Labs closed 1 role while still hiring (4 open): Senior Software Engineer. Likely filled.
-  [Job board (req closed)](https://www.ojolabs.com/careers)
-- ↗ Opendoor closed 1 role while still hiring (39 open): Title & Escrow Compliance Lead. Likely filled.
-  [Job board (req closed)](https://www.opendoor.com/careers)
-- ↗ Point closed 1 role while still hiring (10 open): Director, Sales. Likely filled.
-  [Job board (req closed)](https://www.point.com/careers)
-- ↗ PURE HomeRiver Group closed 1 role while still hiring (3 open): Onsite Maintenance Technician - Portland, OR. Likely filled.
-  [Job board (req closed)](https://purehomeriver.com/company/careers/)
-- ↗ RealPage closed 1 role while still hiring (38 open): Pricing Strategy Analyst. Likely filled.
-  [Job board (req closed)](https://www.realpage.com/careers)
-- ↗ TurboTenant closed 1 role while still hiring (9 open): Real Estate Photographer - Yakima, WA. Likely filled.
-  [Job board (req closed)](https://www.turbotenant.com/careers)
-- ↗ VTS closed 1 role while still hiring (11 open): Product Marketing Manager. Likely filled.
-  [Job board (req closed)](https://www.vts.com/careers)
-- ↗ Zillow Group closed 1 role while still hiring (35 open): Customer Experience Consultant. Likely filled.
-  [Job board (req closed)](https://www.zillow.com/careers)
+- ↗ CoStar Group opened 8 new sales roles this week. A new sales leader has often already started when this happens — worth a look.
+  [Job board (req cluster)](https://careers.costargroup.com/careers)
