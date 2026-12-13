@@ -1,0 +1,624 @@
+{
+  "run_date": "2026-12-13",
+  "settings": {
+    "enabled": true,
+    "window_days": 7,
+    "max_headcount": 100,
+    "max_items": 12,
+    "min_items": 6,
+    "roles_per_company": 1,
+    "cooldown_issues": 3,
+    "cooldown_exempt": [
+      "Second Nature"
+    ],
+    "us_only": true,
+    "note": "Founder-led hiring draft (jobsearch/founders.py). Separate from the Origins 'Now hiring' draft. A role posted at a company with headcount <= max_headcount (Evan 2026-10-20: 100, to include Series A) (or founder_led = TRUE) in leads/founders.csv counts as founder-led. enabled=false means `python -m jobsearch.founders` writes nothing unless --force; the Founder hiring workflow also checks the FOUNDER_HIRING repo variable. Cooldown ledger: data/founder_featured.json (separate from Origins')."
+  },
+  "items": [
+    {
+      "source": "weekly",
+      "company": "Brynson",
+      "title": "Vice President of Operations",
+      "url": "https://www.brynson.com/careers/vp-of-operations",
+      "location": "Hybrid \u00b7 New York, NY",
+      "first_seen": "2026-12-13",
+      "ats": "page",
+      "key": "page:brynson:/careers/vp-of-operations",
+      "score": 12,
+      "s_fresh": 5,
+      "s_role": 5,
+      "s_size": 2,
+      "days_open": 0,
+      "role_group": "executive",
+      "eligible_because": "headcount 16 \u2264 100",
+      "headcount": "16",
+      "stage": "",
+      "founder_name": "Anthony Paganucci",
+      "founder_linkedin": "https://www.linkedin.com/in/anthonypaganucci/",
+      "founder_x": "",
+      "more_roles": [
+        {
+          "title": "Platform Partnerships & Integrations Manager",
+          "url": "https://www.brynson.com/careers/platform-partnerships-integrations-manager"
+        }
+      ],
+      "more_count": 1
+    },
+    {
+      "source": "vc-board",
+      "company": "Urbint",
+      "domain": "",
+      "title": "Database Architect",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/Hungary-Budapest/Architect-Database-Administrator_JR103218",
+      "location": "Budapest, Hungary",
+      "first_seen": "2026-12-11",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/urbint/jobs/102768839-102768839-database-architect",
+      "score": 10,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 3,
+      "days_open": 2,
+      "role_group": "product_engineering",
+      "eligible_because": "headcount 10 \u2264 100",
+      "headcount": "10",
+      "stage": "acquisition",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [
+        {
+          "title": "Sr. Manager, Sales - Eastern Territory",
+          "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-North-Carolina-Raleigh/Sr-Manager--Sales---Eastern-Territory_JR103215"
+        },
+        {
+          "title": "Sr. Regulatory Engineer",
+          "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-South-Carolina-West-Union/Sr-Regulatory-Engineer_JR102627"
+        }
+      ],
+      "more_count": 2
+    },
+    {
+      "source": "vc-board",
+      "company": "Ever/Body",
+      "domain": "",
+      "title": "Integrated Marketing Manager- Heyday/AMP",
+      "url": "https://ats.rippling.com/advanced-medaesthetic-partners-inc/jobs/7f0fffcc-147c-4bf2-a4bc-164e7e6cce96",
+      "location": "United States; Wilmington, DE, USA; Remote",
+      "first_seen": "2026-12-11",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/ever-body/jobs/102742271-102742271-integrated-marketing-manager-heyday-amp",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 2,
+      "role_group": "gtm",
+      "eligible_because": "headcount 67 \u2264 100",
+      "headcount": "67",
+      "stage": "series_c",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    }
+  ],
+  "eligible_roles": [
+    {
+      "source": "weekly",
+      "company": "Brynson",
+      "title": "Vice President of Operations",
+      "url": "https://www.brynson.com/careers/vp-of-operations",
+      "location": "Hybrid \u00b7 New York, NY",
+      "first_seen": "2026-12-13",
+      "ats": "page",
+      "key": "page:brynson:/careers/vp-of-operations",
+      "score": 12,
+      "s_fresh": 5,
+      "s_role": 5,
+      "s_size": 2,
+      "days_open": 0,
+      "role_group": "executive",
+      "eligible_because": "headcount 16 \u2264 100",
+      "headcount": "16",
+      "stage": "",
+      "founder_name": "Anthony Paganucci",
+      "founder_linkedin": "https://www.linkedin.com/in/anthonypaganucci/",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Urbint",
+      "domain": "",
+      "title": "Database Architect",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/Hungary-Budapest/Architect-Database-Administrator_JR103218",
+      "location": "Budapest, Hungary",
+      "first_seen": "2026-12-11",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/urbint/jobs/102768839-102768839-database-architect",
+      "score": 10,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 3,
+      "days_open": 2,
+      "role_group": "product_engineering",
+      "eligible_because": "headcount 10 \u2264 100",
+      "headcount": "10",
+      "stage": "acquisition",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Urbint",
+      "domain": "",
+      "title": "Sr. Manager, Sales - Eastern Territory",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-North-Carolina-Raleigh/Sr-Manager--Sales---Eastern-Territory_JR103215",
+      "location": "Massachusetts, USA; Pennsylvania, USA; Florida, USA; Georgia, USA; South Carolina, USA; New York, USA; Raleigh, NC, USA",
+      "first_seen": "2026-12-11",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/urbint/jobs/102768840-102768840-sr-manager-sales-eastern-territory",
+      "score": 10,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 3,
+      "days_open": 2,
+      "role_group": "gtm",
+      "eligible_because": "headcount 10 \u2264 100",
+      "headcount": "10",
+      "stage": "acquisition",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Urbint",
+      "domain": "",
+      "title": "Sr. Regulatory Engineer",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-South-Carolina-West-Union/Sr-Regulatory-Engineer_JR102627",
+      "location": "United States; South Carolina, USA; Latin America; West Union, WV, USA",
+      "first_seen": "2026-12-11",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/urbint/jobs/102768841-102768841-sr-regulatory-engineer",
+      "score": 10,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 3,
+      "days_open": 2,
+      "role_group": "product_engineering",
+      "eligible_because": "headcount 10 \u2264 100",
+      "headcount": "10",
+      "stage": "acquisition",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "weekly",
+      "company": "Brynson",
+      "title": "Platform Partnerships & Integrations Manager",
+      "url": "https://www.brynson.com/careers/platform-partnerships-integrations-manager",
+      "location": "Hybrid \u00b7 New York, NY",
+      "first_seen": "2026-12-13",
+      "ats": "page",
+      "key": "page:brynson:/careers/platform-partnerships-integrations-manager",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 0,
+      "role_group": "gtm",
+      "eligible_because": "headcount 16 \u2264 100",
+      "headcount": "16",
+      "stage": "",
+      "founder_name": "Anthony Paganucci",
+      "founder_linkedin": "https://www.linkedin.com/in/anthonypaganucci/",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Ever/Body",
+      "domain": "",
+      "title": "Integrated Marketing Manager- Heyday/AMP",
+      "url": "https://ats.rippling.com/advanced-medaesthetic-partners-inc/jobs/7f0fffcc-147c-4bf2-a4bc-164e7e6cce96",
+      "location": "United States; Wilmington, DE, USA; Remote",
+      "first_seen": "2026-12-11",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/ever-body/jobs/102742271-102742271-integrated-marketing-manager-heyday-amp",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 2,
+      "role_group": "gtm",
+      "eligible_because": "headcount 67 \u2264 100",
+      "headcount": "67",
+      "stage": "series_c",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    }
+  ],
+  "needs_review": [
+    {
+      "company": "Sun King",
+      "new_roles": 44,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Area Phone Business Manager, Offa (Kwara State)",
+        "Technology Operations Associate, South Africa",
+        "Regional Business Manager, Kenya"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "EquipmentShare",
+      "new_roles": 29,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "District Sales Manager",
+        "District Sales Manager",
+        "District Sales Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Verkada",
+      "new_roles": 14,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Enterprise Solutions Engineering Manager, US East",
+        "Field Marketing Manager, Colombia",
+        "Enterprise Account Executive (Rio Grande Valley - LED)"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Clutter",
+      "new_roles": 13,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Asset Lifecycle Management Technical Specialist Lead",
+        "Assets Lifecycle Management Technical Specialist",
+        "Business Development Executive - (Public Sector)"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Mews",
+      "new_roles": 7,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Customer Success Advisor - DACH (m/f/d)",
+        "Product Builder - FinTech",
+        "Lead Product Builder"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Jobber",
+      "new_roles": 6,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Executive, Outbound - Future Opportunities",
+        "Manager, Customer Success Technology",
+        "Senior Data Scientist, Post-Sales Analytics"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Stegra (formerly H2 Green Steel)",
+      "new_roles": 6,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Supplier Quality Engineer",
+        "Rescue Officer",
+        "Data Engineer/Developer - Digital"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Arcadia",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Software Engineer II",
+        "Fed Ramp Program Manager",
+        "Manager, Infrastructure and Site Reliability"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Flex",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Mid-Market Account Manager",
+        "Sr. Staff Analytics Engineer",
+        "Staff Data Scientist, New Verticals"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "TaskEasy",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Manager",
+        "Account Manager - SMB Sales",
+        "Business Development Representative (BDR)"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "AMH (American Homes 4 Rent)",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Yardi Systems Engineer",
+        "District Maintenance Manager",
+        "Tax Accountant I, Sales and Use"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "EliseAI",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "GTM Narrative, Senior Associate/Manager | Housing",
+        "Growth Strategy, Manager | Housing",
+        "Growth Strategy, Senior Associate | Housing"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Metropolis",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Software Engineer, Platform",
+        "Senior Software Engineer, Platform",
+        "Staff Software Engineer, Recognition Intelligence Applications"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Path Robotics",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Head of Manufacturing - HYPR",
+        "Software Test Engineering Manager",
+        "Sr. Controls Engineer (Functional Safety)"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Progress Residential",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Acquisitions Associate - BTR",
+        "Manager Software Engineering",
+        "Maintenance Manager - Columbus OH"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "BombBomb",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Director of Marketing",
+        "Director of Marketing"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Dealpath",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Full Stack Engineer",
+        "Staff Full Stack Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Habi",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Mensajero Inmobiliario (Con Moto)",
+        "Coordinador De Agentes Inmobiliarios - Barranquilla"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "ServiceTitan",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Principal Product Manager, Consumer Marketplace (Homh)",
+        "Pro Product Specialist, Marketing Pro"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Willow Wealth (formerly Yieldstreet)",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Associate, Investor Services",
+        "Data Analyst"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Buildots",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Enterprise Business Development Representative"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Dusty Robotics",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Evernest",
+      "new_roles": 1,
+      "reason": "no headcount on file",
+      "sample_titles": [
+        "Maintenance Operations Manager"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Fifth Dimension AI",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Growth Engineer, London"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Figure",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Customer Success Associate"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "FlashParking",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Quality Automation Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Front Finance",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Lead Product Manager, Forward Deployed"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Invitation Homes",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Leasing Manager"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Juniper Square",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Executive 1, Titan"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Kin Insurance",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Growth Marketing Manager, Video & Offline"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Material Bank",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Brand Success Manager"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Mission Zero",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Go-To-Market (GTM) Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Parspec",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Application Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Re-Leased",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Payments Growth Specialist"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Snappt",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "BDR Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "TOOLBX",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Sales Development Representative (Remote Canada)"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "UpCodes",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "AI Content and Creative Marketing Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Valon Technologies",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Product Operations, Manager"
+      ],
+      "source": "vc-board"
+    }
+  ]
+}
