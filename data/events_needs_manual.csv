@@ -125,7 +125,6 @@ Place,https://place.com,no events page found,"if they have an events page, add i
 Aspen Power,https://aspenpower.com,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 Willow Wealth (formerly Yieldstreet),https://www.yieldstreet.com,homepage blocked or unreachable,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 Mews,https://www.mews.com,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
-Flyhomes,https://www.flyhomes.com,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 Tul,https://tul.com.co,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 AvantStay,https://avantstay.com,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"
 Geolava,https://www.geolava.com,no events page found,"if they have an events page, add it to data/events_map.json as {""url"": ""..."", ""method"": ""manual""}"

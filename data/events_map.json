@@ -12,7 +12,7 @@
     "url": ""
   },
   "Acres": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -29,7 +29,7 @@
     "url": ""
   },
   "Andes STR": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -46,7 +46,7 @@
     "url": "https://www.appfolio.com/resources/events"
   },
   "Arcadia": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -58,7 +58,7 @@
     "url": ""
   },
   "Aspen Power": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -75,7 +75,7 @@
     "url": ""
   },
   "Aurora Solar": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -87,7 +87,7 @@
     "url": ""
   },
   "AvantStay": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -151,7 +151,7 @@
     "url": ""
   },
   "Built Technologies": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -269,7 +269,7 @@
     "url": ""
   },
   "Enpal": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -298,7 +298,7 @@
     "url": ""
   },
   "Flexe": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -310,10 +310,9 @@
     "url": ""
   },
   "Flyhomes": {
-    "checked": "2026-11-08",
-    "method": "none",
-    "note": "no events page found",
-    "url": ""
+    "checked": "2026-12-14",
+    "method": "homepage link",
+    "url": "https://flyhomes.com/product-lab-webinars"
   },
   "Footprint": {
     "checked": "2026-12-06",
@@ -328,7 +327,7 @@
     "url": ""
   },
   "Geolava": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -340,7 +339,7 @@
     "url": ""
   },
   "Giraffe": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -363,13 +362,13 @@
     "url": "https://www.guesty.com/events/"
   },
   "HABU": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
   },
   "Habi": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -433,7 +432,7 @@
     "url": "https://hqo.com/products/events?hsLang=en"
   },
   "ICON": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -475,7 +474,7 @@
     "url": ""
   },
   "Lessen": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -493,7 +492,7 @@
     "url": ""
   },
   "Loft": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -516,7 +515,7 @@
     "url": ""
   },
   "Material Bank": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -533,7 +532,7 @@
     "url": ""
   },
   "Mews": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -651,7 +650,7 @@
     "url": ""
   },
   "Perk (formerly TravelPerk)": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -662,7 +661,7 @@
     "url": "https://www.pirros.com/events"
   },
   "Place": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -725,7 +724,7 @@
     "url": ""
   },
   "Redaptive": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -813,13 +812,13 @@
     "url": ""
   },
   "Side Inc.": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
   },
   "Sidewalk Infrastructure Partners": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -849,13 +848,13 @@
     "url": ""
   },
   "Stegra (formerly H2 Green Steel)": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
   },
   "Sun King": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -879,7 +878,7 @@
     "url": ""
   },
   "Tul": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
@@ -929,7 +928,7 @@
     "url": "https://www.verkada.com/events/"
   },
   "Willow Wealth (formerly Yieldstreet)": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "homepage blocked or unreachable",
     "url": ""
@@ -951,7 +950,7 @@
     "url": "https://www.zillow.com/homes/"
   },
   "Zoneomics": {
-    "checked": "2026-11-08",
+    "checked": "2026-12-14",
     "method": "none",
     "note": "no events page found",
     "url": ""
