@@ -1,0 +1,21 @@
+{
+  "run_date": "2026-12-15",
+  "count": 1,
+  "moves": [
+    {
+      "company": "Greystar",
+      "source": "SEC Form D",
+      "confidence": "probable",
+      "kind": "funding",
+      "category": "company",
+      "person": null,
+      "title": null,
+      "previous_title": null,
+      "summary": "**Greystar Infrastructure Partners I, LP** filed a Form D (amendment) \u2014 raised $651.0M [Pooled Investment Fund]. Similar name to **Greystar** and the same state; check it is theirs before using it.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2131208/000213120826000004/",
+      "observed": "2026-12-15",
+      "published": "20261214",
+      "score": 5
+    }
+  ]
+}
