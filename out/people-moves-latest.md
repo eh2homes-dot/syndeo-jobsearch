@@ -1,52 +1,150 @@
-# People Moves — week of 2026-12-18
+# People Moves — week of 2026-12-20
 
-16 items across 11 companies.
+65 items across 55 companies.
 
 > Every item below needs its link opened and checked before it goes in the newsletter. Nothing here is publication-ready as written.
 
-## Confirmed (5)
+## Confirmed (1)
 
 *Filed or announced by the company. Safe to name the person.*
 
-- ↗ **The Agency** — president at **Luxury Presence**
-  Corcoran welcomes back Lisa Simonsen, and more industry moves: The Roster — [Inman, 2026-12-16](https://www.inman.com/2026/12/16/real-estate-hiring-roundup-the-roster/)
-- ↗ **Sarah Watterson** — director at **Rocket Companies**
-  Rocket Companies appoints Sarah Watterson as independent director - scanx.trade — [Google News, 2026-12-16](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWjJ6QUVZQ0dTM0MxSU9CYWRreHYySnB1MDdPTE1NUmJxRkFxWjZPRnR5T0xhdFNpcnVYRVBxWmEwRU1wRk1zV0h6dHZqZkhadmVmeXFpOUYtSFFfODFHT0hBZWhidE5Bb3pTTjhCUjZqLWY3V0pHMlE0QjlkY3B5Z2lJdS02cG5LV0lMTmVGbkJjX2N3TENEOEJqX0ktZ3g1QzRFR1dfb01FeDh6TEdKR0d3NkdzVXhzTy1j?oc=5)
-- ↗ **Reid Dunbar** — CEO at **EastGroup Properties**
-  EastGroup Properties names Reid Dunbar as CEO effective June 2027 - scanx.trade — [Google News, 2026-12-16](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSEdVckY4Y2hkZmlYTi00UzV2YnFrUklUVWFlbnVxR1ByTVNlWUJDNlZsSDVCNEdfbmZUdnp4RTRod1RBaWstNU9EcGYwTGtudmVvWnVGdFJTNVRBSDZLdURCemhaWmxMZlJqcUExQnpWNlFaSHRWa1gyX3RHLVdwandoUHJXODdNOEU2VWFYX0Y0amQwSHVINU5tampsdEJJUzVHZHA2YnJCRHZtSUduOUlHU29wMnFaNElv?oc=5)
-- ↗ **After Surpassing** — CFO at **Luxury Presence**
-  Luxury Presence Appoints CFO and Four Vice Presidents After Surpassing $100 Million in ARR - citybiz — [Google News, 2026-12-16](https://news.google.com/rss/articles/CBMixwFBVV95cUxNSDBoUlQxeThOeFVTRjdsRzJES21oT3pWeEgzeTFjUWVqTzBRNDR1Zk5TcE9FSFNpVzNfbllmRDNxdVdsbnJMaXpxNDhjTDdXeUl0OGtKR3dEUndlWXhOOFFkeDhtQi1oMzVUUEd1WlowY0syUUM3ZzBTRlEwbUwwbzU1X29qWXZLZldqLV8xWURlSUxMak1fMmtrejB4M0ZzRE5JcVlheWdnVmxoajZnSU51dExXRWhWaElVYzh4QXQ2d2hIdzZN?oc=5)
-- ↗ **David Call** — CFO at **RealPage**
-  Richardson’s Realpage hires tech finance veteran David Call as CFO - Dallas Innovates — [Google News, 2026-12-17](https://news.google.com/rss/articles/CBMimgFBVV95cUxPN1RrUWFreTRfUUlqSWdldV85YVZTSENEREdpQ29YYmhaU1RDcmswNkxOdHRYRHZ6Y0hGOEpoaGJqdjU1eERCdkUzcjlyQVRwUUJtS0RLMUd4alJOSXZvbjg0WTZiWXlPX1BpODV3b3QwNmJ3bl9ZckRmRXVaQUMwQV80RWFZVkxhZlNMZVVIeVpxa2pDLXlPeWt3?oc=5)
+- ↘ Latch filed an 8-K reporting an officer or director change. Filing text needs a read.
+  [SEC 8-K Item 5.02, 2026-12-18](https://www.sec.gov/Archives/edgar/data/1826000/000182600026000069/tmb-20261217x8k.htm)
 
-## Probable (10)
+## Probable (6)
 
 *A team page changed or a headline implies it. Verify on LinkedIn before naming anyone.*
 
-- ↗ **David Kallery** — President & CEO at **Pacaso** (previously President)
-  Title change at Pacaso. — [Leadership page](https://www.pacaso.com/about)
-- ↗ **Spencer Rascoff** — Co-Founder & Vice Chairman at **Pacaso** (previously Co-Founder & Chairman)
-  Title change at Pacaso. — [Leadership page](https://www.pacaso.com/about)
-- ↗ **Austin Allison** — Co-Founder & Executive Chairman at **Pacaso** (previously CEO & Co-Founder)
-  Title change at Pacaso. — [Leadership page](https://www.pacaso.com/about)
-- ↗ CoStar Group names Niree Kodaverdian chief economist of Zonda - StreetInsider
-  [Google News, 2026-12-15](https://news.google.com/rss/articles/CBMivAFBVV95cUxNbDNWUHVxckxseHJMN29ZN1h3eEhuMWFVcGtZdzJSX2dzMDJhUVZBQ0ZKemlmM2NSXy1qZFpJbXBvdlJKd0ZXb3BITlRPc2k4WDRMZlN0bERKbzI3WXFFM19CdnBJMThYU0dWWWlXcHVLV2hBN2ZjYTBaSmVmeUY1d09BWTZ0YU0yUkJVMmpJRG0yQWxZMlVwTWtFc0xKeWVZT2V3NzlFcmwzZ0NHaUZwRHlXVFZUbEQ5UV9mTA?oc=5)
-- ↗ Luxury Presence Names CFO and Four VPs to Lead the Reinvention of Agent Marketing - Yahoo Finance
-  [Google News, 2026-12-16](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRW1TUThUOFVhZ0VGX21WeVdMUHp5OWk4RHg5dWhoenhvb0ZYYi1LcW02UnlxUFU4QndHNGhBaTMtTWlvSEsxeTBKTHBUa0I2ZnphN2RnaTEzcTFJRmNfSXhwX28xcHptNDR2TnlJM3RHS3JrbHNpZUFYbWRQa05DZnQ0dm5XR0l0YTZRMHotTFZRT0FmTkZj?oc=5)
-- ↗ Medical Properties Trust (MPT) Joins Russell 2000 On A Valuation Question - Simply Wall St
-  [Google News, 2026-12-16](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWU9vQ0hYYTI0UUxCY2Z0b0NxM3pPQTRjZzRoMXlrMWctajM2Zk40aWJRbXVwYlA3andjeC1KN0ZsRnNNUmlTR25GUHp6VFpnNG1NczRnSUpmTnZMM1ZKUUZGYmY3bzYyMl9WLVZGSFJQdVJyTDQ4UEF2OWl2WGhobXRoWE4wTnhXSG9VVVFPc0FyejRMdFFUWV9OaGFOaWtaNkNqVHhrRVplU0duX2JKMk5BVkZYUmFsWUdWdVpSTi0tWWw2Y1JuMjhaQTlRZ1FYWEdSQkRMZnBuTDTSAeABQVVfeXFMTTZnMFJLeUw4QkgxeUlyeFNUUm1NNW9lU0JNOFN4ODAzaE1sMFRlWXVwUVBicHUtblN0dzZ5cU92eVp1MDVPVUpVdm54N2JJZEVxRjdzTVBNaVREY21vdXoyUlJyZE5QSWN3SDJjd2V1S0o4NU41WFdXdWZrQWRmN05nckxWY1pEOGFLeDJaMExwVFpRQjFrMmZTTWI3Zjk2U3lwTzIzU0pWU29Xd3ZPOXJYUWpVLVNlU2VGd0h6ZE1sTVZKaUd3QmFPWkd4N3RXUnJhLXh2Q3U5dTlJSEFDMmg?oc=5)
-- ↗ Cairn appoints Tony O’Neill as director of place and property - Scottish Housing News
-  [Google News, 2026-12-17](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRUNtQ1NsekhBdUJHTVVITzRiaGFwVy1yRUJjMFRaRUptYm9lNlVtOElEMUlvdzl3ZXpLUzlvQVByU29JYUFIaVg3cU56dlcxdkNqQ2pyU0R0VWNheUU2QW83SjRJaHUtaUt1QmhHRV9OT3lKZGN6RW9UbldRaWVPdjZVTmxRUTNxTXJ4NjdDNEtvM1JHVGwyeVlLUEtwQ1VJdXA1WUZEU20?oc=5)
-- ↗ Top 3 Telecom Gear and Fibre Names Climbing Today: Gorilla Technology (NASDAQ:GRRR), ADTRAN Holdings (NASDAQ:ADTN) and Uniti Group (NASDAQ:UNIT), Which Is Only Bouncing? - Kalkine
-  [Google News, 2026-12-17](https://news.google.com/rss/articles/CBMioAJBVV95cUxNTEw3RHF6bktmOFhVd2JUMUwxX1drZllQNHhLQldEbTR5MmtOVGJ0dktWOGRSZVh3aGF3VllWZFRZTGN5VHo5Rk4ybmNnU2ozSTkxYkQ3SDlST0o3SkRYU0ZPT25mRndfeUpETm5GRFpuN1lSQkU5STlHeDNxTjBJLUk0VGdaRmhDX1NCengtOFVhckhHVjFNVzJ3M3RYVU5LR3VlaUN1TnBpYWJpTXV2RVVhYWxrNExtVmVEbzIwZC1kM0VZM2NpaDg1SkV1dlQyY3dpM01iRV9qTFR1Rm4zYk5RRDY0R1MxSDh0N1N2V3dXOGJBZzhIa1p2RVpIYjJiakVXNmZuUHo1bXJwZjAtVVlOWExyUWNHQm5SSGxDRWM?oc=5)
-- ↗ **Pauline Jozefiak** — VP, PROJECT FINANCE at **Aspen Power** (previously EXECUTIVE DIRECTOR, PROJECT FINANCE)
-  Title change at Aspen Power. — [Leadership page](https://aspenpower.com/team)
-- ↘ **Dan Seiffert** — SVP, Accounting at **Realtor.com (Move Inc.)**
-  Name removed from Realtor.com (Move Inc.)'s team page. — [Leadership page](https://www.realtor.com/about/leadership)
+- ↘ **Karl Siebrecht** — Co-founder & CEO at **Flexe**
+  Name removed from Flexe's team page. — [Leadership page](https://flexe.com/team)
+- ↘ **Cynthia Virnig** — Director, Engineering at **Flexe**
+  Name removed from Flexe's team page. — [Leadership page](https://flexe.com/team)
+- ↘ **Doug Stern** — Director, Business Development at **Flexe**
+  Name removed from Flexe's team page. — [Leadership page](https://flexe.com/team)
+- ↘ **Katie LaConte** — Director, Operations at **Flexe**
+  Name removed from Flexe's team page. — [Leadership page](https://flexe.com/team)
+- ↗ Dog washes and cold plunges? Agents weigh in on Redfin’s 2027 lifestyle trends
+  [Inman, 2026-12-18](https://www.inman.com/2026/12/18/redfin-2027-lifestyle-predictions/)
+- ↘ **John Peterson** — VP, Legal & People at **Flexe**
+  Name removed from Flexe's team page. — [Leadership page](https://flexe.com/team)
 
-## Inferred (1)
+## Inferred (58)
 
 *Derived from job board activity. Describe the company, name nobody.*
 
-- ↗ CoStar Group opened 46 new sales roles this week. A new sales leader has often already started when this happens — worth a look.
+- ↗ CoStar Group closed 23 roles while still hiring (393 open): Account Executive, CoStar Data & Analytics – Ontario, California (Inland Empire), Director, Pre-Sales Engineering, Director, Product Management, Searcher Experience, LoopNet…. Likely filled.
+  [Job board (req closed)](https://careers.costargroup.com/careers)
+- ↗ Mews closed 6 roles while still hiring (30 open): GTM Operations Leader, Lead GTM Engineer, Senior GTM Engineer…. Likely filled.
+  [Job board (req closed)](https://www.mews.com/en/careers)
+- ↗ MRI Software closed 10 roles while still hiring (75 open): Client Support Manager (Operations Manager), Product Marketing Manager, Product Owner II…. Likely filled.
+  [Job board (req closed)](https://www.mrisoftware.com/careers)
+- ↗ Procore Technologies closed 13 roles while still hiring (108 open): Senior Product Manager, Scheduling, Staff Technical Program Manager, Security Engineering, Vice President, Partnerships…. Likely filled.
+  [Job board (req closed)](https://careers.procore.com/jobs/search)
+- ↗ RealPage closed 29 roles while still hiring (4 open): Customer Success Manager II, Director, Engineering — Smart Building, Head of GTM & Commercialization…. Likely filled.
+  [Job board (req closed)](https://www.realpage.com/careers)
+- ↗ Sun King closed 16 roles while still hiring (182 open): Associate Training Manager, Partnership (Bilingual), Head of Marketing - Western Africa, Operations Fulfilment Associate - Malawi…. Likely filled.
+  [Job board (req closed)](https://sunking.pinpointhq.com/)
+- ↗ Verkada closed 6 roles while still hiring (326 open): Global Sales Recruiter, Senior Backend Engineer, Growth, Staff Technical Recruiter - Product…. Likely filled.
+  [Job board (req closed)](https://job-boards.greenhouse.io/verkada)
+- ↗ Zillow Group closed 8 roles while still hiring (11 open): Senior Data Scientist, Senior HR Business Partner, Customer Fulfillment Engineering, Senior Product Marketing Specialist…. Likely filled.
+  [Job board (req closed)](https://www.zillow.com/careers)
+- ↗ ButterflyMX closed 4 roles while still hiring (5 open): Director of Information Technology…. Likely filled.
+  [Job board (req closed)](https://www.butterflymx.com/careers)
+- ↗ VTS closed 4 roles while still hiring (7 open): Data Solutions Analyst…. Likely filled.
+  [Job board (req closed)](https://www.vts.com/careers)
+- ↗ Convene closed 3 roles while still hiring (39 open): Director, Global Agency Partnerships (Meetings & Events), Inbound Sales Coordinator. Likely filled.
+  [Job board (req closed)](https://convene.com/careers)
+- ↗ CoStar Group opened 7 new data roles this week. A new data leader has often already started when this happens — worth a look.
   [Job board (req cluster)](https://careers.costargroup.com/careers)
+- ↗ DoorLoop opened 3 new gtm roles this week. A new gtm leader has often already started when this happens — worth a look.
+  [Job board (req cluster)](https://www.doorloop.com/careers)
+- ↗ Latch closed 3 roles while still hiring (3 open): Engineering - Firmware, Product. Likely filled.
+  [Job board (req closed)](https://www.latch.com/careers)
+- ↗ OpenSpace closed 3 roles while still hiring (7 open): Sales Operations Manager. Likely filled.
+  [Job board (req closed)](https://www.openspace.ai/careers/)
+- ↗ Steadily closed 3 roles while still hiring (28 open): Business Development Associate, Outbound Sales Agent, Principal Account Manager, Enterprise and Partnership. Likely filled.
+  [Job board (req closed)](https://www.steadily.com/careers)
+- ↗ Stegra (formerly H2 Green Steel) closed 3 roles while still hiring (17 open): Asset Development Manager, Commercial Legal Counsel, Rescue Officer. Likely filled.
+  [Job board (req closed)](https://career.stegra.com/jobs)
+- ↗ Verkada opened 3 new marketing roles this week. A new marketing leader has often already started when this happens — worth a look.
+  [Job board (req cluster)](https://job-boards.greenhouse.io/verkada)
+- ↗ Verkada opened 3 new sales roles this week. A new sales leader has often already started when this happens — worth a look.
+  [Job board (req cluster)](https://job-boards.greenhouse.io/verkada)
+- ↗ Yardi Systems closed 3 roles while still hiring (4 open): Associate Account Executive - SMB, Senior Security Analyst, Software Development Engineer I. Likely filled.
+  [Job board (req closed)](https://careers.yardi.com/openings/)
+- ↗ AMH (American Homes 4 Rent) closed 2 roles while still hiring (24 open): Security Engineer, Senior Security Engineer. Likely filled.
+  [Job board (req closed)](https://www.amh.com/careersearch)
+- ↗ Apartment List closed 2 roles while still hiring (11 open): Director of Partner Support, Senior Solutions Architect. Likely filled.
+  [Job board (req closed)](https://www.apartmentlist.com/careers)
+- ↗ AppFolio closed 2 roles while still hiring (34 open): Sr. Manager, Customer Success. Likely filled.
+  [Job board (req closed)](https://www.appfolio.com/company/careers)
+- ↗ Atlas Real Estate closed 2 roles while still hiring (10 open): Assistant Portfolio Manager - Denver, Bilingual Leasing Specialist. Likely filled.
+  [Job board (req closed)](https://realatlas.com/careers/#positions)
+- ↗ Auction.com closed 2 roles while still hiring (55 open): Associate Auction Coordinator (Lincoln, NE), Software Engineer. Likely filled.
+  [Job board (req closed)](https://www.auction.com/careers)
+- ↗ Blend Labs closed 2 roles while still hiring (8 open): Client Sales Executive - Named Accounts. Likely filled.
+  [Job board (req closed)](https://blend.com/careers)
+- ↗ Doma closed 2 roles while still hiring (4 open): IT Analyst ll, Recruiting Coordinator. Likely filled.
+  [Job board (req closed)](https://www.doma.com/careers)
+- ↗ Entrata closed 2 roles while still hiring (35 open): Product Education Manager. Likely filled.
+  [Job board (req closed)](https://www.entrata.com/careers)
+- ↗ Flyhomes closed 2 roles while still hiring (3 open): Director of Growth Marketing, Growth Marketing Manager. Likely filled.
+  [Job board (req closed)](https://flyhomes.com/jobs)
+- ↗ Habi closed 2 roles while still hiring (4 open): Coordinador De Agentes Inmobiliarios - Barranquilla, Mensajero Inmobiliario (Con Moto). Likely filled.
+  [Job board (req closed)](https://habicareers.tuhabi.mx/vacantes)
+- ↗ Loft closed 2 roles while still hiring (15 open): BDR | Outbound, Banco de Talentos | PCD. Likely filled.
+  [Job board (req closed)](https://loft.teamtailor.com/)
+- ↗ Maymont Homes closed 2 roles while still hiring (6 open): Field Maintenance Manager, Talent Acquisition Specialist. Likely filled.
+  [Job board (req closed)](https://brookfield.wd5.myworkdayjobs.com/maymonthomes)
+- ↗ PURE HomeRiver Group closed 2 roles while still hiring (2 open): Field Support Specialist - Santa Rosa, CA, Property Manager - Missoula, MT. Likely filled.
+  [Job board (req closed)](https://purehomeriver.com/company/careers/)
+- ↗ PURE HomeRiver Group closed 2 roles while still hiring (1 open): Operations Manager - Los Gatos, CA. Likely filled.
+  [Job board (req closed)](https://purehomeriver.com/company/careers/)
+- ↗ Renters Warehouse closed 2 roles while still hiring (5 open): Property Accounting Manager, Property Manager. Likely filled.
+  [Job board (req closed)](https://www.renterswarehouse.com/careers)
+- ↗ RentSpree closed 2 roles while still hiring (13 open): Senior Manager, Revenue Operations. Likely filled.
+  [Job board (req closed)](https://www.rentspree.com/careers)
+- ↗ TheGuarantors closed 2 roles while still hiring (19 open): Business Development Representative, Renters Insurance. Likely filled.
+  [Job board (req closed)](https://www.theguarantors.com/careers)
+- ↗ Alarm.com closed 1 role while still hiring (88 open): Sales Engineer - Northeast. Likely filled.
+  [Job board (req closed)](https://www.alarm.com/careers)
+- ↗ Arcadia closed 1 role while still hiring (22 open): Director, Customer Strategy. Likely filled.
+  [Job board (req closed)](https://ats.rippling.com/arcadiacareers/jobs)
+- ↗ Bilt Rewards closed 1 role while still hiring (31 open): Lead Solutions Engineer - Enterprise. Likely filled.
+  [Job board (req closed)](https://www.biltrewards.com/careers)
+- ↗ Compass closed 1 role while still hiring (51 open): WPO & Facilities Manager. Likely filled.
+  [Job board (req closed)](https://www.compass.com/careers)
+- ↗ Digible closed 1 role while still hiring (1 open): Group Product Manager. Likely filled.
+  [Job board (req closed)](https://www.digible.com/careers)
+- ↗ Doorstead closed 1 role while still hiring (19 open): Maintenance Coordinator. Likely filled.
+  [Job board (req closed)](https://jobs.doorstead.com/?_gl=1*1eutnse*_gcl_au*MTI1MTQ3NTIzMC4xNzkxMzE1NzYx*_ga*NTAwNTE0ODI1LjE3OTEzMTU3NjE.*_ga_3D97ER7HGT*czE3OTEzMTU3NjEkbzEkZzAkdDE3OTEzMTU3NjEkajYwJGwwJGgw)
+- ↗ Evernest closed 1 role while still hiring (11 open): Maintenance Technician & Property Inspector. Likely filled.
+  [Job board (req closed)](https://www.evernest.co/careers)
+- ↗ Flexe closed 1 role while still hiring (2 open): Director, Business Development. Likely filled.
+  [Job board (req closed)](https://job-boards.greenhouse.io/flexe)
+- ↗ Flock Homes closed 1 role while still hiring (5 open): VP of Engineering. Likely filled.
+  [Job board (req closed)](https://www.flockhomes.com/careers)
+- ↗ Funnel Leasing closed 1 role while still hiring (4 open): Associate Product Manager. Likely filled.
+  [Job board (req closed)](https://www.funnelleasing.com/careers)
+- ↗ ICON closed 1 role while still hiring (58 open): Construction Procurement Manager. Likely filled.
+  [Job board (req closed)](https://job-boards.greenhouse.io/iconcareers)
+- ↗ Industrious closed 1 role while still hiring (6 open): VP, Chief of Staff to the President. Likely filled.
+  [Job board (req closed)](https://www.industriousoffice.com/careers#open-positions)
+- ↗ Luxury Presence closed 1 role while still hiring (21 open): Mid-Market Account Executive. Likely filled.
+  [Job board (req closed)](https://www.luxurypresence.com/careers)
+- ↗ Material Bank closed 1 role while still hiring (10 open): Senior Legal Counsel. Likely filled.
+  [Job board (req closed)](https://careers.materialbank.com/careers)
+- ↗ Opendoor closed 1 role while still hiring (41 open): Operations Specialist. Likely filled.
+  [Job board (req closed)](https://www.opendoor.com/careers)
+- ↗ Progress Residential closed 1 role while still hiring (8 open): Senior Manager Finance. Likely filled.
+  [Job board (req closed)](https://jobs.rentprogress.com/jobs)
+- ↗ Quinn Residences closed 1 role while still hiring (2 open): Portfolio Manager. Likely filled.
+  [Job board (req closed)](https://live-quinn.com/job/)
+- ↗ ResMan closed 1 role while still hiring (6 open): Sales Development Representative. Likely filled.
+  [Job board (req closed)](https://myresman.com/careers)
+- ↗ SmartRent closed 1 role while still hiring (5 open): Vice President, Marketing. Likely filled.
+  [Job board (req closed)](https://smartrent.com/careers)
+- ↗ Snapdocs closed 1 role while still hiring (2 open): Customer Success Manager, Settlement & Notary. Likely filled.
+  [Job board (req closed)](https://www.snapdocs.com/careers)
+- ↗ Starwood Property Trust closed 1 role while still hiring (3 open): Hotel Asset Management Associate. Likely filled.
+  [Job board (req closed)](https://www.starwoodcapital.com/careers)
