@@ -1,0 +1,799 @@
+{
+  "run_date": "2026-12-20",
+  "settings": {
+    "enabled": true,
+    "window_days": 7,
+    "max_headcount": 100,
+    "max_items": 12,
+    "min_items": 6,
+    "roles_per_company": 1,
+    "cooldown_issues": 3,
+    "cooldown_exempt": [
+      "Second Nature"
+    ],
+    "us_only": true,
+    "note": "Founder-led hiring draft (jobsearch/founders.py). Separate from the Origins 'Now hiring' draft. A role posted at a company with headcount <= max_headcount (Evan 2026-10-20: 100, to include Series A) (or founder_led = TRUE) in leads/founders.csv counts as founder-led. enabled=false means `python -m jobsearch.founders` writes nothing unless --force; the Founder hiring workflow also checks the FOUNDER_HIRING repo variable. Cooldown ledger: data/founder_featured.json (separate from Origins')."
+  },
+  "items": [
+    {
+      "source": "weekly",
+      "company": "Rent Manager (LCS)",
+      "title": "Executive Assistant to the CTO",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&jobId=9202092496658_43&lang=en_US",
+      "location": "Cincinnati, OH",
+      "first_seen": "2026-12-14",
+      "ats": "adp",
+      "key": "adp:b156e713-5801-4c36-bb62-a62f3bc9844f:9202092496658_43",
+      "score": 12,
+      "s_fresh": 5,
+      "s_role": 5,
+      "s_size": 2,
+      "days_open": 6,
+      "role_group": "executive",
+      "eligible_because": "headcount 17 \u2264 100",
+      "headcount": "17",
+      "stage": "",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [
+        {
+          "title": "Sales Manager",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&jobId=9202091818264_83&lang=en_US"
+        },
+        {
+          "title": "Field Marketing Specialist",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&jobId=9202092496658_2&lang=en_US"
+        }
+      ],
+      "more_count": 2
+    },
+    {
+      "source": "vc-board",
+      "company": "Constrafor",
+      "domain": "",
+      "title": "Head of Credit Underwriting",
+      "url": "https://jobs.gem.com/constrafor/am9icG9zdDqczFMjZhCT7fiMtXmvsCCa",
+      "location": "New York, NY, USA",
+      "first_seen": "2026-12-17",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/constrafor/jobs/103202587-103202587-head-of-credit-underwriting",
+      "score": 11,
+      "s_fresh": 5,
+      "s_role": 5,
+      "s_size": 1,
+      "days_open": 3,
+      "role_group": "executive",
+      "eligible_because": "headcount 65 \u2264 100",
+      "headcount": "65",
+      "stage": "series_a",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [
+        {
+          "title": "Full Stack Engineer, Growth",
+          "url": "https://jobs.gem.com/constrafor/am9icG9zdDopUqCCbE4SSECFMHxYomt6"
+        },
+        {
+          "title": "Growth Marketing Lead",
+          "url": "https://jobs.gem.com/constrafor/am9icG9zdDolEBBSCqmscikopZ7GHj36"
+        },
+        {
+          "title": "Product Manager, Credit & Payments",
+          "url": "https://jobs.gem.com/constrafor/am9icG9zdDr6sPdvXlXtDLGBrddyX1R5"
+        }
+      ],
+      "more_count": 3
+    },
+    {
+      "source": "weekly",
+      "company": "Pirros",
+      "title": "Customer Success Manager",
+      "url": "https://www.ycombinator.com/companies/pirros/jobs/zCiDZ9e-customer-success-manager",
+      "location": "",
+      "first_seen": "2026-12-20",
+      "ats": "page",
+      "key": "page:pirros:/companies/pirros/jobs/zCiDZ9e-customer-success-manager",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 0,
+      "role_group": "gtm",
+      "eligible_because": "founder_led = TRUE",
+      "headcount": "44",
+      "stage": "",
+      "founder_name": "Ari Baranian; Peter Johann",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    },
+    {
+      "source": "vc-board",
+      "company": "Billee Technologies",
+      "domain": "",
+      "title": "Product Marketing Manager",
+      "url": "https://billee.applytojob.com/apply/xPwCsQuWHV/Product-Marketing-Manager",
+      "location": "Dallas, TX, USA",
+      "first_seen": "2026-12-16",
+      "ats": "getro:RET Ventures",
+      "key": "https://jobs.ret.vc/companies/billee-technologies/jobs/103129668-103129668-product-marketing-manager",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 4,
+      "role_group": "gtm",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "seed",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [
+        {
+          "title": "Technical Product Manager, Automation Rules",
+          "url": "https://billee.applytojob.com/apply/ER8jpHvpXF/Technical-Product-Manager-Automation-Rules"
+        }
+      ],
+      "more_count": 1
+    },
+    {
+      "source": "weekly",
+      "company": "Property Meld",
+      "title": "Business Development Representative",
+      "url": "https://careers.propertymeld.com/jobs/759348-business-development-representative",
+      "location": "",
+      "first_seen": "2026-12-15",
+      "ats": "generic",
+      "key": "generic:property-meld:https://careers.propertymeld.com/jobs/759348-business-development-representative",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 5,
+      "role_group": "gtm",
+      "eligible_because": "headcount 77 \u2264 100",
+      "headcount": "77",
+      "stage": "",
+      "founder_name": "Ray Hespen",
+      "founder_linkedin": "https://www.linkedin.com/in/rayhespen/",
+      "founder_x": "",
+      "more_roles": [
+        {
+          "title": "Customer Success Manager",
+          "url": "https://careers.propertymeld.com/jobs/759349-customer-success-manager"
+        }
+      ],
+      "more_count": 1
+    }
+  ],
+  "eligible_roles": [
+    {
+      "source": "weekly",
+      "company": "Rent Manager (LCS)",
+      "title": "Executive Assistant to the CTO",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&jobId=9202092496658_43&lang=en_US",
+      "location": "Cincinnati, OH",
+      "first_seen": "2026-12-14",
+      "ats": "adp",
+      "key": "adp:b156e713-5801-4c36-bb62-a62f3bc9844f:9202092496658_43",
+      "score": 12,
+      "s_fresh": 5,
+      "s_role": 5,
+      "s_size": 2,
+      "days_open": 6,
+      "role_group": "executive",
+      "eligible_because": "headcount 17 \u2264 100",
+      "headcount": "17",
+      "stage": "",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Constrafor",
+      "domain": "",
+      "title": "Head of Credit Underwriting",
+      "url": "https://jobs.gem.com/constrafor/am9icG9zdDqczFMjZhCT7fiMtXmvsCCa",
+      "location": "New York, NY, USA",
+      "first_seen": "2026-12-17",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/constrafor/jobs/103202587-103202587-head-of-credit-underwriting",
+      "score": 11,
+      "s_fresh": 5,
+      "s_role": 5,
+      "s_size": 1,
+      "days_open": 3,
+      "role_group": "executive",
+      "eligible_because": "headcount 65 \u2264 100",
+      "headcount": "65",
+      "stage": "series_a",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "weekly",
+      "company": "Pirros",
+      "title": "Customer Success Manager",
+      "url": "https://www.ycombinator.com/companies/pirros/jobs/zCiDZ9e-customer-success-manager",
+      "location": "",
+      "first_seen": "2026-12-20",
+      "ats": "page",
+      "key": "page:pirros:/companies/pirros/jobs/zCiDZ9e-customer-success-manager",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 0,
+      "role_group": "gtm",
+      "eligible_because": "founder_led = TRUE",
+      "headcount": "44",
+      "stage": "",
+      "founder_name": "Ari Baranian; Peter Johann",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Billee Technologies",
+      "domain": "",
+      "title": "Product Marketing Manager",
+      "url": "https://billee.applytojob.com/apply/xPwCsQuWHV/Product-Marketing-Manager",
+      "location": "Dallas, TX, USA",
+      "first_seen": "2026-12-16",
+      "ats": "getro:RET Ventures",
+      "key": "https://jobs.ret.vc/companies/billee-technologies/jobs/103129668-103129668-product-marketing-manager",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 4,
+      "role_group": "gtm",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "seed",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Billee Technologies",
+      "domain": "",
+      "title": "Technical Product Manager, Automation Rules",
+      "url": "https://billee.applytojob.com/apply/ER8jpHvpXF/Technical-Product-Manager-Automation-Rules",
+      "location": "Remote",
+      "first_seen": "2026-12-16",
+      "ats": "getro:RET Ventures",
+      "key": "https://jobs.ret.vc/companies/billee-technologies/jobs/103129670-103129670-technical-product-manager-automation-rules",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 4,
+      "role_group": "product_engineering",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "seed",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "weekly",
+      "company": "Rent Manager (LCS)",
+      "title": "Sales Manager",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&jobId=9202091818264_83&lang=en_US",
+      "location": "Cincinnati, OH",
+      "first_seen": "2026-12-16",
+      "ats": "adp",
+      "key": "adp:b156e713-5801-4c36-bb62-a62f3bc9844f:9202091818264_83",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 4,
+      "role_group": "gtm",
+      "eligible_because": "headcount 17 \u2264 100",
+      "headcount": "17",
+      "stage": "",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "weekly",
+      "company": "Rent Manager (LCS)",
+      "title": "Field Marketing Specialist",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&jobId=9202092496658_2&lang=en_US",
+      "location": "Cincinnati, OH",
+      "first_seen": "2026-12-14",
+      "ats": "adp",
+      "key": "adp:b156e713-5801-4c36-bb62-a62f3bc9844f:9202092496658_2",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 6,
+      "role_group": "gtm",
+      "eligible_because": "headcount 17 \u2264 100",
+      "headcount": "17",
+      "stage": "",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Constrafor",
+      "domain": "",
+      "title": "Full Stack Engineer, Growth",
+      "url": "https://jobs.gem.com/constrafor/am9icG9zdDopUqCCbE4SSECFMHxYomt6",
+      "location": "New York, NY, USA",
+      "first_seen": "2026-12-17",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/constrafor/jobs/103202588-103202588-full-stack-engineer-growth",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 3,
+      "role_group": "product_engineering",
+      "eligible_because": "headcount 65 \u2264 100",
+      "headcount": "65",
+      "stage": "series_a",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Constrafor",
+      "domain": "",
+      "title": "Growth Marketing Lead",
+      "url": "https://jobs.gem.com/constrafor/am9icG9zdDolEBBSCqmscikopZ7GHj36",
+      "location": "New York, NY, USA",
+      "first_seen": "2026-12-17",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/constrafor/jobs/103202589-103202589-growth-marketing-lead",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 3,
+      "role_group": "gtm",
+      "eligible_because": "headcount 65 \u2264 100",
+      "headcount": "65",
+      "stage": "series_a",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Constrafor",
+      "domain": "",
+      "title": "Product Manager, Credit & Payments",
+      "url": "https://jobs.gem.com/constrafor/am9icG9zdDr6sPdvXlXtDLGBrddyX1R5",
+      "location": "New York, NY, USA",
+      "first_seen": "2026-12-17",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/constrafor/jobs/103202590-103202590-product-manager-credit-payments",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 3,
+      "role_group": "product_engineering",
+      "eligible_because": "headcount 65 \u2264 100",
+      "headcount": "65",
+      "stage": "series_a",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "weekly",
+      "company": "Property Meld",
+      "title": "Business Development Representative",
+      "url": "https://careers.propertymeld.com/jobs/759348-business-development-representative",
+      "location": "",
+      "first_seen": "2026-12-15",
+      "ats": "generic",
+      "key": "generic:property-meld:https://careers.propertymeld.com/jobs/759348-business-development-representative",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 5,
+      "role_group": "gtm",
+      "eligible_because": "headcount 77 \u2264 100",
+      "headcount": "77",
+      "stage": "",
+      "founder_name": "Ray Hespen",
+      "founder_linkedin": "https://www.linkedin.com/in/rayhespen/",
+      "founder_x": ""
+    },
+    {
+      "source": "weekly",
+      "company": "Property Meld",
+      "title": "Customer Success Manager",
+      "url": "https://careers.propertymeld.com/jobs/759349-customer-success-manager",
+      "location": "",
+      "first_seen": "2026-12-15",
+      "ats": "generic",
+      "key": "generic:property-meld:https://careers.propertymeld.com/jobs/759349-customer-success-manager",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 5,
+      "role_group": "gtm",
+      "eligible_because": "headcount 77 \u2264 100",
+      "headcount": "77",
+      "stage": "",
+      "founder_name": "Ray Hespen",
+      "founder_linkedin": "https://www.linkedin.com/in/rayhespen/",
+      "founder_x": ""
+    }
+  ],
+  "needs_review": [
+    {
+      "company": "EquipmentShare",
+      "new_roles": 23,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "District Sales Manager",
+        "General Manager",
+        "General Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Verkada",
+      "new_roles": 22,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Enterprise Account Executive (San Francisco Bay Area)",
+        "Creative Producer",
+        "People Partner, Builders (EPD)"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Sun King",
+      "new_roles": 15,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Regional Business Manager, Kenya",
+        "Area Business Manager, Bohicon",
+        "Agent Welfare Associate"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Flex",
+      "new_roles": 12,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Executive",
+        "Senior Director, GTM Strategy & Operations",
+        "Senior Director, GTM Strategy & Operations"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Mews",
+      "new_roles": 12,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Manager, Lifecycle Marketing",
+        "Manager, Lifecycle Marketing",
+        "Growth Operations Lead"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Clutter",
+      "new_roles": 10,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Central Government Business Development Director",
+        "Customer Success Manager",
+        "Partner Marketing Manager - Sports Sponsorship"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Arcadia",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Fed Ramp Program Manager",
+        "Senior Data Analyst - Tariff Ops",
+        "Enterprise Account Manager"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Habi",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Ejecutivo Comercial Inmobiliario - Cali",
+        "L\u00edder De Ventas Inmobiliario - Medell\u00edn",
+        "L\u00edder De Ventas Inmobiliario - Barranquilla"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Jobber",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Brand Partner Manager, Creator Campaigns (12 month contract)",
+        "Senior Manager, Channel Partnerships and Franchises",
+        "Senior Security Software Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Progress Residential",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Sr. Software Engineer",
+        "Manager Software Engineering",
+        "Demand Generation Production Supervisor"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Stegra (formerly H2 Green Steel)",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Project Manager - Performance and Improvement",
+        "Document Controller",
+        "Project Engineer HMP"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Place",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "RPA Developer \u2013 Microsoft Power Automate (Remote/WFH)",
+        "Diligence Senior Business Development Manager",
+        "IT Support Specialist (Remote/WFH)"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "TaskEasy",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Mid Market Account Executive",
+        "Senior Product Marketing Manager",
+        "Senior Product-Led Growth Marketing Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Willow Wealth (formerly Yieldstreet)",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Associate, Investor Services",
+        "Director, Specialty Finance",
+        "Data Analyst"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "AMH (American Homes 4 Rent)",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Leasing Agent",
+        "Tenant Underwriting Processor"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "EliseAI",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Demand Generation Senior Associate, Healthcare",
+        "Marketing Specialist, Strategy"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Evernest",
+      "new_roles": 2,
+      "reason": "no headcount on file",
+      "sample_titles": [
+        "Temporary Contact Center Representative",
+        "Operations Manager"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "FlashParking",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Manager, Quality Engineering",
+        "Senior Quality Automation Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Inspectify",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Intermediate Full Stack Engineer (Ruby on Rails & React)",
+        "Senior Android Developer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Invitation Homes",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Leasing Specialist",
+        "Project Manager, Rehab & Turn"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Metropolis",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Customer Success Manager (AeroParker)",
+        "Senior Customer Success Manager (AeroParker)"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "OfficeRnD",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Customer Success & Onboarding Manager, APAC",
+        "Senior Full Stack Developer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Qualis Flow",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "HybridFull TimePermanentAccount Executive BostonOpening date:01/10/2026Apply Now",
+        "HybridFull TimePermanentRemoteLead Product Manager - RemoteOpening date:01/11/2026Apply Now"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Building Engines",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Reliability Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Figure",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Sales Development Representative"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Flexe",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Business Development Director"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Front Finance",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Infrastructure Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Juniper Square",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Finance Director, GTM"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Maymont Homes",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Leasing Ambassador"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Nesto",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Data Quality Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "OpenSpace",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Inside Sales Representative"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Path Robotics",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Platform Engineer- DevOps"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Redaptive",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Business Analytics Associate"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Snappt",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Engineering Manager, Integrations & Platform"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "V7",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Executive (Insurance)"
+      ],
+      "source": "vc-board"
+    }
+  ]
+}

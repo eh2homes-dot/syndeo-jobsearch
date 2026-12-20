@@ -1,0 +1,36 @@
+company,new_roles,source,reason,sample_titles
+EquipmentShare,23,vc-board,not in leads/founders.csv,District Sales Manager; General Manager; General Manager
+Verkada,22,weekly,not in leads/founders.csv,"Enterprise Account Executive (San Francisco Bay Area); Creative Producer; People Partner, Builders (EPD)"
+Sun King,15,weekly,not in leads/founders.csv,"Regional Business Manager, Kenya; Area Business Manager, Bohicon; Agent Welfare Associate"
+Flex,12,vc-board,not in leads/founders.csv,"Account Executive; Senior Director, GTM Strategy & Operations; Senior Director, GTM Strategy & Operations"
+Mews,12,weekly,not in leads/founders.csv,"Manager, Lifecycle Marketing; Manager, Lifecycle Marketing; Growth Operations Lead"
+Clutter,10,vc-board,not in leads/founders.csv,Central Government Business Development Director; Customer Success Manager; Partner Marketing Manager - Sports Sponsorship
+Arcadia,4,weekly,not in leads/founders.csv,Fed Ramp Program Manager; Senior Data Analyst - Tariff Ops; Enterprise Account Manager
+Habi,4,weekly,not in leads/founders.csv,Ejecutivo Comercial Inmobiliario - Cali; Líder De Ventas Inmobiliario - Medellín; Líder De Ventas Inmobiliario - Barranquilla
+Jobber,4,vc-board,not in leads/founders.csv,"Brand Partner Manager, Creator Campaigns (12 month contract); Senior Manager, Channel Partnerships and Franchises; Senior Security Software Engineer"
+Progress Residential,4,opco,not in leads/founders.csv,Sr. Software Engineer; Manager Software Engineering; Demand Generation Production Supervisor
+Stegra (formerly H2 Green Steel),4,weekly,not in leads/founders.csv,Project Manager - Performance and Improvement; Document Controller; Project Engineer HMP
+Place,3,weekly,not in leads/founders.csv,RPA Developer – Microsoft Power Automate (Remote/WFH); Diligence Senior Business Development Manager; IT Support Specialist (Remote/WFH)
+TaskEasy,3,vc-board,not in leads/founders.csv,Mid Market Account Executive; Senior Product Marketing Manager; Senior Product-Led Growth Marketing Manager
+Willow Wealth (formerly Yieldstreet),3,weekly,not in leads/founders.csv,"Associate, Investor Services; Director, Specialty Finance; Data Analyst"
+AMH (American Homes 4 Rent),2,opco,not in leads/founders.csv,Leasing Agent; Tenant Underwriting Processor
+EliseAI,2,vc-board,not in leads/founders.csv,"Demand Generation Senior Associate, Healthcare; Marketing Specialist, Strategy"
+Evernest,2,weekly,no headcount on file,Temporary Contact Center Representative; Operations Manager
+FlashParking,2,vc-board,not in leads/founders.csv,"Manager, Quality Engineering; Senior Quality Automation Engineer"
+Inspectify,2,vc-board,not in leads/founders.csv,Intermediate Full Stack Engineer (Ruby on Rails & React); Senior Android Developer
+Invitation Homes,2,opco,not in leads/founders.csv,"Leasing Specialist; Project Manager, Rehab & Turn"
+Metropolis,2,vc-board,not in leads/founders.csv,Senior Customer Success Manager (AeroParker); Senior Customer Success Manager (AeroParker)
+OfficeRnD,2,vc-board,not in leads/founders.csv,"Customer Success & Onboarding Manager, APAC; Senior Full Stack Developer"
+Qualis Flow,2,vc-board,not in leads/founders.csv,HybridFull TimePermanentAccount Executive BostonOpening date:01/10/2026Apply Now; HybridFull TimePermanentRemoteLead Product Manager - RemoteOpening date:01/11/2026Apply Now
+Building Engines,1,vc-board,not in leads/founders.csv,Reliability Engineer
+Figure,1,vc-board,not in leads/founders.csv,Sales Development Representative
+Flexe,1,weekly,not in leads/founders.csv,Business Development Director
+Front Finance,1,vc-board,not in leads/founders.csv,Infrastructure Engineer
+Juniper Square,1,vc-board,not in leads/founders.csv,"Finance Director, GTM"
+Maymont Homes,1,opco,not in leads/founders.csv,Leasing Ambassador
+Nesto,1,vc-board,not in leads/founders.csv,Senior Data Quality Engineer
+OpenSpace,1,weekly,not in leads/founders.csv,Inside Sales Representative
+Path Robotics,1,vc-board,not in leads/founders.csv,Senior Platform Engineer- DevOps
+Redaptive,1,weekly,not in leads/founders.csv,Business Analytics Associate
+Snappt,1,vc-board,not in leads/founders.csv,"Engineering Manager, Integrations & Platform"
+V7,1,vc-board,not in leads/founders.csv,Account Executive (Insurance)
