@@ -456,6 +456,14 @@
     "evidence": "greenhouse.io/embed/job_board/js?for=homeward",
     "slug": "homeward"
   },
+  "HouseCanary": {
+    "ats": "page",
+    "confidence": "page",
+    "detected_on": "2026-12-22",
+    "evidence": "the page says nothing is open (\"No current openings\")",
+    "slug": "housecanary",
+    "url": "https://www.housecanary.com/resources/careers"
+  },
   "ICON": {
     "ats": "greenhouse",
     "confidence": "link",
