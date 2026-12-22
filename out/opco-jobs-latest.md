@@ -1,12 +1,12 @@
-# Property operations job search — week of 2026-12-20
+# Property operations job search — week of 2026-12-22
 
-152 matching roles across 26 companies. 43 of 64 companies read from their Column D.
+160 matching roles across 26 companies. 43 of 64 companies read from their Column D.
 
 | Segment | Companies on the list | Hiring in scope | Matching roles | New | Closed |
 |---|---|---|---|---|---|
-| Scattered-site & SFR operators | 34 | 19 | 122 | 11 | 16 |
+| Scattered-site & SFR operators | 34 | 19 | 131 | 12 | 3 |
 | Multifamily & residential managers | 9 | 4 | 17 | 0 | 0 |
-| Other real estate (REITs, flex space, senior living) | 21 | 3 | 13 | 1 | 2 |
+| Other real estate (REITs, flex space, senior living) | 21 | 3 | 12 | 0 | 1 |
 
 Company list read from: **live Google Sheet (OpCo tab)**.
 
@@ -46,7 +46,7 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 
 - **BH Management Services** — the job board behind the Column D page didn't answer: workday:pretiumenterpriseservices (HTTP 429 rate limited (waited 15s))
 - **Greystar** — HTTP 429 rate limited (waited 15s)
-- **Main Street Renewal** — HTTP 429 rate limited (waited 15s)
+- **Maymont Homes** — HTTP 429 rate limited (waited 15s)
 - **Picerne Real Estate Group** — the Column D page doesn't load (HTTP 403 bot protection (Cloudflare); in a browser: the site refused the browser (HTTP 403))
 - **Tricon Residential** — HTTP 429 rate limited (waited 15s)
 - **WeWork** — HTTP 429 rate limited (waited 15s)
@@ -89,59 +89,42 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 
 ## New this week (12)
 
-### Scattered-site & SFR operators (11)
+### Scattered-site & SFR operators (12)
 
-- **AMH (American Homes 4 Rent)** · Leasing · [Leasing Agent](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Atlanta-GA/Leasing-Agent_JR102228) — Atlanta, GA
-- **AMH (American Homes 4 Rent)** · Asset Management & Investments · [Tenant Underwriting Processor](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Tenant-Underwriting-Processor_JR102518-1) — Las Vegas, NV
-- **Evernest Property Management** · Operations · [Operations Manager](https://jobs.lever.co/evernest/c47b1e62-b8ee-4b15-a1be-c985e31ca0be) — Birmingham, AL
-- **Invitation Homes** · Leasing · [Leasing Specialist](https://careers.invitationhomes.com/leasing-specialist/job/P1-7986279-0)
-- **Invitation Homes** · Maintenance, Turns & Construction · [Project Manager, Rehab & Turn](https://careers.invitationhomes.com/project-manager-rehab-turn/job/P1-7955656-0)
-- **Maymont Homes** · Leasing · [Leasing Ambassador](https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charlotte-North-Carolina/Leasing-Ambassador_R2054272) — Charlotte, North Carolina
-- **Mynd** · Property Management · [Property Manager](https://job-boards.greenhouse.io/roofstock/jobs/8992800002) — Dallas, Texas, United States
-- **Progress Residential** · Growth & Sales · [Demand Generation Production Supervisor](https://jobs.rentprogress.com/demand-generation-production-supervisor/job/78A86B1D8794439CF771EDDD7B52426E)
-- **Progress Residential** · Leasing · [Leasing Director](https://jobs.rentprogress.com/leasing-director/job/DF41269A0F33AEADDEA82D77F5C31334)
-- **Progress Residential** · Technology & Data · [Manager Software Engineering](https://jobs.rentprogress.com/manager-software-engineering/job/5AC6C3B86016437CD715E1A8BB687277)
-- **Progress Residential** · Technology & Data · [Sr. Software Engineer](https://jobs.rentprogress.com/sr-software-engineer/job/00A0C89BC8F1729C1C31BC79134BCC2A)
-
-### Other real estate (REITs, flex space, senior living) (1)
-
-- **Industrious** · Leadership · [VP, Chief of Staff](https://jobs.ashbyhq.com/industrious/9728f364-5e93-4c87-9e24-b4a85ac2eee9) — NYC - 12 E 49th St (Tower 49)
+- **AMH (American Homes 4 Rent)** · Leasing · [Leasing Agent](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Phoenix-AZ/Leasing-Agent_JR102104) — Phoenix, AZ
+- **AMH (American Homes 4 Rent)** · Technology & Data · [Security Engineer](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Security-Engineer_JR102309) — Las Vegas, NV
+- **AMH (American Homes 4 Rent)** · Technology & Data · [Senior Security Engineer](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Senior-Security-Engineer_JR102307) — Las Vegas, NV
+- **Invitation Homes** · Maintenance, Turns & Construction · [Project Manager Rehab & Turn(Vendor Management)](https://careers.invitationhomes.com/project-manager-rehab-turn-vendor-management/job/P1-7886447-0)
+- **Main Street Renewal** · Leasing · [Leasing Specialist](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Nashville-TN/Leasing-Specialist_R10975) — Nashville, TN
+- **Main Street Renewal** · Maintenance, Turns & Construction · [Senior Manager, Maintenance](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Phoenix-AZ/Senior-Manager--Maintenance_R10984) — Phoenix, AZ
+- **Progress Residential** · Maintenance, Turns & Construction · [Construction Manager](https://jobs.rentprogress.com/construction-manager/job/FE3693B8E6D1488464A2C9AD5B5FD557)
+- **Progress Residential** · Technology & Data · [Mobile App Developer](https://jobs.rentprogress.com/mobile-app-developer/job/F9124FAF86BCF7647B16BA92C15B2D3D)
+- **Progress Residential** · Operations · [Property Operations Lead](https://jobs.rentprogress.com/property-operations-lead/job/E569964F9F94CA1AD618C9AEF28B9D7E)
+- **Progress Residential** · Property Management · [Senior Director Resident Services (Contact Center AI Transformation) - Onsite](https://jobs.rentprogress.com/senior-director-resident-services-contact-center-ai-transformation-onsite/job/48212CF4106E5E9E9CC123608E36FAD2)
+- **Progress Residential** · Finance & Accounting · [Senior Manager Finance](https://jobs.rentprogress.com/senior-manager-finance/job/E87BAB083DBA7D66032B9791AF56FFD0)
+- **Progress Residential** · Technology & Data · [Website Engineer](https://jobs.rentprogress.com/website-engineer/job/DBEA92A3071D60F8BF452143315B0AA3)
 
 
-## Recently closed (18)
+## Recently closed (4)
 
 *Open last week, gone now — the "recently hired" signal. Closed usually means filled, but can mean pulled. Companies that failed this week are left out.*
 
-### Scattered-site & SFR operators (16)
+### Scattered-site & SFR operators (3)
 
-- **AMH (American Homes 4 Rent)** · Leasing Agent — 2 Locations
-- **AMH (American Homes 4 Rent)** · Leasing Agent — Phoenix, AZ
-- **AMH (American Homes 4 Rent)** · Security Engineer — Las Vegas, NV
-- **AMH (American Homes 4 Rent)** · Senior Security Engineer — Las Vegas, NV
-- **Atlas Real Estate** · Bilingual Leasing Specialist — Phoenix
-- **Flock Homes** · VP of Engineering — San Francisco or Denver
-- **Maymont Homes** · Field Maintenance Manager — Nashville, Tennessee
-- **Maymont Homes** · Field Maintenance Manager — Cincinnati, Ohio
-- **Maymont Homes** · Field Maintenance Manager — Indianapolis, Indiana
-- **Maymont Homes** · Talent Acquisition Specialist — Charleston, South Carolina
-- **PURE Homeriver Group** · Operations Manager - Los Gatos, CA — Los Gatos, CA
-- **PURE Homeriver Group** · Property Manager - Missoula, MT — Missoula, MT
-- **Progress Residential** · Senior Manager Finance
-- **Quinn Residences** · Portfolio Manager — Charlotte, NC
-- **Renters Warehouse** · Property Accounting Manager — Minneapolis, MN
-- **Renters Warehouse** · Property Manager — McLean, VA
+- **Evergreen Residential** · Sr. Manager, Construction — Dallas, TX
+- **Invitation Homes** · Project Manager Rehab & Turn
+- **Main Street Renewal** · Leasing Specialist — Nashville, TN
 
-### Other real estate (REITs, flex space, senior living) (2)
+### Other real estate (REITs, flex space, senior living) (1)
 
-- **Industrious** · VP, Chief of Staff to the President — NYC - 12 E 49th St (Tower 49)
-- **Starwood Property Trust** · Hotel Asset Management Associate — New York, New York
+- **Industrious** · General Manager, Italy — All Locations | All EMEA Locations | Italy | Milan
 
 
 ## All open roles
 
-### Scattered-site & SFR operators (122)
+### Scattered-site & SFR operators (131)
 
-#### AMH (American Homes 4 Rent) (28)
+#### AMH (American Homes 4 Rent) (31)
 - Asset Management & Investments · [Acquisitions and Dispositions Analyst](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Acquisitions-and-Dispositions-Analyst_JR102406) — Las Vegas, NV
 - Asset Management & Investments · [Development Analyst](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Charlotte-NC/Development-Analyst_JR102508) — Charlotte, NC
 - Asset Management & Investments · [Land Acquisition Analyst](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Phoenix-AZ/Land-Acquisition-Analyst_JR102227) — Phoenix, AZ
@@ -151,7 +134,7 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 - Leadership · [VP - Property Management West Region](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/VP---West-Region_JR101791) — 2 Locations
 - Growth & Sales · [Tax Accountant I, Sales and Use](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Calabasas-CA/Tax-Accountant-I--Sales-and-Use_JR102502) — Calabasas, CA
 - Growth & Sales · [Tax Accountant II, Sales & Use](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Calabasas-CA/Tax-Accountant-II--Sales---Use_JR102479) — Calabasas, CA
-- Leasing · [Leasing Agent](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Atlanta-GA/Leasing-Agent_JR102228) **(2 openings)** — 3 Locations, Atlanta, GA
+- Leasing · [Leasing Agent](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Phoenix-AZ/Leasing-Agent_JR102104) **(3 openings)** — 3 Locations, Atlanta, GA, Phoenix, AZ
 - Leasing · [Leasing Specialist](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Leasing-Specialist_JR102417) — Las Vegas, NV
 - Leasing · [Leasing Supervisor](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Leasing-Supervisor_JR102378-1) — Las Vegas, NV
 - Maintenance, Turns & Construction · [District Maintenance Manager](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Greensboro-NC/District-Maintenance-Manager_JR102494) **(2 openings)** — Greensboro, NC, Irving, TX
@@ -161,9 +144,11 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 - Maintenance, Turns & Construction · [Resident Maintenance Manager - Occupied Operations](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Phoenix-AZ/Resident-Maintenance-Manager_JR101602) — Phoenix, AZ
 - Property Management · [District Manager](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Charlotte-NC/District-Manager_JR102412) — Charlotte, NC
 - Technology & Data · [Applications Engineer - Identity](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Systems-Analyst-II_JR101770) — Las Vegas, NV
+- Technology & Data · [Security Engineer](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Security-Engineer_JR102309) — Las Vegas, NV
 - Technology & Data · [Senior Cloud Engineer](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Senior-Cloud-Engineer_JR102082) — 2 Locations
 - Technology & Data · [Senior Data Engineer](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Senior-Data-Engineer_JR102473) — 6 Locations
 - Technology & Data · [Senior Manager, Cloud Engineering](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Senior-Manager--Cloud-Engineering_JR102360) — Las Vegas, NV
+- Technology & Data · [Senior Security Engineer](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Senior-Security-Engineer_JR102307) — Las Vegas, NV
 - Technology & Data · [Software Engineer II](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Draper-UT/Software-Engineer-II_JR102447) — Draper, UT
 - Technology & Data · [Yardi Systems Engineer](https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/Applications-Manager-II_JR102384-1) — 2 Locations
 
@@ -177,10 +162,9 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 - Operations · [Director of Customer Experience](https://apply.workable.com/belong-6/j/CEFAE828D9/) — Buenos Aires, Buenos Aires, Argentina
 - Operations · [Operations Manager](https://apply.workable.com/belong-6/j/2A0393C9C5/) — Buenos Aires, Buenos Aires, Argentina
 
-#### Evergreen Residential (4)
+#### Evergreen Residential (3)
 - Asset Management & Investments · [Revenue Management Associate, Build-to-Rent Communities](https://evergreenresi.com/careers/openings/?gh_jid=4745954005) — New York, Ny
 - Leasing · [Leasing Agent (Atlanta, GA) - RE License Required](https://evergreenresi.com/careers/openings/?gh_jid=4763079005) — Atlanta, Georgia
-- Maintenance, Turns & Construction · [Sr. Manager, Construction](https://evergreenresi.com/careers/openings/?gh_jid=4744148005) — Dallas, TX
 - Technology & Data · [Director, IT Operations](https://evergreenresi.com/careers/openings/?gh_jid=4749549005) — Dallas, TX
 
 #### Evernest Property Management (8)
@@ -203,7 +187,7 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 - Leasing · [Leasing Manager](https://careers.invitationhomes.com/leasing-manager/job/P1-7936179-0)
 - Leasing · [Leasing Specialist](https://careers.invitationhomes.com/leasing-specialist/job/P1-7986279-0) **(4 openings)**
 - Maintenance, Turns & Construction · [Manager, Rehab & Turn](https://careers.invitationhomes.com/manager-rehab-turn/job/P1-7605360-0) **(2 openings)**
-- Maintenance, Turns & Construction · [Project Manager Rehab & Turn](https://careers.invitationhomes.com/project-manager-rehab-turn/job/P1-7886447-0)
+- Maintenance, Turns & Construction · [Project Manager Rehab & Turn(Vendor Management)](https://careers.invitationhomes.com/project-manager-rehab-turn-vendor-management/job/P1-7886447-0)
 - Maintenance, Turns & Construction · [Project Manager, Rehab & Turn](https://careers.invitationhomes.com/project-manager-rehab-turn/job/P1-7955656-0)
 - Maintenance, Turns & Construction · [Supervisor, Maintenance- $1,500 Sign On Bonus Included](https://careers.invitationhomes.com/supervisor-maintenance-1500-sign-on-bonus-included/job/P1-7677915-0)
 - Property Management · [Analyst II, Regional Desktop Support](https://careers.invitationhomes.com/analyst-ii-regional-desktop-support/job/P1-7886448-0)
@@ -212,14 +196,15 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 - Technology & Data · [Principal Product Manager](https://careers.invitationhomes.com/principal-product-manager/job/P1-7632705-0)
 - Technology & Data · [Software Engineer IV - Yardi - On-Site](https://careers.invitationhomes.com/software-engineer-iv-yardi-on-site/job/P1-7758505-0)
 
-#### Main Street Renewal (5) — *carried forward from 2026-12-06*
+#### Main Street Renewal (6)
 - Asset Management & Investments · [Analyst – Transactions Management](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/India/Analyst---Transactions-Management_R9150-1) — India
 - Leadership · [Vice President, Portfolio Strategy & Analytics](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Austin-TX-Frost-Tower/Vice-President--Portfolio-Strategy---Analytics_R10312) — Austin, TX (Frost Tower)
 - Leasing · [Leasing Agent](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Nashville-TN/Leasing-Agent_R10941) — Nashville, TN
-- Leasing · [Leasing Specialist](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Nashville-TN/Leasing-Specialist_R10942) — Nashville, TN
+- Leasing · [Leasing Specialist](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Nashville-TN/Leasing-Specialist_R10975) — Nashville, TN
+- Maintenance, Turns & Construction · [Senior Manager, Maintenance](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Phoenix-AZ/Senior-Manager--Maintenance_R10984) — Phoenix, AZ
 - Operations · [Director, Central Operations](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers/job/Phoenix-AZ/Director--Central-Operations_R10835) — 2 Locations
 
-#### Maymont Homes (6)
+#### Maymont Homes (6) — *carried forward from 2026-12-20*
 - Asset Management & Investments · [Director, Investment Research](https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charleston-South-Carolina/Director--Investment-Research_R2051632) — Charleston, South Carolina
 - Finance & Accounting · [Fund Accounting Supervisor](https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charleston-South-Carolina/Fund-Accounting-Supervisor_R2053923) — Charleston, South Carolina
 - Leasing · [Leasing Ambassador](https://brookfield.wd5.myworkdayjobs.com/maymonthomes/job/Charlotte-North-Carolina/Leasing-Ambassador_R2054272) — Charlotte, North Carolina
@@ -249,15 +234,21 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 - Leasing · [Leasing Agent](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d52252f7-9594-4db3-b2c3-bd73d8f571d5&ccId=1586553165248305_23331&jobId=9201807779553_10&lang=en_US) — Tampa, FL
 - Operations · [Senior Manager - Community Compliance](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d52252f7-9594-4db3-b2c3-bd73d8f571d5&ccId=1586553165248305_23331&jobId=9201789684690_1&lang=en_US) — Tampa, FL
 
-#### Progress Residential (8)
+#### Progress Residential (14)
+- Finance & Accounting · [Senior Manager Finance](https://jobs.rentprogress.com/senior-manager-finance/job/E87BAB083DBA7D66032B9791AF56FFD0)
 - Growth & Sales · [Demand Generation Production Supervisor](https://jobs.rentprogress.com/demand-generation-production-supervisor/job/78A86B1D8794439CF771EDDD7B52426E)
 - Leasing · [Leasing Director](https://jobs.rentprogress.com/leasing-director/job/DF41269A0F33AEADDEA82D77F5C31334)
+- Maintenance, Turns & Construction · [Construction Manager](https://jobs.rentprogress.com/construction-manager/job/FE3693B8E6D1488464A2C9AD5B5FD557)
 - Maintenance, Turns & Construction · [Maintenance Manager - Columbus OH](https://jobs.rentprogress.com/maintenance-manager-columbus-oh/job/9197914DB640BE6A93047D7E08DAD940)
 - Maintenance, Turns & Construction · [Maintenance Manager - St. Louis MO](https://jobs.rentprogress.com/maintenance-manager-st-louis-mo/job/00A4EBEE41920DF43DA4D61ED8FAF032)
+- Operations · [Property Operations Lead](https://jobs.rentprogress.com/property-operations-lead/job/E569964F9F94CA1AD618C9AEF28B9D7E)
 - Property Management · [Regional Safety & Security Partner](https://jobs.rentprogress.com/regional-safety-security-partner/job/87941CFDA089769A826AC5B10266AE26)
+- Property Management · [Senior Director Resident Services (Contact Center AI Transformation) - Onsite](https://jobs.rentprogress.com/senior-director-resident-services-contact-center-ai-transformation-onsite/job/48212CF4106E5E9E9CC123608E36FAD2)
 - Technology & Data · [Data Engineer](https://jobs.rentprogress.com/data-engineer/job/F0465BA8FFEB3F18BE27915C24A57DDE)
 - Technology & Data · [Manager Software Engineering](https://jobs.rentprogress.com/manager-software-engineering/job/5AC6C3B86016437CD715E1A8BB687277)
+- Technology & Data · [Mobile App Developer](https://jobs.rentprogress.com/mobile-app-developer/job/F9124FAF86BCF7647B16BA92C15B2D3D)
 - Technology & Data · [Sr. Software Engineer](https://jobs.rentprogress.com/sr-software-engineer/job/00A0C89BC8F1729C1C31BC79134BCC2A)
+- Technology & Data · [Website Engineer](https://jobs.rentprogress.com/website-engineer/job/DBEA92A3071D60F8BF452143315B0AA3)
 
 #### Quinn Residences (2)
 - Leasing · [Leasing Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e84a05b2-c751-4d20-9e0b-a6ad11149a48&ccId=9201292526264_3&jobId=9201634555519_1&lang=en_US) — Greenville, SC
@@ -307,13 +298,12 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 #### Veris Residential (2)
 - Operations · [Director Operations](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=28860e2c-1615-47c9-9444-c35ba9f7d7d1&ccId=19000101_000003&jobId=9201531875983_40&lang=en_US) **(2 openings)** — Roseland, NJ, West New York, NJ
 
-### Other real estate (REITs, flex space, senior living) (13)
+### Other real estate (REITs, flex space, senior living) (12)
 
-#### Industrious (6)
+#### Industrious (5)
 - Asset Management & Investments · [Pricing Analyst](https://jobs.ashbyhq.com/industrious/a7442df0-ff2a-4590-bcb7-b51d10d8f9dc) — New York City
 - Leadership · [General Manager](https://jobs.ashbyhq.com/industrious/dfde070e-d2c9-4d0e-8da2-d4cf8641b906) — Atlanta - 675 Ponce de Leon Ave NE (Ponce City Market)
 - Leadership · [General Manager - NYC](https://jobs.ashbyhq.com/industrious/05b78f49-e2f3-477e-95a5-0dfc826f8e67) — New York City
-- Leadership · [General Manager, Italy](https://jobs.ashbyhq.com/industrious/95bdb392-4cbf-40f9-9b88-cd90c45d6d68) — All Locations | All EMEA Locations | Italy | Milan
 - Leadership · [Head of Real Estate Transaction Management & Strategy](https://jobs.ashbyhq.com/industrious/1ea5d48c-e262-40cf-be6d-665b58fe3402) — NYC - 12 E 49th St (Tower 49)
 - Leadership · [VP, Chief of Staff](https://jobs.ashbyhq.com/industrious/9728f364-5e93-4c87-9e24-b4a85ac2eee9) — NYC - 12 E 49th St (Tower 49)
 
@@ -331,25 +321,25 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 
 | Company | Segment | Column D | System | Status | Roles (all / matching) | Note |
 |---|---|---|---|---|---|---|
-| AMH (American Homes 4 Rent) | Scattered-site & SFR operators | [www.amh.com/careersearch](https://www.amh.com/careersearch) | page | ok | 76 / 28 | read from the job board this page embeds (workday: amh: https://amh.wd12.myworkdayjobs.com/External_Careers) |
+| AMH (American Homes 4 Rent) | Scattered-site & SFR operators | [www.amh.com/careersearch](https://www.amh.com/careersearch) | page | ok | 81 / 31 | read from the job board this page embeds (workday: amh: https://amh.wd12.myworkdayjobs.com/External_Careers) |
 | Alexander & Baldwin | Other real estate (REITs, flex space, senior living) | [jobs.dayforcehcm.com/abhi/CANDIDATEPORTAL](https://jobs.dayforcehcm.com/abhi/CANDIDATEPORTAL) | dayforce | ok | 2 / 0 |  |
 | Atlas Real Estate | Scattered-site & SFR operators | [realatlas.com/careers/#positions](https://realatlas.com/careers/#positions) | page | ok | 18 / 6 | read from the job board this page loads its jobs from (paylocity: 5e5fc082-a90b-4d93-8b73-46f77d40e081: https://recruiting.paylocity.com/recruiting/jobs/All/5e5fc082-a90b-4d93-8b73-46f77d40e081) |
-| Belong | Scattered-site & SFR operators | [apply.workable.com/belong-6](https://apply.workable.com/belong-6) | workable | ok | 5 / 3 |  |
-| Doorstead | Scattered-site & SFR operators | [jobs.doorstead.com/?_gl=1*1eutnse*_gcl_au*MTI](https://jobs.doorstead.com/?_gl=1*1eutnse*_gcl_au*MTI1MTQ3NTIzMC4xNzkxMzE1NzYx*_ga*NTAwNTE0ODI1LjE3OTEzMTU3NjE.*_ga_3D97ER7HGT*czE3OTEzMTU3NjEkbzEkZzAkdDE3OTEzMTU3NjEkajYwJGwwJGgw) | page | ok | 77 / 0 | read from the job board this page loads its jobs from (breezy: jobs.doorstead.com: https://jobs.doorstead.com) |
+| Belong | Scattered-site & SFR operators | [apply.workable.com/belong-6](https://apply.workable.com/belong-6) | workable | ok | 6 / 3 |  |
+| Doorstead | Scattered-site & SFR operators | [jobs.doorstead.com/?_gl=1*1eutnse*_gcl_au*MTI](https://jobs.doorstead.com/?_gl=1*1eutnse*_gcl_au*MTI1MTQ3NTIzMC4xNzkxMzE1NzYx*_ga*NTAwNTE0ODI1LjE3OTEzMTU3NjE.*_ga_3D97ER7HGT*czE3OTEzMTU3NjEkbzEkZzAkdDE3OTEzMTU3NjEkajYwJGwwJGgw) | page | ok | 78 / 0 | read from the job board this page loads its jobs from (breezy: jobs.doorstead.com: https://jobs.doorstead.com) |
 | EPR Properties | Other real estate (REITs, flex space, senior living) | [eprproperties.bamboohr.com/careers](https://eprproperties.bamboohr.com/careers) | bamboohr | ok | 1 / 0 |  |
 | EastGroup Properties | Other real estate (REITs, flex space, senior living) | [phx.us-west.paycomonline.net/v4/ats/web.php/p](https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/FF95F1D079994D46C22FCB801D0A2C8F/career-page) | paycom | ok | 2 / 0 | read by opening the paycom job board in a browser |
-| Evergreen Residential | Scattered-site & SFR operators | [evergreenresi.com/careers/openings/](https://evergreenresi.com/careers/openings/) | page | ok | 19 / 4 | read from the job board this page embeds (greenhouse: evergreenresidentialemployeeservicescorp: https://job-boards.greenhouse.io/evergreenresidentialemployeeservicescorp) |
-| Evernest Property Management | Scattered-site & SFR operators | [www.evernest.co/careers](https://www.evernest.co/careers) | page | ok | 16 / 8 | read from the job board this page loads its jobs from (lever: evernest: https://jobs.lever.co/evernest) |
+| Evergreen Residential | Scattered-site & SFR operators | [evergreenresi.com/careers/openings/](https://evergreenresi.com/careers/openings/) | page | ok | 15 / 3 | read from the job board this page embeds (greenhouse: evergreenresidentialemployeeservicescorp: https://job-boards.greenhouse.io/evergreenresidentialemployeeservicescorp) |
+| Evernest Property Management | Scattered-site & SFR operators | [www.evernest.co/careers](https://www.evernest.co/careers) | page | ok | 15 / 8 | read from the job board this page loads its jobs from (lever: evernest: https://jobs.lever.co/evernest) |
 | Flock Homes | Scattered-site & SFR operators | [www.flockhomes.com/careers](https://www.flockhomes.com/careers) | page | ok | 5 / 3 | read from the job board this page loads its jobs from (greenhouse: flockhomes: https://job-boards.greenhouse.io/flockhomes) |
-| Highwoods Properties | Other real estate (REITs, flex space, senior living) | [www.highwoods.com/careers](https://www.highwoods.com/careers) | page | ok | 6 / 0 | read from the job board this page links to (ukg: HIG1001HIW: https://recruiting.ultipro.com/HIG1001HIW/JobBoard/cf2a3a89-ceb7-4bb7-aa13-3167c6417621/) |
+| Highwoods Properties | Other real estate (REITs, flex space, senior living) | [www.highwoods.com/careers](https://www.highwoods.com/careers) | page | ok | 5 / 0 | read from the job board this page links to (ukg: HIG1001HIW: https://recruiting.ultipro.com/HIG1001HIW/JobBoard/cf2a3a89-ceb7-4bb7-aa13-3167c6417621/) |
 | Home365 | Scattered-site & SFR operators | [home365.bamboohr.com/careers](https://home365.bamboohr.com/careers) | bamboohr | ok | 11 / 1 |  |
-| Industrious | Other real estate (REITs, flex space, senior living) | [www.industriousoffice.com/careers#open-positi](https://www.industriousoffice.com/careers#open-positions) | page | ok | 85 / 6 | read from the job board this page loads its jobs from (ashby: industrious: https://jobs.ashbyhq.com/industrious) |
-| Invitation Homes | Scattered-site & SFR operators | [careers.invitationhomes.com/jobs](https://careers.invitationhomes.com/jobs) | page | ok | 45 / 15 | read from the jobs listed on the page (5 pages) |
-| Kasa Living | Other real estate (REITs, flex space, senior living) | [kasa.com/careers](https://kasa.com/careers) | page | ok | 23 / 4 | read from the job board this page uses (greenhouse: kasa: https://job-boards.greenhouse.io/kasa) |
-| Kite Realty Group Trust | Other real estate (REITs, flex space, senior living) | [www.paycomonline.net/v4/ats/web.php/jobs?clie](https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=830A4F280E9131389F42C8C69858D6F6) | paycom-classic | ok | 4 / 0 | read by opening the paycom-classic job board in a browser |
+| Industrious | Other real estate (REITs, flex space, senior living) | [www.industriousoffice.com/careers#open-positi](https://www.industriousoffice.com/careers#open-positions) | page | ok | 85 / 5 | read from the job board this page loads its jobs from (ashby: industrious: https://jobs.ashbyhq.com/industrious) |
+| Invitation Homes | Scattered-site & SFR operators | [careers.invitationhomes.com/jobs](https://careers.invitationhomes.com/jobs) | page | ok | 48 / 15 | read from the jobs listed on the page (5 pages) |
+| Kasa Living | Other real estate (REITs, flex space, senior living) | [kasa.com/careers](https://kasa.com/careers) | page | ok | 24 / 4 | read from the job board this page uses (greenhouse: kasa: https://job-boards.greenhouse.io/kasa) |
+| Kite Realty Group Trust | Other real estate (REITs, flex space, senior living) | [www.paycomonline.net/v4/ats/web.php/jobs?clie](https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=830A4F280E9131389F42C8C69858D6F6) | paycom-classic | ok | 5 / 0 | read by opening the paycom-classic job board in a browser |
 | Lamar Advertising Company | Other real estate (REITs, flex space, senior living) | [recruiting2.ultipro.com/LAM1000LAC/JobBoard/8](https://recruiting2.ultipro.com/LAM1000LAC/JobBoard/82898216-ca7a-4621-b01b-bf3410c919b2/?q=&o=postedDateDesc) | ukg | ok | 76 / 0 |  |
+| Main Street Renewal | Scattered-site & SFR operators | [amherstgroup.wd1.myworkdayjobs.com/Amherst_Ho](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers) | workday | ok | 44 / 6 |  |
 | Marketplace Homes | Other real estate (REITs, flex space, senior living) | [marketplacehomes.com/about-us/careers/](https://marketplacehomes.com/about-us/careers/) | page | ok | 4 / 0 | read from the job board this page links to (adp: ce8f5304-a6bc-4311-9d11-81957fd055b5: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ce8f5304-a6bc-4311-9d11-81957fd055b5&ccId=9202172905852_2) |
-| Maymont Homes | Scattered-site & SFR operators | [brookfield.wd5.myworkdayjobs.com/maymonthomes](https://brookfield.wd5.myworkdayjobs.com/maymonthomes) | workday | ok | 28 / 6 |  |
 | Mynd | Scattered-site & SFR operators | [www.mynd.co/talent-and-culture](https://www.mynd.co/talent-and-culture) | page | ok | 13 / 4 | the link now redirects to www.roofstock.com - worth updating; read from the job board this page links to (greenhouse: roofstock: https://job-boards.greenhouse.io/roofstock) |
 | Northpoint Asset Manamgement | Scattered-site & SFR operators | [ats.rippling.com/northpoint-asset-management/](https://ats.rippling.com/northpoint-asset-management/jobs) | rippling | ok | 0 / 0 |  |
 | Oakbrook Corporation | Multifamily & residential managers | [oakbrookcorp.isolvedhire.com/jobs/](https://oakbrookcorp.isolvedhire.com/jobs/) | isolved | ok | 15 / 0 | read by opening the isolved job board in a browser |
@@ -358,19 +348,19 @@ Company list read from: **live Google Sheet (OpCo tab)**.
 | PURE Homeriver Group | Scattered-site & SFR operators | [purehomeriver.com/company/careers/](https://purehomeriver.com/company/careers/) | page | ok | 2 / 1 | read from the job board this page links to (adp: eea42ed6-3dcf-47f3-b99b-29a304948b2b: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eea42ed6-3dcf-47f3-b99b-29a304948b2b&ccId=9200441095595_2) |
 | Pacific Oak Residential (now Second Avenue) | Scattered-site & SFR operators | [www.secondavenue.com/careers](https://www.secondavenue.com/careers) | page | ok | 7 / 2 | read from the job board this page links to (adp: d52252f7-9594-4db3-b2c3-bd73d8f571d5: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d52252f7-9594-4db3-b2c3-bd73d8f571d5&ccId=1586553165248305_23331) |
 | Pretium Partners | Scattered-site & SFR operators | [pretium.com/careers/](https://pretium.com/careers/) | page | ok | 1 / 0 | read from the job board this page links to (greenhouse: pretiumpartnersllc: https://job-boards.greenhouse.io/pretiumpartnersllc) |
-| Progress Residential | Scattered-site & SFR operators | [jobs.rentprogress.com/jobs](https://jobs.rentprogress.com/jobs) | page | ok | 48 / 8 | read from the jobs listed on the page (5 pages) |
+| Progress Residential | Scattered-site & SFR operators | [jobs.rentprogress.com/jobs](https://jobs.rentprogress.com/jobs) | page | ok | 57 / 14 | read from the jobs listed on the page (6 pages) |
 | Quinn Residences | Scattered-site & SFR operators | [live-quinn.com/job/](https://live-quinn.com/job/) | page | ok | 4 / 2 | read from the job board this page loads its jobs from (adp: e84a05b2-c751-4d20-9e0b-a6ad11149a48: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e84a05b2-c751-4d20-9e0b-a6ad11149a48&ccId=9201292526264_3) |
 | Real Property Management | Scattered-site & SFR operators | [jobs.realpropertymgt.com/jobs](https://jobs.realpropertymgt.com/jobs) | page | ok | 32 / 7 | read from the jobs listed on the page (4 pages) |
 | Real Property Management Express (Sioux Falls) | Other real estate (REITs, flex space, senior living) | [expressrpm.com/careers-2/](https://expressrpm.com/careers-2/) | page | ok | 10 / 0 | read from the jobs the page shows in a browser |
 | Redstone | Multifamily & residential managers | [www.redstonevt.com/careers](https://www.redstonevt.com/careers) | page | ok | 2 / 0 | the link now redirects to recruiting.paylocity.com - worth updating; read from the job board this page loads its jobs from (paylocity: 48034f13-35cd-42bc-a80e-1480b6ae5d26: https://recruiting.paylocity.com/recruiting/jobs/All/48034f13-35cd-42bc-a80e-1480b6ae5d26) |
-| Renters Warehouse | Scattered-site & SFR operators | [www.renterswarehouse.com/careers](https://www.renterswarehouse.com/careers) | page | ok | 5 / 3 | read from the job board this page uses (adp: 0b4acaac-5cd6-4597-9e3b-0cc4e2eba1da: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b4acaac-5cd6-4597-9e3b-0cc4e2eba1da) |
+| Renters Warehouse | Scattered-site & SFR operators | [www.renterswarehouse.com/careers](https://www.renterswarehouse.com/careers) | page | ok | 4 / 3 | read from the job board this page uses (adp: 0b4acaac-5cd6-4597-9e3b-0cc4e2eba1da: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b4acaac-5cd6-4597-9e3b-0cc4e2eba1da) |
 | Starwood Property Trust | Other real estate (REITs, flex space, senior living) | [www.starwoodcapital.com/careers](https://www.starwoodcapital.com/careers) | page | ok | 4 / 3 | read from the job board this page loads its jobs from (jobvite: starwoodcapitalgroup: https://jobs.jobvite.com/starwoodcapitalgroup/jobs); found by following the page's link to its full list (https://www.starwoodcapital.com/careers/open-positions/) |
 | The Lund Company | Multifamily & residential managers | [lundco.com/join-our-team/](https://lundco.com/join-our-team/) | page | ok | 4 / 1 | read from the jobs the page shows in a browser |
-| Uniti Group | Other real estate (REITs, flex space, senior living) | [careers.uniti.com/](https://careers.uniti.com/) | page | ok | 149 / 0 | read from the jobs the page shows in a browser (11 pages of results) |
-| Veris Residential | Multifamily & residential managers | [www.rhoresidential.com/careers/#careers-posit](https://www.rhoresidential.com/careers/#careers-positions) | page | ok | 20 / 2 | read from the job board this page loads its jobs from (adp: 28860e2c-1615-47c9-9444-c35ba9f7d7d1: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=28860e2c-1615-47c9-9444-c35ba9f7d7d1&ccId=19000101_000003) |
+| Uniti Group | Other real estate (REITs, flex space, senior living) | [careers.uniti.com/](https://careers.uniti.com/) | page | ok | 148 / 0 | read from the jobs the page shows in a browser (11 pages of results) |
+| Veris Residential | Multifamily & residential managers | [www.rhoresidential.com/careers/#careers-posit](https://www.rhoresidential.com/careers/#careers-positions) | page | ok | 19 / 2 | read from the job board this page loads its jobs from (adp: 28860e2c-1615-47c9-9444-c35ba9f7d7d1: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=28860e2c-1615-47c9-9444-c35ba9f7d7d1&ccId=19000101_000003) |
 | BH Management Services | Multifamily & residential managers | [livebh.com/careers/job-search/](https://livebh.com/careers/job-search/) | page | stale | 127 / 3 | the job board behind the Column D page didn't answer: workday:pretiumenterpriseservices (HTTP 429 rate limited (waited 15s)) |
 | Greystar | Multifamily & residential managers | [greystar.wd1.myworkdayjobs.com/External](https://greystar.wd1.myworkdayjobs.com/External) | workday | stale | 1326 / 11 | HTTP 429 rate limited (waited 15s) |
-| Main Street Renewal | Scattered-site & SFR operators | [amherstgroup.wd1.myworkdayjobs.com/Amherst_Ho](https://amherstgroup.wd1.myworkdayjobs.com/Amherst_Holdings_Careers) | workday | stale | 43 / 5 | HTTP 429 rate limited (waited 15s) |
+| Maymont Homes | Scattered-site & SFR operators | [brookfield.wd5.myworkdayjobs.com/maymonthomes](https://brookfield.wd5.myworkdayjobs.com/maymonthomes) | workday | stale | 28 / 6 | HTTP 429 rate limited (waited 15s) |
 | Picerne Real Estate Group | Multifamily & residential managers | [www.picerne.com/careers](https://www.picerne.com/careers) | page | stale | 35 / 0 | the Column D page doesn't load (HTTP 403 bot protection (Cloudflare); in a browser: the site refused the browser (HTTP 403)) |
 | Tricon Residential | Scattered-site & SFR operators | [tricon.wd3.myworkdayjobs.com/tricon](https://tricon.wd3.myworkdayjobs.com/tricon) | workday | stale | 16 / 7 | HTTP 429 rate limited (waited 15s) |
 | WeWork | Other real estate (REITs, flex space, senior living) | [wework.wd1.myworkdayjobs.com/WeWork](https://wework.wd1.myworkdayjobs.com/WeWork) | workday | stale | 74 / 0 | HTTP 429 rate limited (waited 15s) |
