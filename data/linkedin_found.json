@@ -1103,7 +1103,7 @@
     "company": "Harbert Management Corporation",
     "website": "https://www.harbert.net/",
     "careers_url": "https://www.harbert.net/about-us/careers",
-    "checked": "2026-11-24",
+    "checked": "2026-12-22",
     "url": "https://www.linkedin.com/company/harbert-management-corporation/",
     "kind": "company",
     "found_on": "homepage footer",
@@ -2475,17 +2475,14 @@
     "company": "ResiHome",
     "website": "https://resihome.com/",
     "careers_url": "",
-    "checked": "2026-11-24",
+    "checked": "2026-12-22",
     "url": "https://www.linkedin.com/company/resihome/",
     "kind": "company",
     "found_on": "homepage (in the page code, not a visible link)",
     "page": "https://resihome.com/",
-    "others": [
-      "https://www.linkedin.com/company/brian-properties-inc/"
-    ],
+    "others": [],
     "checks": [
-      "found in the page code, not a visible link",
-      "the site also links to https://www.linkedin.com/company/brian-properties-inc/"
+      "found in the page code, not a visible link"
     ],
     "error": "",
     "first_found": "2026-11-24"
