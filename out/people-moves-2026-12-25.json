@@ -1,0 +1,36 @@
+{
+  "run_date": "2026-12-25",
+  "count": 2,
+  "moves": [
+    {
+      "company": "Point",
+      "source": "SEC Form D",
+      "confidence": "probable",
+      "kind": "funding",
+      "category": "company",
+      "person": null,
+      "title": null,
+      "previous_title": null,
+      "summary": "**Point Olema U.S. Concentrated Public Equity Portfolio, L.P.** filed a Form D (amendment) \u2014 raised $72.2M [Pooled Investment Fund]. Similar name to **Point** and the same state; check it is theirs before using it.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1827450/000110465926140249/",
+      "observed": "2026-12-25",
+      "published": "20261223",
+      "score": 5
+    },
+    {
+      "company": "CoStar Group",
+      "source": "Job board (req cluster)",
+      "confidence": "inferred",
+      "kind": "arrival",
+      "category": "people",
+      "person": null,
+      "title": null,
+      "previous_title": null,
+      "summary": "CoStar Group opened 11 new sales roles this week. A new sales leader has often already started when this happens \u2014 worth a look.",
+      "url": "https://careers.costargroup.com/careers",
+      "observed": "2026-12-25",
+      "published": null,
+      "score": 18
+    }
+  ]
+}
