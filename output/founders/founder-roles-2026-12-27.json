@@ -1,0 +1,464 @@
+{
+  "run_date": "2026-12-27",
+  "settings": {
+    "enabled": true,
+    "window_days": 7,
+    "max_headcount": 100,
+    "max_items": 12,
+    "min_items": 6,
+    "roles_per_company": 1,
+    "cooldown_issues": 3,
+    "cooldown_exempt": [
+      "Second Nature"
+    ],
+    "us_only": true,
+    "note": "Founder-led hiring draft (jobsearch/founders.py). Separate from the Origins 'Now hiring' draft. A role posted at a company with headcount <= max_headcount (Evan 2026-10-20: 100, to include Series A) (or founder_led = TRUE) in leads/founders.csv counts as founder-led. enabled=false means `python -m jobsearch.founders` writes nothing unless --force; the Founder hiring workflow also checks the FOUNDER_HIRING repo variable. Cooldown ledger: data/founder_featured.json (separate from Origins')."
+  },
+  "items": [
+    {
+      "source": "weekly",
+      "company": "Orange Charger",
+      "title": "Account Executive",
+      "url": "https://www.orangecharger.com/careers/account-executive",
+      "location": "Remote / Menlo Park, CA",
+      "first_seen": "2026-12-22",
+      "ats": "page",
+      "key": "page:orange-charger:/careers/account-executive",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 5,
+      "role_group": "gtm",
+      "eligible_because": "headcount 31 \u2264 100",
+      "headcount": "31",
+      "stage": "",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    },
+    {
+      "source": "vc-board",
+      "company": "PredictAP",
+      "domain": "",
+      "title": "Business Development Representative",
+      "url": "https://resources.predictap.com/predictap-business-development-representative",
+      "location": "",
+      "first_seen": "2026-12-22",
+      "ats": "getro:RET Ventures",
+      "key": "https://jobs.ret.vc/companies/predictap/jobs/103777333-103777333-business-development-representative",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 5,
+      "role_group": "gtm",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "series_unknown",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    },
+    {
+      "source": "vc-board",
+      "company": "Brimstone",
+      "domain": "",
+      "title": "Lead EIC Design Engineer",
+      "url": "https://jobs.ashbyhq.com/brimstone/49a8e78c-2fa7-4b8b-92a9-e9dbf603e8fc",
+      "location": "Reno, NV, USA",
+      "first_seen": "2026-12-22",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/brimstone-2/jobs/103764233-103764233-lead-eic-design-engineer",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 5,
+      "role_group": "product_engineering",
+      "eligible_because": "headcount 65 \u2264 100",
+      "headcount": "65",
+      "stage": "undisclosed",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    },
+    {
+      "source": "vc-board",
+      "company": "Applause",
+      "domain": "",
+      "title": "Outbound Sales Development Representative (MX/PK)",
+      "url": "https://pk.linkedin.com/jobs/view/outbound-sales-development-representative-mx-pk-at-applause-4502947778",
+      "location": "Pakistan",
+      "first_seen": "2026-12-21",
+      "ats": "getro:RET Ventures",
+      "key": "https://jobs.ret.vc/companies/applause-2-d390f4a5-ef5b-4388-bb1b-a7969e960183/jobs/103626681-103626681-outbound-sales-development-representative-mx-pk",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 6,
+      "role_group": "gtm",
+      "eligible_because": "headcount 89 \u2264 100",
+      "headcount": "89",
+      "stage": "series_unknown",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": "",
+      "more_roles": [],
+      "more_count": 0
+    }
+  ],
+  "eligible_roles": [
+    {
+      "source": "weekly",
+      "company": "Orange Charger",
+      "title": "Account Executive",
+      "url": "https://www.orangecharger.com/careers/account-executive",
+      "location": "Remote / Menlo Park, CA",
+      "first_seen": "2026-12-22",
+      "ats": "page",
+      "key": "page:orange-charger:/careers/account-executive",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 5,
+      "role_group": "gtm",
+      "eligible_because": "headcount 31 \u2264 100",
+      "headcount": "31",
+      "stage": "",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "PredictAP",
+      "domain": "",
+      "title": "Business Development Representative",
+      "url": "https://resources.predictap.com/predictap-business-development-representative",
+      "location": "",
+      "first_seen": "2026-12-22",
+      "ats": "getro:RET Ventures",
+      "key": "https://jobs.ret.vc/companies/predictap/jobs/103777333-103777333-business-development-representative",
+      "score": 9,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 2,
+      "days_open": 5,
+      "role_group": "gtm",
+      "eligible_because": "headcount 50 \u2264 100",
+      "headcount": "50",
+      "stage": "series_unknown",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Brimstone",
+      "domain": "",
+      "title": "Lead EIC Design Engineer",
+      "url": "https://jobs.ashbyhq.com/brimstone/49a8e78c-2fa7-4b8b-92a9-e9dbf603e8fc",
+      "location": "Reno, NV, USA",
+      "first_seen": "2026-12-22",
+      "ats": "getro:Fifth Wall",
+      "key": "https://jobs.fifthwall.com/companies/brimstone-2/jobs/103764233-103764233-lead-eic-design-engineer",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 5,
+      "role_group": "product_engineering",
+      "eligible_because": "headcount 65 \u2264 100",
+      "headcount": "65",
+      "stage": "undisclosed",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    },
+    {
+      "source": "vc-board",
+      "company": "Applause",
+      "domain": "",
+      "title": "Outbound Sales Development Representative (MX/PK)",
+      "url": "https://pk.linkedin.com/jobs/view/outbound-sales-development-representative-mx-pk-at-applause-4502947778",
+      "location": "Pakistan",
+      "first_seen": "2026-12-21",
+      "ats": "getro:RET Ventures",
+      "key": "https://jobs.ret.vc/companies/applause-2-d390f4a5-ef5b-4388-bb1b-a7969e960183/jobs/103626681-103626681-outbound-sales-development-representative-mx-pk",
+      "score": 8,
+      "s_fresh": 5,
+      "s_role": 2,
+      "s_size": 1,
+      "days_open": 6,
+      "role_group": "gtm",
+      "eligible_because": "headcount 89 \u2264 100",
+      "headcount": "89",
+      "stage": "series_unknown",
+      "founder_name": "",
+      "founder_linkedin": "",
+      "founder_x": ""
+    }
+  ],
+  "needs_review": [
+    {
+      "company": "EquipmentShare",
+      "new_roles": 18,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Assistant General Manager (Containers)",
+        "Assistant General Manager(Sanitation)",
+        "Business Development Representative"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Mews",
+      "new_roles": 15,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Credit Risk Analyst",
+        "Product Builder - Payments",
+        "Customer Success Manager"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Sun King",
+      "new_roles": 11,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Agent Welfare Associate",
+        "Agent Welfare Associate, North Zone (Nigeria)",
+        "Customer Fulfilment Specialist, Lagos (Nigeria)"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Buildertrend",
+      "new_roles": 8,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Business Development Representative I",
+        "Manager, SEO & CRO",
+        "Principal Cloud Engineer - AI Platform"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Arcadia",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Sr. Product Manager",
+        "Senior Data Analyst - Tariff Ops",
+        "Sr. Product Manager - Santiago Chile"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Flex",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Senior Security Engineer, Application Security",
+        "Senior Security Engineer, Application Security",
+        "Senior Security Engineer, IT Security"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Habi",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Ejecutivo Comercial Inmobiliario - Bogot\u00e1",
+        "Especialista en Consolidaci\u00f3n de EEFF",
+        "Agente Comercial Inmobiliario - Cali"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Stan Ai",
+      "new_roles": 5,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account Executive",
+        "Business Development Representative",
+        "Forward Deployed Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Clutter",
+      "new_roles": 4,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Customer Success Executive",
+        "General Manager 3PL Operations",
+        "Global SEO Content Specialist"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Jobber",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Partner Manager I, Channel Partnerships - Business Development",
+        "Senior GTM Manager - Payments",
+        "Staff Product Designer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Place",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Loan Servicing Support Specialist (Remote/WFH)",
+        "Compliance Monitoring Specialist \u2013 Social Media and Opt-Outs (Remote/WFH)",
+        "Post Closing and Treasury Support Specialist (Remote/WFH)"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Verkada",
+      "new_roles": 3,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Supply Chain Internship - Taiwan",
+        "Hardware Engineer (Summer Co-Op 2027)",
+        "Sales Recruiter, Mid-Market (NYC)"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "OpenSpace",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Inside Sales Representative - Nordics",
+        "Account Executive - Ireland"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Stegra (formerly H2 Green Steel)",
+      "new_roles": 2,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Project Manager - Performance and Improvement",
+        "Site Infrastructure & Environmental Services En..."
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "AMH (American Homes 4 Rent)",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Tenant Underwriting Processor"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Aeroseal",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Multifamily Business Development Representative"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Building Engines",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Producer, Sales"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Front Finance",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Forward Deployed Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Inspectify",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Product Designer II"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Invitation Homes",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Manager, Rehab & Turn"
+      ],
+      "source": "opco"
+    },
+    {
+      "company": "Material Bank",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Staff Back End Engineer"
+      ],
+      "source": "weekly"
+    },
+    {
+      "company": "Outcome",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Customer Solutions Engineer"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Path Robotics",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Account-Based Marketing Manager"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Re-Leased",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Product Growth Analyst"
+      ],
+      "source": "vc-board"
+    },
+    {
+      "company": "Willow Wealth (formerly Yieldstreet)",
+      "new_roles": 1,
+      "reason": "not in leads/founders.csv",
+      "sample_titles": [
+        "Associate, People Operations"
+      ],
+      "source": "weekly"
+    }
+  ]
+}
