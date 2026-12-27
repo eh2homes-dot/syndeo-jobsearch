@@ -1,9 +1,23 @@
 {
+  "2bliving": {
+    "company": "2B Living",
+    "website": "https://www.twobliving.com",
+    "careers_url": "https://2blivinginc.applytojob.com/apply",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/2b-living-inc/",
+    "kind": "company",
+    "found_on": "homepage (body)",
+    "page": "https://www.twobliving.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
   "accolade": {
     "company": "Accolade",
     "website": "https://www.accoladehq.com",
     "careers_url": "https://www.accoladehq.com/careers",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -67,6 +81,20 @@
     "others": [],
     "checks": [],
     "error": "",
+    "first_found": ""
+  },
+  "allviewrealestate": {
+    "company": "AllView Real Estate",
+    "website": "https://allviewrealestate.com/",
+    "careers_url": "https://allviewrealestate.com/careers/",
+    "checked": "2026-12-27",
+    "url": "",
+    "kind": "",
+    "found_on": "",
+    "page": "",
+    "others": [],
+    "checks": [],
+    "error": "homepage: HTTP 403 bot protection (Cloudflare); careers page: HTTP 403 bot protection (Cloudflare)",
     "first_found": ""
   },
   "amh": {
@@ -198,6 +226,20 @@
     "error": "",
     "first_found": ""
   },
+  "aubenrealty": {
+    "company": "Auben Realty",
+    "website": "https://www.aubenrealty.com",
+    "careers_url": "https://auben.applytojob.com/apply/jobs/",
+    "checked": "2026-12-27",
+    "url": "",
+    "kind": "",
+    "found_on": "",
+    "page": "",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": ""
+  },
   "auctioncom": {
     "company": "Auction.com",
     "website": "https://www.auction.com",
@@ -312,6 +354,20 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "bianchirealtypropertymanagement": {
+    "company": "Bianchi Realty & Property Management",
+    "website": "https://www.bianchirealtyandpropertymanagement.com",
+    "careers_url": "https://www.bianchirealtyandpropertymanagement.com/join-our-team/",
+    "checked": "2026-12-27",
+    "url": "",
+    "kind": "",
+    "found_on": "",
+    "page": "",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": ""
+  },
   "biltrewards": {
     "company": "Bilt Rewards",
     "website": "https://www.biltrewards.com",
@@ -389,8 +445,8 @@
   "bridgeinvestmentgroup": {
     "company": "Bridge Investment Group (Bridge Homes)",
     "website": "https://www.bridgeig.com/",
-    "careers_url": "https://www.bridgeig.com/careers/",
-    "checked": "2026-12-20",
+    "careers_url": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC",
+    "checked": "2026-12-27",
     "url": "https://www.linkedin.com/company/bridge-investment-group-holdings/",
     "kind": "company",
     "found_on": "homepage (the site describes itself)",
@@ -484,6 +540,20 @@
     "error": "",
     "first_found": ""
   },
+  "capvest": {
+    "company": "CapVest",
+    "website": "https://www.capvestpartner.com",
+    "careers_url": "https://recruiting.paylocity.com/recruiting/jobs/All/f7aad0ae-5b3a-472a-9173-8af9a76f828f/CapVest-LLC",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/capvestpartner/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.capvestpartner.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
   "cecilianpartners": {
     "company": "Cecilian Partners",
     "website": "https://www.cecilianpartners.com",
@@ -497,6 +567,34 @@
     "checks": [],
     "error": "",
     "first_found": "2026-11-15"
+  },
+  "centurionrealestatemanagement": {
+    "company": "Centurion Real Estate Management",
+    "website": "https://www.c-rem.com",
+    "careers_url": "https://www.c-rem.com/employment-opportunities",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/centurion-real-estate-management/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.c-rem.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
+  "century21judgefitepropertymanagement": {
+    "company": "CENTURY 21 Judge Fite Property Management",
+    "website": "https://century21judgefite.com",
+    "careers_url": "https://century21judgefite.com/careers/employment-opportunities/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/century-21-judge-fite/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://century21judgefite.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
   },
   "certifid": {
     "company": "CertifID",
@@ -570,6 +668,20 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "coloradorealtyandpropertymanagement": {
+    "company": "Colorado Realty and Property Management",
+    "website": "https://www.coloradorpm.com",
+    "careers_url": "https://www.coloradorpm.com/careers/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/colorado-realty-and-property-management-inc-/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.coloradorpm.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
   "compass": {
     "company": "Compass",
     "website": "https://www.compass.com",
@@ -632,7 +744,7 @@
     "company": "Crexi",
     "website": "https://www.crexi.com",
     "careers_url": "https://www.crexi.com/careers",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -641,6 +753,20 @@
     "checks": [],
     "error": "homepage: HTTP 403 bot protection (Cloudflare); careers page: HTTP 403 bot protection (Cloudflare)",
     "first_found": ""
+  },
+  "decapropertymanagement": {
+    "company": "Deca Property Management",
+    "website": "https://www.decarealty.com",
+    "careers_url": "https://www.decarealty.com/about/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/decarealty-company/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.decarealty.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
   },
   "density": {
     "company": "Density",
@@ -744,6 +870,20 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "ejfrentalservices": {
+    "company": "EJF Rental Services",
+    "website": "https://www.ejfrealestate.com",
+    "careers_url": "https://www.ejfrealestate.com/careers",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/ejf-real-estate-services-inc-/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.ejfrealestate.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
   "enertiv": {
     "company": "Enertiv",
     "website": "https://www.enertiv.com",
@@ -822,7 +962,7 @@
     "company": "Evergreen Live",
     "website": "",
     "careers_url": "",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -967,6 +1107,20 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "gcrealtydevelopment": {
+    "company": "GC Realty & Development",
+    "website": "https://www.gcrealtyinc.com",
+    "careers_url": "https://gcrealtyinc.applicantpro.com/jobs/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/gc-realty-&-development-inc./",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.gcrealtyinc.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
   "geolava": {
     "company": "Geolava",
     "website": "https://www.geolava.com",
@@ -1008,6 +1162,34 @@
     "checks": [],
     "error": "",
     "first_found": "2026-11-15"
+  },
+  "gracepropertymanagementrealestate": {
+    "company": "Grace Property Management & Real Estate",
+    "website": "https://www.rentgrace.com",
+    "careers_url": "https://www.rentgrace.com/employment",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/grace-management-&-investment/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.rentgrace.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
+  "granitemanagement": {
+    "company": "Granite Management",
+    "website": "https://livegranite.com",
+    "careers_url": "https://livegranite.com/careers/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/granite-management-llc/",
+    "kind": "company",
+    "found_on": "homepage footer",
+    "page": "https://livegranite.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
   },
   "greenlite": {
     "company": "GreenLite",
@@ -1052,6 +1234,20 @@
     "checks": [],
     "error": "",
     "first_found": "2026-11-15"
+  },
+  "gulfcoastrealtymanagement": {
+    "company": "Gulf Coast Realty & Management",
+    "website": "https://www.choosegulfcoast.com",
+    "careers_url": "https://www.choosegulfcoast.com/careers",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/gulf-coast-property-group/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.choosegulfcoast.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
   },
   "habi": {
     "company": "Habi",
@@ -1155,6 +1351,20 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "hendersonproperties": {
+    "company": "Henderson Properties",
+    "website": "https://www.hendersonproperties.com",
+    "careers_url": "https://www.hendersonproperties.com/contact/employment-opportunities/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/henderson-properties/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.hendersonproperties.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
   "highwoodsproperties": {
     "company": "Highwoods Properties",
     "website": "https://www.highwoods.com",
@@ -1173,7 +1383,7 @@
     "company": "HiredHelpr",
     "website": "https://www.hiredhelpr.com",
     "careers_url": "https://www.glassdoor.com/Jobs/HiredHelpr-Jobs-E10287326.htm",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -1299,6 +1509,52 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "jkpropertymanagement": {
+    "company": "J&K Property Management",
+    "website": "https://www.jandkpropertymanagement.com/",
+    "careers_url": "https://www.jandkpropertymanagement.com/careers-great-falls-mt",
+    "checked": "2026-12-27",
+    "url": "",
+    "kind": "",
+    "found_on": "",
+    "page": "",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": ""
+  },
+  "jwb": {
+    "company": "JWB",
+    "website": "https://www.jwbrealestatecapital.com",
+    "careers_url": "https://careers.jwbrealestatecapital.com",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/jwb-real-estate/",
+    "kind": "company",
+    "found_on": "homepage footer",
+    "page": "https://www.jwbrealestatecapital.com/",
+    "others": [
+      "https://www.linkedin.com/company/jacksonville-wealth-builders/"
+    ],
+    "checks": [
+      "the site also links to https://www.linkedin.com/company/jacksonville-wealth-builders/"
+    ],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
+  "kallesproperties": {
+    "company": "Kalles Properties",
+    "website": "https://www.kallesproperties.com",
+    "careers_url": "https://kallesproperties.com/careers/",
+    "checked": "2026-12-27",
+    "url": "",
+    "kind": "",
+    "found_on": "",
+    "page": "",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": ""
+  },
   "kasaliving": {
     "company": "Kasa Living",
     "website": "https://www.kasa.com",
@@ -1319,7 +1575,7 @@
     "company": "Key Renter Property Managment",
     "website": "",
     "careers_url": "https://keyrenter.com/",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -1356,6 +1612,34 @@
     "checks": [],
     "error": "",
     "first_found": "2026-11-15"
+  },
+  "kleinmanpropertymanagement": {
+    "company": "Kleinman Property Management",
+    "website": "https://www.kleinmanpropertymanagement.com",
+    "careers_url": "https://www.kleinmanpropertymanagement.com/careers",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/kleinman-property-management/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://www.kleinmanpropertymanagement.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
+  "kmbpropertymanagement": {
+    "company": "KMB Property Management",
+    "website": "https://kmbmanagement.com",
+    "careers_url": "https://recruiting.paylocity.com/recruiting/jobs/All/83ba7883-9c18-4640-84df-0dae27779ddd/K-K-RESOURCES-LLC",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/kmb-property-management/",
+    "kind": "company",
+    "found_on": "homepage footer",
+    "page": "https://kmbmanagement.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
   },
   "knockcrm": {
     "company": "Knock CRM",
@@ -1505,6 +1789,34 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "longstreetpropertymanagement": {
+    "company": "LongStreet Property Management",
+    "website": "https://longstreetpropertymanagement.com",
+    "careers_url": "https://longstreetpropertymanagement.com/jobs/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/longstreetpm/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://longstreetpropertymanagement.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
+  "luxesalesmanagement": {
+    "company": "Luxe Sales & Management",
+    "website": "https://luxe-pm.com",
+    "careers_url": "https://luxe-pm.com/careers/",
+    "checked": "2026-12-27",
+    "url": "",
+    "kind": "",
+    "found_on": "",
+    "page": "",
+    "others": [],
+    "checks": [],
+    "error": "homepage: connection error (ConnectionError); careers page: connection error (ConnectionError)",
+    "first_found": ""
+  },
   "luxurypresence": {
     "company": "Luxury Presence",
     "website": "https://www.luxurypresence.com",
@@ -1537,7 +1849,7 @@
     "company": "Marketplace Homes",
     "website": "https://marketplacehomes.com/",
     "careers_url": "https://marketplacehomes.com/about-us/careers/",
-    "checked": "2026-11-29",
+    "checked": "2026-12-27",
     "url": "https://www.linkedin.com/company/marketplacehomes/",
     "kind": "company",
     "found_on": "homepage footer",
@@ -1708,7 +2020,7 @@
     "company": "NARPM (National Association of Residential Property Managers) Job Board",
     "website": "",
     "careers_url": "",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -1890,6 +2202,20 @@
     "error": "",
     "first_found": ""
   },
+  "onqpropertymanagement": {
+    "company": "On Q Property Management",
+    "website": "https://www.onqpm.com",
+    "careers_url": "https://www.onqpm.com/careers/",
+    "checked": "2026-12-27",
+    "url": "",
+    "kind": "",
+    "found_on": "",
+    "page": "",
+    "others": [],
+    "checks": [],
+    "error": "homepage: HTTP 403; careers page: HTTP 403",
+    "first_found": ""
+  },
   "opcity": {
     "company": "Opcity (Realtor.com)",
     "website": "https://www.opcity.com",
@@ -2012,7 +2338,7 @@
     "company": "Park Glen Management",
     "website": "https://www.parkglenmanagement.com/",
     "careers_url": "",
-    "checked": "2026-11-29",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -2072,14 +2398,14 @@
     "company": "Picerne Real Estate Group",
     "website": "https://www.picerne.com",
     "careers_url": "https://www.picerne.com/careers",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
     "page": "",
     "others": [],
     "checks": [],
-    "error": "homepage: HTTP 403 bot protection (Cloudflare); careers page: HTTP 403 bot protection (Cloudflare)",
+    "error": "homepage: HTTP 403; careers page: HTTP 403",
     "first_found": ""
   },
   "pirros": {
@@ -2188,6 +2514,20 @@
     "checks": [],
     "error": "",
     "first_found": "2026-11-22"
+  },
+  "prioritypropertymanagement": {
+    "company": "Priority Property Management",
+    "website": "https://www.choosepriority.com",
+    "careers_url": "https://www.choosepriority.com/careers",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/priority-property-management/",
+    "kind": "company",
+    "found_on": "homepage (body)",
+    "page": "https://www.choosepriority.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
   },
   "procoretechnologies": {
     "company": "Procore Technologies",
@@ -2325,7 +2665,7 @@
     "company": "Real Property Management Express (Sioux Falls)",
     "website": "https://expressrpm.com/",
     "careers_url": "https://expressrpm.com/careers-2/",
-    "checked": "2026-11-29",
+    "checked": "2026-12-27",
     "url": "https://www.linkedin.com/company/real-property-management-express/",
     "kind": "company",
     "found_on": "homepage footer",
@@ -2339,7 +2679,7 @@
     "company": "Realtor.com (Move Inc.)",
     "website": "https://www.realtor.com",
     "careers_url": "https://www.move.com/careers",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -2347,6 +2687,20 @@
     "others": [],
     "checks": [],
     "error": "homepage: HTTP 429 rate limited (waited 10s); careers page: HTTP 403",
+    "first_found": ""
+  },
+  "realwisepropertymanagement": {
+    "company": "RealWise Property Management",
+    "website": "https://realwise.com",
+    "careers_url": "https://realwise.com/careers-hub/",
+    "checked": "2026-12-27",
+    "url": "",
+    "kind": "",
+    "found_on": "",
+    "page": "",
+    "others": [],
+    "checks": [],
+    "error": "",
     "first_found": ""
   },
   "redaptive": {
@@ -2471,11 +2825,25 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "renupropertymanagement": {
+    "company": "RENU Property Management",
+    "website": "https://renumgt.com",
+    "careers_url": "https://renu-property-management.prismhr-hire.com/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/renumanagement/",
+    "kind": "company",
+    "found_on": "homepage footer",
+    "page": "https://renumgt.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
   "resihome": {
     "company": "ResiHome",
     "website": "https://resihome.com/",
-    "careers_url": "",
-    "checked": "2026-12-22",
+    "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0bcba048-2c77-43e6-9639-91b0d8f88882&ccId=168157662553_7148",
+    "checked": "2026-12-27",
     "url": "https://www.linkedin.com/company/resihome/",
     "kind": "company",
     "found_on": "homepage (in the page code, not a visible link)",
@@ -2549,7 +2917,7 @@
     "company": "Rocket Companies",
     "website": "https://www.rocketcompanies.com",
     "careers_url": "https://careers.rocket.com/us/en/search-results",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -2605,7 +2973,7 @@
     "company": "SFR3",
     "website": "https://www.sfr3.com/",
     "careers_url": "https://www.sfr3.com/careers",
-    "checked": "2026-11-29",
+    "checked": "2026-12-27",
     "url": "https://www.linkedin.com/company/sfr3/",
     "kind": "company",
     "found_on": "homepage (in the page code, not a visible link)",
@@ -2616,6 +2984,20 @@
     ],
     "error": "",
     "first_found": "2026-11-29"
+  },
+  "shannonpropertymanagement": {
+    "company": "Shannon Property Management",
+    "website": "https://shannonpropertymanagement.com",
+    "careers_url": "https://shannonpropertymanagement.com/careers",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/shannon-property-management/",
+    "kind": "company",
+    "found_on": "homepage (the site describes itself)",
+    "page": "https://shannonpropertymanagement.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
   },
   "side": {
     "company": "Side",
@@ -2691,6 +3073,20 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "spinnakerpropertymanagement": {
+    "company": "Spinnaker Property Management",
+    "website": "https://spinnakerpm.com",
+    "careers_url": "https://spinnakerpm.com/careers/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/spinnaker-property-management/",
+    "kind": "company",
+    "found_on": "homepage footer",
+    "page": "https://spinnakerpm.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
   "squarefoot": {
     "company": "SquareFoot",
     "website": "https://www.squarefoot.com",
@@ -2749,6 +3145,20 @@
     "error": "",
     "first_found": "2026-11-15"
   },
+  "stonelinkpropertymanagement": {
+    "company": "Stonelink Property Management",
+    "website": "https://www.stonelinkpm.com",
+    "careers_url": "https://www.stonelinkpm.com/careers",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/stonelink-property-management/",
+    "kind": "company",
+    "found_on": "homepage footer",
+    "page": "https://www.stonelinkpm.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
   "sunking": {
     "company": "Sun King",
     "website": "https://sunking.com",
@@ -2790,6 +3200,36 @@
     "checks": [],
     "error": "",
     "first_found": "2026-11-15"
+  },
+  "themanagementgroup": {
+    "company": "The Management Group (TMG)",
+    "website": "https://www.tmgnorthwest.com",
+    "careers_url": "https://tmgnorthwest.com/careers/",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/tmgnorthwest/",
+    "kind": "company",
+    "found_on": "homepage (in the page code, not a visible link)",
+    "page": "https://www.tmgnorthwest.com/",
+    "others": [],
+    "checks": [
+      "found in the page code, not a visible link"
+    ],
+    "error": "",
+    "first_found": "2026-12-27"
+  },
+  "threaltyservices": {
+    "company": "T&H Realty Services",
+    "website": "https://www.threaltyinc.com",
+    "careers_url": "https://threaltyinc.bamboohr.com/careers",
+    "checked": "2026-12-27",
+    "url": "https://www.linkedin.com/company/t&h-realty-services-inc./",
+    "kind": "company",
+    "found_on": "homepage footer",
+    "page": "https://www.threaltyinc.com/",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": "2026-12-27"
   },
   "tour24": {
     "company": "Tour24",
@@ -2879,6 +3319,20 @@
     "checks": [],
     "error": "",
     "first_found": "2026-11-15"
+  },
+  "tysonproperties": {
+    "company": "Tyson Properties",
+    "website": "https://tysonproperties.com/",
+    "careers_url": "https://tysonproperties.com/career-opportunities/",
+    "checked": "2026-12-27",
+    "url": "",
+    "kind": "",
+    "found_on": "",
+    "page": "",
+    "others": [],
+    "checks": [],
+    "error": "",
+    "first_found": ""
   },
   "unitigroup": {
     "company": "Uniti Group",
@@ -2977,8 +3431,8 @@
   "vinebrookhomestrust": {
     "company": "VineBrook Homes Trust",
     "website": "https://vinebrookhomes.com/",
-    "careers_url": "",
-    "checked": "2026-12-20",
+    "careers_url": "https://recruiting.ultipro.com/VIN1007VNB/JobBoard/0460746d-ef85-4c7a-b43c-e13eed1e48cf/",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -3006,7 +3460,7 @@
     "company": "VTS",
     "website": "https://www.vts.com",
     "careers_url": "https://www.vts.com/careers",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "",
     "kind": "",
     "found_on": "",
@@ -3062,7 +3516,7 @@
     "company": "Yardi Systems",
     "website": "https://www.yardi.com",
     "careers_url": "https://careers.yardi.com/openings/",
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "url": "https://www.linkedin.com/company/yardi/",
     "kind": "company",
     "found_on": "careers page footer",
