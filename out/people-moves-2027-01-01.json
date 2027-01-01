@@ -1,0 +1,66 @@
+{
+  "run_date": "2027-01-01",
+  "count": 4,
+  "moves": [
+    {
+      "company": "Geolava",
+      "source": "Leadership page",
+      "confidence": "probable",
+      "kind": "promotion",
+      "category": "people",
+      "person": "Andrew Cutler",
+      "title": "Head of AI",
+      "previous_title": "Head of AI Research",
+      "summary": "Title change at Geolava.",
+      "url": "https://www.geolava.com/team",
+      "observed": "2027-01-01",
+      "published": null,
+      "score": 25
+    },
+    {
+      "company": "Greystar",
+      "source": "SEC Form D",
+      "confidence": "probable",
+      "kind": "funding",
+      "category": "company",
+      "person": null,
+      "title": null,
+      "previous_title": null,
+      "summary": "**Greystar 2026-FL1 Sub-REIT, LLC** filed a Form D \u2014 raised $118K [REITS and Finance]. Similar name to **Greystar** and the same state; check it is theirs before using it.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2170880/000217088026000001/",
+      "observed": "2027-01-01",
+      "published": "20261229",
+      "score": 25
+    },
+    {
+      "company": "Cadre",
+      "source": "Google News",
+      "confidence": "probable",
+      "kind": "promotion",
+      "category": "people",
+      "person": null,
+      "title": null,
+      "previous_title": null,
+      "summary": "UI promotes 18 academics to professorial cadre - The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVFNkTnRrS2c0SFJMTVZFT3JscWRmNkhWcE9yVzROU25DeVhhdmpNUjRQcklYc19KQmswRk91QXhDQ1NBV0c4VkUyaUhHRUwycGtIVW11Y1hsOVdoUnJfSDhNVWdUTWJreE84ZG1QbXFsa1lncFdTVlZqcm45RnJPSUx5cw?oc=5",
+      "observed": "2027-01-01",
+      "published": "2026-12-30",
+      "score": 13
+    },
+    {
+      "company": "CoStar Group",
+      "source": "Job board (req cluster)",
+      "confidence": "inferred",
+      "kind": "arrival",
+      "category": "people",
+      "person": null,
+      "title": null,
+      "previous_title": null,
+      "summary": "CoStar Group opened 9 new sales roles this week. A new sales leader has often already started when this happens \u2014 worth a look.",
+      "url": "https://careers.costargroup.com/careers",
+      "observed": "2027-01-01",
+      "published": null,
+      "score": 18
+    }
+  ]
+}
