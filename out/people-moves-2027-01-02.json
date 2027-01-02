@@ -1,0 +1,36 @@
+{
+  "run_date": "2027-01-02",
+  "count": 2,
+  "moves": [
+    {
+      "company": "Bilt Rewards",
+      "source": "Job board (req cluster)",
+      "confidence": "inferred",
+      "kind": "arrival",
+      "category": "people",
+      "person": null,
+      "title": null,
+      "previous_title": null,
+      "summary": "Bilt Rewards opened 4 new marketing roles this week. A new marketing leader has often already started when this happens \u2014 worth a look.",
+      "url": "https://www.biltrewards.com/careers",
+      "observed": "2027-01-02",
+      "published": null,
+      "score": 18
+    },
+    {
+      "company": "Bilt Rewards",
+      "source": "Job board (req cluster)",
+      "confidence": "inferred",
+      "kind": "arrival",
+      "category": "people",
+      "person": null,
+      "title": null,
+      "previous_title": null,
+      "summary": "Bilt Rewards opened 5 new product roles this week. A new product leader has often already started when this happens \u2014 worth a look.",
+      "url": "https://www.biltrewards.com/careers",
+      "observed": "2027-01-02",
+      "published": null,
+      "score": 18
+    }
+  ]
+}
